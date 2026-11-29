@@ -16,12 +16,6 @@ export type CoverConfig = {
 export type I18nConfig = {
     defaultLanguage: string;
     supportedLanguages: string[];
-    translations: {
-        "zh-cn": {
-            Cover: CoverConfig;
-        };
-        "en": {
-            Cover: CoverConfig;
-        };
-    };
+    /** 按语言代码存放 Cover 文案；可以只保留实际启用的那几种语言 */
+    translations: Record<string, { Cover: CoverConfig }>;
 }

@@ -7,14 +7,14 @@ import type { FriendLink } from "./types/friend"
 import type { I18nConfig } from "./types/i18n"
 
 export const siteConfig: SiteConfig = {
-    title: "Momo", // Site title, used in the browser tab and in SEO
+    title: "夜安车队", // Site title, used in the browser tab and in SEO
     subTitle: "Blog",
     // Fallback meta description / og:description; a per-language map keeps English pages from inheriting the Chinese text.
     description: {
-        "zh-cn": "Momo 是一个极简风格的 Astro 博客模板：中英双语、深色模式、站内搜索，支持 KaTeX / Typst 等丰富的 Markdown 语法。",
-        en: "Momo is a minimalist Astro blog template with bilingual content, dark mode, built-in search and rich Markdown support such as KaTeX and Typst.",
+        "zh-cn": "这里是夜安车队的引导页,本车队是由一群热爱欧洲卡车模拟2这款游戏和使用TruckersMP联机平台所创立的自由、松散的车队",
+        en: "This is the landing page for the Ye'an Trucking Crew, a free and informal crew founded by a group of enthusiasts of the game “Euro Truck Simulator 2” and the TruckersMP online platform.",
     },
-    rootSiteUrl: "https://momo.motues.top", // Root URL, used for absolute URLs in SEO and social sharing
+    rootSiteUrl: "https://clog.yean.team", // Root URL, used for absolute URLs in SEO and social sharing
 
     favicon: "/favicon/favicon.ico", // Favicon path, relative to the /public directory
 
@@ -26,13 +26,19 @@ export const siteConfig: SiteConfig = {
     blogNavi: {
         enable: true // Enable blog navigation in the article footer
     },
+    share: {
+        // Article footer share block: copy link / generate a share poster (QR code included).
+        enable: true,
+        // Whether the poster includes the article cover (falls back to a no-cover layout when unavailable)
+        includeCover: true
+    },
     externalLink: {
         // Show a confirmation dialog before leaving the site through an external link.
         // Links to subdomains of this site's own root domain (e.g. www.motues.top for momo.motues.top) are not intercepted.
         enable: true
     },
     comments: {
-        enable: true,
+        enable: false,
         platform: "default", // Comment platform: "default" (Momo-backend) or "twikoo"
         backendUrl: "https://api-momo.motues.top" // Backend URL for comments
     },
@@ -67,10 +73,10 @@ export const siteConfig: SiteConfig = {
 
 export const profileConfig: ProfileConfig = {
     avatar: "assets/Motues.jpg", // Relative to /src; '/'-prefixed = /public
-    name: "Motues", // Author name, used in the footer
-    description: "Life is colorful!", // Used in SEO
-    indexPage: "https://www.motues.top", // Homepage, used in the footer and SEO
-    startYear: 2024, // Year the site was created, used in the footer
+    name: "夜安车队", // Author name, used in the footer
+    description: "这里是夜安车队的的博客，主要用来转载ETS2/ATS游戏相关的官方资讯", // Used in SEO
+    indexPage: "https://www.yean.team", // Homepage, used in the footer and SEO
+    startYear: 2026, // Year the site was created, used in the footer
 }
 
 export const licenseConfig: LicenseConfig = {
@@ -81,12 +87,12 @@ export const licenseConfig: LicenseConfig = {
 
 export const i18nConfig: I18nConfig = {
     defaultLanguage: "zh-cn", // Default language of the site
-    supportedLanguages: ["zh-cn", "en"], // List of supported languages
+    supportedLanguages: ["zh-cn"], // List of supported languages
     translations: { // Translation content for each supported language
         "zh-cn": {
             Cover: {
                 title: {
-                    home: "欢迎来到 Momo 的博客",
+                    home: "欢迎来到 夜安车队 的博客",
                     archive: "文章归档",
                     about: "关于",
                     friends: "友链",
@@ -94,24 +100,8 @@ export const i18nConfig: I18nConfig = {
                 subTitle: {
                     home: "生活多彩！",
                     archive: "共 {count} 篇文章", // {count} will be replaced with the total number of articles
-                    about: "一个极简的Blog模板",
+                    about: "快乐的玩耍",
                     friends: "有趣的灵魂",
-                }
-            }
-        },
-        "en": {
-            Cover: {
-                title: {
-                    home: "Welcome to Momo's Blog",
-                    archive: "Archive",
-                    about: "About",
-                    friends: "Friends",
-                },
-                subTitle: {
-                    home: "Life is colorful!",
-                    archive: "Total of {count} articles",
-                    about: "A minimalist blog template",
-                    friends: "Interesting Souls",
                 }
             }
         }
@@ -120,15 +110,21 @@ export const i18nConfig: I18nConfig = {
 
 export const friendLinkConfig: FriendLink[] = [
     {
-        name: 'Motues',
-        avatar: 'https://www.motues.top/avatar.jpg',
-        url: 'https://www.motues.top',
-        description: 'Like River!' // One-line description; empty string if not needed
+        name: '晚安',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/b_aba524cdb5fa5660ac828b373b6e73e8.jpg',
+        url: 'https://www.goodnightan.com',
+        description: '啥都会一点的鼠鼠' // One-line description; empty string if not needed
     },
     {
-        name: 'Astro',
-        avatar: 'https://avatars.githubusercontent.com/u/44914786',
-        url: 'https://astro.build',
-        description: 'Build fast websites, faster.'
+        name: 'TruckersMP',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/TruckersMP-logo.png',
+        url: 'https://www.truckersmp.com',
+        description: 'The largest Online Platform for ETS2 and ATS'
+    },
+    {
+        name: 'Promods',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/promods_512px.png',
+        url: 'https://promods.net',
+        description: 'The largest multiplayer mod for ETS2 and ATS'
     }
 ]
