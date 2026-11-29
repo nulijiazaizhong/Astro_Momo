@@ -8,7 +8,8 @@ const translation: Translation = {
         about: "About",
         friends: "Friends",
     },
-    cover: i18nConfig.translations["en"].Cover,
+    // config 里可以只保留启用语言的 Cover；语言包仍要满足 Translation 类型，缺失时回退到默认语言
+    cover: i18nConfig.translations["en"]?.Cover ?? i18nConfig.translations[i18nConfig.defaultLanguage].Cover,
     toc: "Contents",
     category: "Category",
     pageNavigation: {
@@ -47,6 +48,22 @@ const translation: Translation = {
         author: "Author",
         license: "License",
         publishon: "Published on"
+    },
+    share: {
+        title: "Share Article",
+        description: "Generate a share image or copy the link to share this post.",
+        button: "Share",
+        copyLink: "Copy link",
+        copySuccess: "Copied",
+        copyFailed: "Copy failed",
+        close: "Close share dialog",
+        generating: "Generating share image...",
+        previewAlt: "Share image preview for {title}",
+        failed: "Failed to generate the share image. Please retry.",
+        download: "Download image",
+        retry: "Retry",
+        author: "Author",
+        scanToRead: "Scan to read"
     },
     blogNavi: {
         next: "Next Blog",

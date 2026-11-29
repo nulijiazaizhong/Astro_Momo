@@ -24,6 +24,9 @@
     * `depth`: 目录的深度
 * `blogNavi`
     * `enable`: 是否启用博客底部的页面导航
+* `share`
+    * `enable`: 是否启用文章底部的分享区块（复制链接 / 生成带二维码的分享图，分享图跟随深浅色主题）；**配置文件里没有 `share` 字段时视为开启**，写 `enable: false` 才关闭
+    * `includeCover`: 生成分享图时是否带上文章封面（封面缺失或加载失败会自动降级为无封面排版）
 * `externalLink`
     * `enable`: 点击站外链接时是否先弹出确认框（「继续前往 / 留在本站」，默认开启）；同一根域名下的子域名（如 `www.example.com` 之于 `example.com`）不算站外，中键 / Ctrl 点击、`download` 链接与 `mailto:` / `tel:` 不拦截
 * `comments`

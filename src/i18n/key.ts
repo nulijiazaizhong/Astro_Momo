@@ -58,6 +58,22 @@ export interface Translation {
         license: string;
         publishon: string;
     };
+    share: {
+        title: string;
+        description: string;
+        button: string;
+        copyLink: string;
+        copySuccess: string;
+        copyFailed: string;
+        close: string;
+        generating: string;
+        previewAlt: string;
+        failed: string;
+        download: string;
+        retry: string;
+        author: string;
+        scanToRead: string;
+    };
     blogNavi: {
         next: string;
         prev: string;

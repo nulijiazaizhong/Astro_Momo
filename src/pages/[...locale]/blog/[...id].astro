@@ -8,6 +8,7 @@ import ReadingProgress from '@components/control/ReadingProgress.astro'
 import FabMenu from '@components/control/FabMenu.astro'
 import TOC from '@components/TOC.svelte'
 import LicenseCard from '@components/misc/LicenseCard.astro'
+import ArticleShare from '@components/misc/ArticleShare.astro'
 import Comments from '@components/comment/Comments.svelte'
 import Twikoo from '@components/comment/thirdparty/twikoo.astro'
 import BlogNavi from '@components/control/BlogNavi.astro'
@@ -88,6 +89,10 @@ const postJsonLd = [
 const preloadImage = image ? await coverPreload(image, CONTENT_COVER) : undefined;
 // KaTeX 样式表只在真的含公式的文章加载（remark-has-math 写的 frontmatter 标记）
 const mathStyles = remarkPluginFrontmatter.hasMath === true;
+
+// 分享区块：开关在 siteConfig.share（缺省视为开启）；海报上的日期用 YYYY-MM-DD
+const shareEnabled = siteConfig.share?.enable !== false;
+const sharePublished = entry.data.pubDate.toISOString().slice(0, 10);
 ---
 <MainPageLayout
     title={pageTitle}
@@ -131,7 +136,7 @@ const mathStyles = remarkPluginFrontmatter.hasMath === true;
         {image && (
             <div class="cover overflow-hidden">
                 {/* 封面通常就是本页的 LCP 元素：优先加载 */}
-                <ImageModule src={image} alt={entry.data.title} class="w-full h-full object-cover" priority width={1080} widths={CONTENT_COVER.widths} sizes={CONTENT_COVER.sizes} quality={CONTENT_COVER.quality} formats={['avif', 'webp']} />
+                <ImageModule id="post-cover" src={image} alt={entry.data.title} class="w-full h-full object-cover" priority width={1080} widths={CONTENT_COVER.widths} sizes={CONTENT_COVER.sizes} quality={CONTENT_COVER.quality} formats={['avif', 'webp']} />
             </div>
         )}
         {/* 页面级状态条：圆角 8px 比提示块的 6px 大一档，是规范里的有意例外 */}
@@ -170,6 +175,16 @@ const mathStyles = remarkPluginFrontmatter.hasMath === true;
         </Markdown>
         {licenseConfig.enable &&
         <LicenseCard title={entry.data.title} pubDate={entry.data.pubDate}/>
+        }
+        {shareEnabled &&
+        <ArticleShare
+            title={entry.data.title}
+            description={entry.data.description}
+            published={sharePublished}
+            postPath={normalizePath(Astro.url.pathname)}
+            coverSelector={entry.data.image ? '#post-cover' : undefined}
+            class="mt-6"
+        />
         }
         {
             siteConfig.blogNavi.enable &&

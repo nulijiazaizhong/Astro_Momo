@@ -48,6 +48,22 @@ const translation: Translation = {
         license: "许可协议",
         publishon: "发布时间"
     },
+    share: {
+        title: "分享文章",
+        description: "生成分享图或复制链接，让更多人读到这篇。",
+        button: "分享",
+        copyLink: "复制链接",
+        copySuccess: "已复制",
+        copyFailed: "复制失败",
+        close: "关闭分享弹窗",
+        generating: "正在生成分享图...",
+        previewAlt: "文章《{title}》的分享图预览",
+        failed: "分享图生成失败，请重试",
+        download: "下载分享图",
+        retry: "重试",
+        author: "作者",
+        scanToRead: "扫码阅读全文"
+    },
     blogNavi: {
         next: "下一篇",
         prev: "上一篇"

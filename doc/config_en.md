@@ -24,6 +24,9 @@
     * `depth`: Table of contents depth
 * `blogNavi`
     * `enable`: Enable page navigation at the bottom of the blog
+* `share`
+    * `enable`: Enable the share block at the bottom of articles (copy link / generate a share poster with a QR code; the poster follows the light and dark theme). **A config file without the `share` field is treated as enabled**; set `enable: false` to turn it off
+    * `includeCover`: Include the article cover in the share poster (falls back to a no-cover layout when the cover is missing or fails to load)
 * `externalLink`
     * `enable`: Ask for confirmation before following a link to another site ("Continue" / "Stay here", enabled by default); subdomains of the same root domain (e.g. `www.example.com` for `example.com`) are not treated as external, and middle-click / Ctrl-click, `download` links and `mailto:` / `tel:` are never intercepted
 * `comments`

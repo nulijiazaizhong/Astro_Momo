@@ -14,6 +14,11 @@ export type SiteConfig = {
     blogNavi: {
         enable: boolean;
     };
+    /** 缺省视为开启：老配置文件没有这个字段时功能仍在，`enable: false` 才关闭 */
+    share?: {
+        enable: boolean;
+        includeCover?: boolean;
+    };
     externalLink?: {
         enable: boolean;
     };

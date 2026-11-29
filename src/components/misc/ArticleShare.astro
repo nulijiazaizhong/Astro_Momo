@@ -1,0 +1,631 @@
+---
+/**
+ * 文章分享区块：复制链接 / 生成带二维码的分享海报（Canvas 绘制，跟随深浅色主题）。
+ *
+ * 开关在 `siteConfig.share`；关闭时整块不渲染、脚本不引入。
+ * 卡片与弹窗都在 swup 容器里（每页重建，文案跟随语言），初始化挂在 registerPageInit 上，
+ * 文档级监听只在首屏注册一次并按 id 现取节点（换页后拿到的是新节点，不需要重新绑定）。
+ */
+import { Icon } from "astro-icon/components";
+import { i18n } from "astro:config/client";
+import i18nit from "@i18n/translation";
+import { getImage } from "astro:assets";
+import { siteConfig, profileConfig } from "@/config";
+import { getLocalImage } from "@utils/localImages";
+
+interface Props {
+    title: string;
+    description?: string;
+    /** 海报上显示的日期（YYYY-MM-DD） */
+    published: string;
+    /** 文章路径（不含 origin），运行时与 location.origin 拼成绝对地址 */
+    postPath: string;
+    /** 封面 <img> 选择器；不传（或配置关闭）时海报走无封面排版 */
+    coverSelector?: string;
+    class?: string;
+}
+
+const { title, description = "", published, postPath, coverSelector } = Astro.props;
+const className = Astro.props.class ?? "";
+
+const currentLang = Astro.currentLocale || i18n!.defaultLocale;
+const t = i18nit(currentLang);
+
+// 配置开关：includeCover 关闭时不读封面；封面缺失由海报生成侧自动降级
+const effectiveCoverSelector =
+    siteConfig.share?.includeCover !== false && coverSelector ? coverSelector : undefined;
+
+// 头像：src/ 下的本地图走图片管线转成可 fetch 的地址，失败就退化成海报里的首字母圆
+let avatarUrl = "";
+try {
+    const meta = profileConfig.avatar ? await getLocalImage(profileConfig.avatar) : undefined;
+    if (meta) {
+        const optimized = await getImage({ src: meta, width: 160, format: "png" });
+        avatarUrl = optimized.src;
+    }
+} catch {
+    // 头像缺失不影响分享功能
+}
+---
+
+<section
+    data-reveal="rise"
+    data-article-share
+    data-title={title}
+    data-description={description}
+    data-author={profileConfig.name}
+    data-published={published}
+    data-site-title={siteConfig.title}
+    data-post-path={postPath}
+    data-cover-selector={effectiveCoverSelector}
+    data-avatar-url={avatarUrl || undefined}
+    data-label-author={t("share.author")}
+    data-label-scan={t("share.scanToRead")}
+    data-label-copy-success={t("share.copySuccess")}
+    data-label-copy-failed={t("share.copyFailed")}
+    aria-labelledby="article-share-title"
+    class={`momo-card relative py-5 px-6 ${className}`}
+>
+    <div class="relative z-1 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+        <div class="flex min-w-0 flex-1 items-center gap-3.5">
+            <div
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-[var(--momo-radius-lg)] bg-[var(--accent-soft)] text-[var(--link-color)]"
+                aria-hidden="true"
+            >
+                <Icon name="material-symbols:share-outline" class="text-2xl" />
+            </div>
+            <div class="flex min-w-0 flex-col">
+                <h2
+                    id="article-share-title"
+                    class="m-0 truncate text-base font-bold leading-snug text-[var(--text-color)]"
+                >
+                    {t("share.title")}
+                </h2>
+                <p class="m-0 mt-0.5 line-clamp-2 text-sm leading-snug text-[var(--text-color-70)]">
+                    {t("share.description")}
+                </p>
+            </div>
+        </div>
+
+        <div class="flex w-full shrink-0 items-center justify-end gap-2.5 sm:w-auto">
+            <button type="button" class="momo-btn momo-btn--primary" data-share-open>
+                <Icon name="material-symbols:share-outline" />
+                {t("share.button")}
+            </button>
+        </div>
+    </div>
+
+    <span
+        class="pointer-events-none absolute right-6 top-1/2 -translate-y-1/2 select-none text-[var(--text-color)] opacity-5"
+        aria-hidden="true"
+    >
+        <Icon name="material-symbols:share" class="h-30 w-30" />
+    </span>
+</section>
+
+<div
+    id="article-share-dialog"
+    class="pointer-events-none fixed inset-0 z-[var(--momo-z-modal)]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="article-share-dialog-title"
+    inert
+>
+    <div class="share-backdrop absolute inset-0" aria-hidden="true"></div>
+
+    <div class="absolute inset-0 flex items-center justify-center p-4" data-share-surface>
+        <div class="share-panel momo-panel w-full max-w-xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-4">
+                <div class="min-w-0">
+                    <h2
+                        id="article-share-dialog-title"
+                        class="m-0 text-lg font-bold leading-snug text-[var(--text-color)]"
+                    >
+                        {t("share.title")}
+                    </h2>
+                    <p class="m-0 mt-1 text-sm leading-snug text-[var(--text-color-70)]">
+                        {t("share.description")}
+                    </p>
+                </div>
+                <button
+                    type="button"
+                    class="momo-btn momo-icon-btn momo-btn--ghost shrink-0"
+                    data-share-close
+                    aria-label={t("share.close")}
+                >
+                    <Icon name="material-symbols:close-rounded" class="text-xl" />
+                </button>
+            </div>
+
+            <div class="share-body" data-share-body data-state="idle">
+                <div class="share-status" data-block="generating">
+                    <span class="share-spinner" aria-hidden="true"></span>
+                    <p>{t("share.generating")}</p>
+                </div>
+                <div class="share-preview" data-block="ready">
+                    <img data-share-preview alt={t("share.previewAlt", { title })} />
+                </div>
+                <div class="share-status share-status--error" data-block="error" role="alert">
+                    <Icon name="material-symbols:error-outline-rounded" class="text-4xl" />
+                    <p>{t("share.failed")}</p>
+                </div>
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <button type="button" class="momo-btn" data-share-copy>
+                    <Icon name="material-symbols:link-rounded" data-copy-icon="link" />
+                    <Icon name="material-symbols:check-rounded" class="hidden" data-copy-icon="check" />
+                    <span data-copy-label>{t("share.copyLink")}</span>
+                </button>
+                <button type="button" class="momo-btn momo-btn--primary" data-share-download>
+                    <Icon name="material-symbols:download-rounded" />
+                    {t("share.download")}
+                </button>
+                <button type="button" class="momo-btn momo-btn--primary" data-share-retry hidden>
+                    <Icon name="material-symbols:refresh-rounded" />
+                    {t("share.retry")}
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+import { registerPageInit } from '@utils/pageInit';
+import { lockPageScroll, unlockPageScroll } from '@utils/scrollLock';
+import { generateSharePoster, getSharePosterPalette, sanitizeFilename } from '@utils/sharePoster';
+
+const DIALOG_ID = 'article-share-dialog';
+const GLOBAL_FLAG = '__momoArticleShare';
+
+type PosterState = 'idle' | 'generating' | 'ready' | 'error';
+
+// 模块级状态：脚本带 src（模块表去重 ⇒ 换页不会重跑），但弹窗节点每页都是新的。
+// 换页时由 astro:after-swap 统一作废，避免上一篇的海报被带到下一篇。
+let posterToken = 0;
+let posterAbort: AbortController | null = null;
+let posterUrl: string | null = null;
+let posterState: PosterState = 'idle';
+let copyTimer: number | null = null;
+let locked = false;
+
+const dialogEl = () => document.getElementById(DIALOG_ID);
+const shareRoot = () => document.querySelector<HTMLElement>('[data-article-share]');
+const isOpen = () => {
+    const dialog = dialogEl();
+    return !!dialog && dialog.classList.contains('is-open');
+};
+
+function revokePoster() {
+    if (posterUrl) {
+        URL.revokeObjectURL(posterUrl);
+        posterUrl = null;
+    }
+}
+
+function invalidatePoster() {
+    posterToken++;
+    posterAbort?.abort();
+    posterAbort = null;
+    posterState = 'idle';
+    revokePoster();
+}
+
+/** 文章路径 → 当前站点下的绝对地址（跟随访问时的域名，本地预览也能扫） */
+function absolutePostUrl(path: string): string {
+    if (/^[a-z][a-z0-9+.-]*:\/\//i.test(path) || path.startsWith('//')) return path;
+    const clean = path.startsWith('/') ? path : `/${path}`;
+    return `${window.location.origin}${clean}`.split('?')[0].split('#')[0];
+}
+
+function renderState() {
+    const dialog = dialogEl();
+    if (!dialog) return;
+
+    const body = dialog.querySelector<HTMLElement>('[data-share-body]');
+    if (body) body.dataset.state = posterState;
+
+    const download = dialog.querySelector<HTMLButtonElement>('[data-share-download]');
+    const retry = dialog.querySelector<HTMLButtonElement>('[data-share-retry]');
+    if (download) {
+        // 生成中也留着下载按钮（置灰），只有失败才换成重试
+        download.hidden = posterState === 'error';
+        download.disabled = posterState !== 'ready';
+    }
+    if (retry) retry.hidden = posterState !== 'error';
+
+    const preview = dialog.querySelector<HTMLImageElement>('[data-share-preview]');
+    if (preview && posterUrl && preview.getAttribute('src') !== posterUrl) {
+        preview.src = posterUrl;
+    }
+}
+
+async function startGenerate() {
+    const root = shareRoot();
+    if (!root || !isOpen()) return;
+
+    posterAbort?.abort();
+    posterAbort = new AbortController();
+    const token = ++posterToken;
+    posterState = 'generating';
+    revokePoster();
+    renderState();
+
+    try {
+        const data = root.dataset;
+
+        let coverUrl: string | undefined;
+        const selector = data.coverSelector;
+        if (selector) {
+            const img = document.querySelector<HTMLImageElement>(selector);
+            coverUrl = img?.currentSrc || img?.src || undefined;
+        }
+
+        const blob = await generateSharePoster({
+            title: data.title || '',
+            description: data.description || '',
+            author: data.author || '',
+            published: data.published || '',
+            siteTitle: data.siteTitle || '',
+            url: absolutePostUrl(data.postPath || window.location.pathname),
+            coverUrl,
+            avatarUrl: data.avatarUrl || undefined,
+            labels: {
+                author: data.labelAuthor || '',
+                scanToRead: data.labelScan || '',
+            },
+            palette: getSharePosterPalette(),
+            signal: posterAbort.signal,
+        });
+
+        if (token !== posterToken) return;
+        posterUrl = URL.createObjectURL(blob);
+        posterState = 'ready';
+        renderState();
+    } catch {
+        // 中途换页 / 换主题的作废不进错误态
+        if (token === posterToken) {
+            posterState = 'error';
+            renderState();
+        }
+    }
+}
+
+function openShare() {
+    const dialog = dialogEl();
+    if (!dialog) return;
+
+    dialog.removeAttribute('inert');
+    dialog.classList.add('is-open');
+    if (!locked) {
+        lockPageScroll();
+        locked = true;
+    }
+    renderState();
+    dialog.querySelector<HTMLElement>('[data-share-close]')?.focus({ preventScroll: true });
+    if (posterState !== 'ready') void startGenerate();
+}
+
+function closeShare(restoreFocus = true) {
+    const dialog = dialogEl();
+    if (!dialog || !dialog.classList.contains('is-open')) return;
+
+    dialog.classList.remove('is-open');
+    dialog.setAttribute('inert', '');
+    if (locked) {
+        unlockPageScroll();
+        locked = false;
+    }
+    if (restoreFocus) {
+        shareRoot()?.querySelector<HTMLElement>('[data-share-open]')?.focus({ preventScroll: true });
+    }
+}
+
+async function copyPostLink() {
+    const root = shareRoot();
+    const dialog = dialogEl();
+    const label = dialog?.querySelector<HTMLElement>('[data-copy-label]');
+    if (!root || !label) return;
+
+    if (label.dataset.original === undefined) {
+        label.dataset.original = label.textContent || '';
+    }
+
+    const showFeedback = (text: string, ok: boolean) => {
+        label.textContent = text;
+        dialog?.querySelector('[data-copy-icon="link"]')?.classList.toggle('hidden', ok);
+        dialog?.querySelector('[data-copy-icon="check"]')?.classList.toggle('hidden', !ok);
+        if (copyTimer) clearTimeout(copyTimer);
+        copyTimer = window.setTimeout(() => {
+            label.textContent = label.dataset.original || '';
+            dialog?.querySelector('[data-copy-icon="link"]')?.classList.remove('hidden');
+            dialog?.querySelector('[data-copy-icon="check"]')?.classList.add('hidden');
+            copyTimer = null;
+        }, 2000);
+    };
+
+    const ok = await writeClipboard(
+        absolutePostUrl(root.dataset.postPath || window.location.pathname),
+    );
+    showFeedback(
+        ok
+            ? root.dataset.labelCopySuccess || 'OK'
+            : root.dataset.labelCopyFailed || 'Failed',
+        ok,
+    );
+}
+
+/**
+ * 复制到剪贴板：优先现代 Clipboard API；非安全上下文（HTTP 部署下 navigator.clipboard
+ * 不存在）或权限被拒时退回临时 textarea + execCommand，保证复制在各种环境都可用。
+ */
+async function writeClipboard(text: string): Promise<boolean> {
+    if (navigator.clipboard && window.isSecureContext) {
+        try {
+            await navigator.clipboard.writeText(text);
+            return true;
+        } catch {
+            // 权限被拒等情况：走回退
+        }
+    }
+
+    try {
+        const active = document.activeElement;
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.top = '0';
+        textarea.style.left = '0';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, text.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(textarea);
+        // textarea 抢走的焦点还给弹窗里的按钮，焦点陷阱才不会断
+        if (active instanceof HTMLElement && active.isConnected) {
+            active.focus({ preventScroll: true });
+        }
+        return copied;
+    } catch {
+        return false;
+    }
+}
+
+function downloadPoster() {
+    if (!posterUrl) return;
+    const title = shareRoot()?.dataset.title || 'article-share';
+    const link = document.createElement('a');
+    link.href = posterUrl;
+    link.download = `${sanitizeFilename(title)}.png`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+
+function initShare() {
+    const dialog = dialogEl();
+    if (!dialog) return;
+
+    // onclick 赋值保证幂等：换页后节点是新的，重复 init 也不会叠加监听
+    const openBtn = shareRoot()?.querySelector<HTMLElement>('[data-share-open]');
+    if (openBtn) openBtn.onclick = () => openShare();
+
+    dialog.querySelector<HTMLElement>('[data-share-close]')!.onclick = () => closeShare();
+    dialog.querySelector<HTMLElement>('[data-share-copy]')!.onclick = () => void copyPostLink();
+    dialog.querySelector<HTMLElement>('[data-share-download]')!.onclick = () => downloadPoster();
+    dialog.querySelector<HTMLElement>('[data-share-retry]')!.onclick = () => void startGenerate();
+
+    renderState();
+}
+
+function bindDocumentLevel() {
+    const win = window as unknown as Record<string, boolean | undefined>;
+    if (win[GLOBAL_FLAG]) return;
+    win[GLOBAL_FLAG] = true;
+
+    // 点面板外面的空白处关闭（点面板本身不关）
+    document.addEventListener('click', (event) => {
+        if (!isOpen()) return;
+        const node = event.target instanceof Element ? event.target : null;
+        if (!node) return;
+        if (node.closest('[data-share-close]')) return;
+        const surface = node.closest('[data-share-surface]');
+        if (surface && !node.closest('.share-panel')) closeShare();
+    });
+
+    // Esc 关闭 + Tab 焦点陷阱
+    document.addEventListener('keydown', (event) => {
+        const dialog = dialogEl();
+        if (!dialog || !dialog.classList.contains('is-open')) return;
+
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            closeShare();
+            return;
+        }
+        if (event.key !== 'Tab') return;
+
+        const buttons = Array.from(dialog.querySelectorAll<HTMLElement>('button'));
+        if (buttons.length === 0) return;
+        const first = buttons[0];
+        const last = buttons[buttons.length - 1];
+        const active = document.activeElement;
+        const outside = !(active instanceof Node) || !dialog.contains(active);
+
+        if (event.shiftKey && (outside || active === first)) {
+            event.preventDefault();
+            last.focus({ preventScroll: true });
+        } else if (!event.shiftKey && (outside || active === last)) {
+            event.preventDefault();
+            first.focus({ preventScroll: true });
+        }
+    });
+
+    // 换页兜底：弹窗节点被换掉时放掉滚动锁、作废上一篇的海报
+    document.addEventListener('astro:after-swap', () => {
+        const dialog = dialogEl();
+        if (locked && (!dialog || !dialog.classList.contains('is-open'))) {
+            unlockPageScroll();
+            locked = false;
+        }
+        invalidatePoster();
+        if (copyTimer) {
+            clearTimeout(copyTimer);
+            copyTimer = null;
+        }
+    });
+
+    // 主题切换：弹窗开着就按新主题重画，关着就作废，下次打开重新生成
+    const themeKey = () => {
+        const el = document.documentElement;
+        return `${el.getAttribute('data-theme') || 'light'}|${el.classList.contains('system-theme')}`;
+    };
+    let theme = themeKey();
+    new MutationObserver(() => {
+        const next = themeKey();
+        if (next === theme) return;
+        theme = next;
+        if (isOpen()) void startGenerate();
+        else invalidatePoster();
+    }).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['data-theme', 'class'],
+    });
+}
+
+bindDocumentLevel();
+// 首屏 + 每次换页（swup 下首屏没有 astro:page-load，见 @utils/pageInit）
+registerPageInit(initShare);
+</script>
+
+<style>
+    /* 卡片水印：右侧大图标，压到几乎看不见才不跟正文抢注意力 */
+    .share-backdrop {
+        background-color: rgba(0, 0, 0, 0.35);
+        -webkit-backdrop-filter: blur(2px);
+        transition: opacity var(--momo-t-base) var(--momo-ease-out);
+    }
+
+    /* ⚠️ 压缩器会合并 backdrop-filter 与 -webkit 前缀版，标准属性必须单独放进 @supports */
+    @supports (backdrop-filter: blur(1px)) {
+        .share-backdrop {
+            backdrop-filter: blur(2px);
+        }
+    }
+
+    #article-share-dialog {
+        visibility: hidden;
+        transition: visibility 0s linear var(--momo-t-base);
+    }
+
+    #article-share-dialog.is-open {
+        visibility: visible;
+        pointer-events: auto;
+        transition: visibility 0s;
+    }
+
+    #article-share-dialog.is-open .share-backdrop {
+        opacity: 1;
+    }
+
+    /* 弹窗本体：打开带一点点过冲，关闭走普通收尾（反向过冲会看着抖） */
+    .share-panel {
+        max-height: calc(100dvh - 2rem);
+        display: flex;
+        flex-direction: column;
+        transform-origin: center;
+        transition:
+            opacity var(--momo-t-base) var(--momo-ease-out),
+            scale var(--momo-t-base) var(--momo-ease-out);
+    }
+
+    #article-share-dialog.is-open .share-panel {
+        opacity: 1;
+        scale: 1;
+        transition:
+            opacity var(--momo-t-base) var(--momo-ease-out),
+            scale var(--momo-t-base) var(--momo-ease-pop);
+    }
+
+    .share-body {
+        min-height: 10rem;
+        overflow: auto;
+    }
+
+    /* 三种状态互斥显示；idle（还没打开过）三块全隐 */
+    .share-body [data-block] {
+        display: none;
+    }
+
+    .share-body[data-state='generating'] [data-block='generating'],
+    .share-body[data-state='ready'] [data-block='ready'],
+    .share-body[data-state='error'] [data-block='error'] {
+        display: flex;
+    }
+
+    .share-status {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: var(--momo-space-3);
+        min-height: 12rem;
+        padding: var(--momo-space-6) var(--momo-space-4);
+        text-align: center;
+        color: var(--text-color-70);
+        font-size: var(--momo-font-size-md);
+    }
+
+    .share-status--error {
+        color: var(--error-text-color);
+    }
+
+    .share-spinner {
+        width: 2rem;
+        height: 2rem;
+        border: 3px solid var(--border-color);
+        border-top-color: var(--link-color);
+        border-radius: 50%;
+        animation: share-spin 0.8s linear infinite;
+    }
+
+    @keyframes share-spin {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .share-preview {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: var(--momo-space-3);
+        background-color: var(--bg-color);
+        border: 1px solid var(--border-color);
+        border-radius: var(--momo-radius-lg);
+    }
+
+    .share-preview img {
+        display: block;
+        max-width: 100%;
+        max-height: min(50dvh, 36rem);
+        width: auto;
+        height: auto;
+        border-radius: var(--momo-radius-md);
+        object-fit: contain;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        #article-share-dialog,
+        .share-backdrop,
+        .share-panel {
+            transition-duration: 1ms;
+            transition-delay: 0s;
+        }
+
+        .share-spinner {
+            animation-duration: 3s;
+        }
+    }
+</style>
