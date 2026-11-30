@@ -44,6 +44,7 @@
     "svelte": "^5.46.0",
     "tailwindcss": "^4.1.13",
     "typescript": "^5.9.3",
+    "undici": "^8.10.0",
     "unist-util-visit": "^5.0.0"
   },
   "devDependencies": {
