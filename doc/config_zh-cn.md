@@ -93,3 +93,16 @@
 * `translation.ts`：`i18nit(lang)` 返回 `t(key, params)` 翻译函数，支持 `{name}` 形式的参数替换，缺失时回退默认语言
 
 **各个页面的 Cover 文案（`cover.title` / `cover.subTitle`）已经移动到 `src/config.ts` 的 `i18nConfig.translations` 中**，`src/i18n/language/*.ts` 会直接引用它，因此修改首页、归档、关于、友链页的大标题和副标题时，请改 `src/config.ts`，不需要再改语言文件。
+
+## 官方资讯自动同步
+
+`.github/workflows/sync-news.yml` 每 15 分钟调用 Go API 的 `/api/v1/news/list`，并通过 `/api/v1/other/translation` 将 SCS Software、TruckersMP 的标题、摘要和正文翻译成中文，写入 `src/content/blog/<slug>/zh-cn.md`，一次提交全部变更并触发 GitHub Pages 构建。Go API 必须启用 Index-Translate 或百度翻译；翻译失败时工作流会停止，不会发布英文替代内容。
+
+正文按 1000 字节分段翻译，避免长文本在模型侧超时；HTML 标签使用数字占位符保护，异常时会改用字母标记或逐文本段翻译，译文中的图片、链接和排版会保留。`src/content/blog/news-state.json` 记录源内容哈希，未变化的文章不会重复翻译。
+
+使用前在仓库设置中配置：
+
+* **Variables → `TMP_API_BASE_URL`**：Go API 的公开地址，例如 `https://api.example.com`；可包含 `/api/v1`。
+* **Secrets → `TMP_API_KEY`**（可选）：API 启用 `API_KEY` 鉴权时填写同一个密钥。
+
+`script/build-news-posters.mjs` 在 `pnpm build` 时为同步文章生成 `/share/<slug>.png`，包含封面、标题、摘要、日期、作者和文章二维码。AstrBot 插件直接发送该海报及 `/blog/<slug>/` 链接。本地可设置同样的两个环境变量后执行 `node script/sync-news.mjs` 验证同步。若本机需要通过代理下载 FeedBurner 或封面，可在构建前设置 `HTTPS_PROXY`；海报脚本会通过该代理获取远程图片，未设置时保持直连。

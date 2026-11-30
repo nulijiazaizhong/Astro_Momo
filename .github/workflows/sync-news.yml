@@ -1,0 +1,38 @@
+name: Sync official news
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-official-news
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch API and write articles
+        env:
+          TMP_API_BASE_URL: ${{ vars.TMP_API_BASE_URL }}
+          TMP_API_KEY: ${{ secrets.TMP_API_KEY }}
+        run: node script/sync-news.mjs
+
+      - name: Commit new and updated articles
+        run: |
+          if git diff --quiet -- src/content/blog; then
+            echo "No news changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/blog
+          git commit -m "content: sync official news"
+          git push
