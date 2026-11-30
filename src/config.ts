@@ -109,6 +109,7 @@ export const i18nConfig: I18nConfig = {
 };
 
 export const friendLinkConfig: FriendLink[] = [
+    // —— 车队入口 ——
     {
         name: '晚安',
         avatar: 'https://tuchuang.goodnightan.com/PicGo/b_aba524cdb5fa5660ac828b373b6e73e8.jpg',
@@ -116,15 +117,150 @@ export const friendLinkConfig: FriendLink[] = [
         description: '啥都会一点的鼠鼠' // One-line description; empty string if not needed
     },
     {
+        name: '夜安车队引导页',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/team-logo.jpg',
+        url: 'https://yean.team/',
+        description: '夜安车队的所有入口都在这里'
+    },
+    {
+        name: '夜安车队博客',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/team-logo.jpg',
+        url: 'https://blog.yean.team',
+        description: '车队博客主页'
+    },
+    {
+        name: '中国夜安车队文档库',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/yean-pan.png',
+        url: 'https://docs.yean.team',
+        description: '车队专用网盘'
+    },
+    {
         name: 'TruckersMP',
         avatar: 'https://tuchuang.goodnightan.com/PicGo/TruckersMP-logo.png',
-        url: 'https://www.truckersmp.com',
-        description: 'The largest Online Platform for ETS2 and ATS'
+        url: 'https://truckersmp.com/vtc/73702',
+        description: '车队在 TruckersMP 的主页'
     },
+    {
+        name: 'QQ 群',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/QQ.png',
+        url: 'http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=zIvBSvLDRr4MvqFSHcioDwS090ljUYHT&authKey=THHoVVpDZWHfnpZoNf57rDWzwrXmTWtnlN70ljCM6cG9eZ5KTIJcTxrvc7%2B7YdVI&noverify=0&group_code=793752494',
+        description: '扫码加入车队 QQ 群（793752494）'
+    },
+    {
+        name: 'KOOK',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/kook.png',
+        url: 'https://kook.vip/MYHo3p',
+        description: '车队 KOOK 语音频道'
+    },
+    {
+        name: 'bilibili',
+        avatar: '',
+        url: 'https://space.bilibili.com/3546859574397164',
+        description: '车队 bilibili 主页'
+    },
+    {
+        name: '抖音',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/douyin.png',
+        url: 'https://www.douyin.com/user/MS4wLjABAAAA8NO4uQlBfZmboh-dXlbOTEKssNhQIXPDEbG-MAyQCfSsBdrnnizlF3HG-fAAZ4as?from_tab_name=main',
+        description: '车队抖音主页'
+    },
+    {
+        name: '快手',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/kuaishou.png',
+        url: 'https://www.kuaishou.com/profile/3x2gucbvyvfpmiu',
+        description: '车队快手主页'
+    },
+    // —— 官方站点 ——
+    {
+        name: 'scs blog',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/SCS_Software_logo.png',
+        url: 'https://blog.scssoft.com/',
+        description: 'SCS 的官方博客'
+    },
+    {
+        name: 'SCS Software 论坛',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/SCS_Software_logo.png',
+        url: 'https://forum.scssoft.com/',
+        description: 'SCS 官方论坛'
+    },
+    {
+        name: 'WORLD OF TRUCKS',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/WORLD%20OF%20TRUCKS.png',
+        url: 'https://www.worldoftrucks.com/',
+        description: '卡车世界外部任务官网'
+    },
+    // —— MOD 与工具 ——
     {
         name: 'Promods',
         avatar: 'https://tuchuang.goodnightan.com/PicGo/promods_512px.png',
-        url: 'https://promods.net',
-        description: 'The largest multiplayer mod for ETS2 and ATS'
+        url: 'https://promods.net/',
+        description: '较为出名的 mod 官网'
+    },
+    {
+        name: 'ETS2.LT',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/favicon-ets2.lt-2-192x192.jpg',
+        url: 'https://ets2.lt/',
+        description: '国外 mod 整合平台'
+    },
+    {
+        name: 'stmods.org',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/stmods.png',
+        url: 'https://stmods.org/euro_truck_simulator_2/',
+        description: '国外 mod 整合平台'
+    },
+    {
+        name: 'GUMROAD',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/GUMROAD.png',
+        url: 'https://gumroad.com/',
+        description: '付费 mod 整合平台'
+    },
+    {
+        name: 'Project Next-Gen',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/Project-Next-Gen.jpg',
+        url: 'https://www.facebook.com/DamianSVW/',
+        description: 'PNG 画质 mod 官方地址'
+    },
+    {
+        name: 'truck-tools',
+        avatar: '',
+        url: 'https://github.com/CoffeSiberian/truck-tools',
+        description: '最新的欧卡 / 美卡修改器（tags 版本）'
+    },
+    {
+        name: 'F-MOD',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/FMOD.png',
+        url: 'https://github.com/Baldywaldy09/ts-fmod-plugin-v2',
+        description: '声浪、语音导航修改程序'
+    },
+    {
+        name: 'ETS2Lane-Assist',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/ETS2LA.png',
+        url: 'https://github.com/ETS2LA/Euro-Truck-Simulator-2-Lane-Assist',
+        description: '欧卡的辅助驾驶程序'
+    },
+    {
+        name: 'Project-ALM',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/Project-ALM.png',
+        url: 'https://discord.com/channels/737213060233822269/832946098372476959',
+        description: '简易车辆代码添加 / 修改工具'
+    },
+    // —— 外部任务与插件 ——
+    {
+        name: 'DBus World',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/DBus-World.png',
+        url: 'https://dbusworld.com/',
+        description: '欧卡大巴插件（TMP 可用）'
+    },
+    {
+        name: 'TrucksBook',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/TrucksBook.png',
+        url: 'https://trucksbook.eu/',
+        description: '外部任务公司'
+    },
+    {
+        name: 'TAA 作者主页',
+        avatar: 'https://tuchuang.goodnightan.com/PicGo/TAA.png',
+        url: 'https://www.patreon.com/SnowyMoon_io',
+        description: 'TAA 插件作者主页（赞助地址）'
     }
 ]
