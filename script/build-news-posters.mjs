@@ -3,9 +3,18 @@ import path from 'node:path';
 import QRCode from 'qrcode';
 import sharp from 'sharp';
 import { ProxyAgent } from 'undici';
+import { Resvg } from '@resvg/resvg-js';
 
 const proxyURL = process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy;
 const proxyAgent = proxyURL ? new ProxyAgent(proxyURL) : undefined;
+const posterFont = {
+    fontFiles: [
+        path.resolve('src/assets/fonts/poster-regular.otf'),
+        path.resolve('src/assets/fonts/poster-bold.otf'),
+    ],
+    loadSystemFonts: false,
+    defaultFontFamily: 'Noto Sans CJK SC',
+};
 const WIDTH = 1080;
 const PADDING = 64;
 const TEXT_WIDTH = WIDTH - PADDING * 2;
@@ -13,7 +22,7 @@ const blogDir = path.resolve('src/content/blog');
 const outputDir = path.resolve('dist/share');
 const configSource = await readFile(path.resolve('src/config.ts'), 'utf8');
 const siteTitle = configValue(configSource, 'title') || '夜安车队';
-const rootSiteUrl = (configValue(configSource, 'rootSiteUrl') || 'https://clog.yean.team').replace(/\/+$/, '');
+const rootSiteUrl = (configValue(configSource, 'rootSiteUrl') || 'https://blog.yean.team').replace(/\/+$/, '');
 const profileName = /name:\s*"([^"]+)"/.exec(configSource.split('export const profileConfig')[1] || '')?.[1] || siteTitle;
 
 await mkdir(outputDir, { recursive: true });
@@ -37,7 +46,8 @@ for (const entry of entries) {
         color: { dark: '#17191cff', light: '#ffffffff' },
     });
     const svg = posterSVG({ ...frontmatter, slug, cover, avatar, qrCode });
-    await sharp(Buffer.from(svg)).png({ compressionLevel: 9, palette: true, quality: 90 }).toFile(path.join(outputDir, `${slug}.png`));
+    const rendered = new Resvg(svg, { font: posterFont }).render().asPng();
+    await sharp(rendered).png({ compressionLevel: 9, palette: true, quality: 90 }).toFile(path.join(outputDir, `${slug}.png`));
     console.log(`分享海报：/share/${slug}.png`);
 }
 

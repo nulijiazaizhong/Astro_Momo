@@ -14,7 +14,7 @@ export const siteConfig: SiteConfig = {
         "zh-cn": "这里是夜安车队的引导页,本车队是由一群热爱欧洲卡车模拟2这款游戏和使用TruckersMP联机平台所创立的自由、松散的车队",
         en: "This is the landing page for the Ye'an Trucking Crew, a free and informal crew founded by a group of enthusiasts of the game “Euro Truck Simulator 2” and the TruckersMP online platform.",
     },
-    rootSiteUrl: "https://clog.yean.team", // Root URL, used for absolute URLs in SEO and social sharing
+    rootSiteUrl: "https://blog.yean.team", // Root URL, used for absolute URLs in SEO and social sharing
 
     favicon: "/favicon/favicon.ico", // Favicon path, relative to the /public directory
 

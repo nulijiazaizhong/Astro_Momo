@@ -64,7 +64,7 @@ console.log(`资讯同步完成：接口返回 ${payload.data.length} 篇，翻�
 async function getAPI(pathname, text) {
     const query = text === undefined ? '' : `?text=${encodeURIComponent(text)}`;
     let lastError;
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 5; attempt++) {
         try {
             const response = await fetch(`${apiBase}${pathname}${query}`, { headers, signal: AbortSignal.timeout(45_000) });
             const detail = await response.text();
@@ -79,7 +79,7 @@ async function getAPI(pathname, text) {
         } catch (error) {
             lastError = error;
         }
-        if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 1000 * (attempt + 1)));
+        if (attempt < 4) await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** attempt));
     }
     throw lastError;
 }
