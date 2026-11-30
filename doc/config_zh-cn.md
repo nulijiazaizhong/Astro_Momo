@@ -96,7 +96,7 @@
 
 ## 官方资讯自动同步
 
-`.github/workflows/sync-news.yml` 每 15 分钟调用 Go API 的 `/api/v1/news/list`，并通过 `/api/v1/other/translation` 将 SCS Software、TruckersMP 的标题、摘要和正文翻译成中文，写入 `src/content/blog/<slug>/zh-cn.md`，一次提交全部变更并触发 GitHub Pages 构建。Go API 必须启用 Index-Translate 或百度翻译；翻译失败时工作流会停止，不会发布英文替代内容。
+`.github/workflows/sync-news.yml` 每 15 分钟调用 Go API 的 `/api/v1/news/list`，并通过 `/api/v1/other/translation` 将 SCS Software、TruckersMP 的标题、摘要和正文翻译成中文，写入 `src/content/blog/<slug>/zh-cn.md`，一次提交全部变更并触发 EO 构建。Go API 必须启用 Index-Translate 或百度翻译；翻译失败时工作流会停止，不会发布英文替代内容。
 
 正文按 1000 字节分段翻译，避免长文本在模型侧超时；HTML 标签使用数字占位符保护，异常时会改用字母标记或逐文本段翻译，译文中的图片、链接和排版会保留。`src/content/blog/news-state.json` 记录源内容哈希，未变化的文章不会重复翻译。
 
