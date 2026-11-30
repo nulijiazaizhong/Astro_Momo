@@ -123,52 +123,10 @@ export const friendLinkConfig: FriendLink[] = [
         description: '夜安车队的所有入口都在这里'
     },
     {
-        name: '夜安车队博客',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/team-logo.jpg',
-        url: 'https://blog.yean.team',
-        description: '车队博客主页'
-    },
-    {
-        name: '中国夜安车队文档库',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/yean-pan.png',
-        url: 'https://docs.yean.team',
-        description: '车队专用网盘'
-    },
-    {
         name: 'TruckersMP',
         avatar: 'https://tuchuang.goodnightan.com/PicGo/TruckersMP-logo.png',
         url: 'https://truckersmp.com/vtc/73702',
         description: '车队在 TruckersMP 的主页'
-    },
-    {
-        name: 'QQ 群',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/QQ.png',
-        url: 'http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=zIvBSvLDRr4MvqFSHcioDwS090ljUYHT&authKey=THHoVVpDZWHfnpZoNf57rDWzwrXmTWtnlN70ljCM6cG9eZ5KTIJcTxrvc7%2B7YdVI&noverify=0&group_code=793752494',
-        description: '扫码加入车队 QQ 群（793752494）'
-    },
-    {
-        name: 'KOOK',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/kook.png',
-        url: 'https://kook.vip/MYHo3p',
-        description: '车队 KOOK 语音频道'
-    },
-    {
-        name: 'bilibili',
-        avatar: '',
-        url: 'https://space.bilibili.com/3546859574397164',
-        description: '车队 bilibili 主页'
-    },
-    {
-        name: '抖音',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/douyin.png',
-        url: 'https://www.douyin.com/user/MS4wLjABAAAA8NO4uQlBfZmboh-dXlbOTEKssNhQIXPDEbG-MAyQCfSsBdrnnizlF3HG-fAAZ4as?from_tab_name=main',
-        description: '车队抖音主页'
-    },
-    {
-        name: '快手',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/kuaishou.png',
-        url: 'https://www.kuaishou.com/profile/3x2gucbvyvfpmiu',
-        description: '车队快手主页'
     },
     // —— 官方站点 ——
     {
@@ -176,12 +134,6 @@ export const friendLinkConfig: FriendLink[] = [
         avatar: 'https://tuchuang.goodnightan.com/PicGo/SCS_Software_logo.png',
         url: 'https://blog.scssoft.com/',
         description: 'SCS 的官方博客'
-    },
-    {
-        name: 'SCS Software 论坛',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/SCS_Software_logo.png',
-        url: 'https://forum.scssoft.com/',
-        description: 'SCS 官方论坛'
     },
     {
         name: 'WORLD OF TRUCKS',
@@ -243,13 +195,6 @@ export const friendLinkConfig: FriendLink[] = [
         avatar: 'https://tuchuang.goodnightan.com/PicGo/Project-ALM.png',
         url: 'https://discord.com/channels/737213060233822269/832946098372476959',
         description: '简易车辆代码添加 / 修改工具'
-    },
-    // —— 外部任务与插件 ——
-    {
-        name: 'DBus World',
-        avatar: 'https://tuchuang.goodnightan.com/PicGo/DBus-World.png',
-        url: 'https://dbusworld.com/',
-        description: '欧卡大巴插件（TMP 可用）'
     },
     {
         name: 'TrucksBook',
