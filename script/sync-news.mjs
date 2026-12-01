@@ -3,7 +3,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const TRANSLATION_REVISION = 'zh-cn-v1';
-const TRANSLATION_CHUNK_BYTES = 1000;
+// 大量连续 HTML 占位符的长分段会触发上游 502。
+const TRANSLATION_CHUNK_BYTES = 500;
 const baseUrl = String(process.env.TMP_API_BASE_URL || '').trim().replace(/\/+$/, '');
 if (!baseUrl) {
     throw new Error('请在仓库 Variables 中配置 TMP_API_BASE_URL（Go API 地址）');

@@ -6,6 +6,9 @@ on:
       - main
   schedule:
     - cron: '*/15 * * * *'
+  repository_dispatch:
+    types:
+      - official-news-updated
   workflow_dispatch:
 
 permissions:
