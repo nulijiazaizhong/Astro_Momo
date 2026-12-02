@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '5 * * * *'
   repository_dispatch:
     types:
       - official-news-updated
@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: sync-official-news
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   sync:
@@ -33,12 +33,12 @@ jobs:
 
       - name: Commit new and updated articles
         run: |
-          if git diff --quiet -- src/content/blog; then
+          git add src/content/blog
+          if git diff --cached --quiet -- src/content/blog; then
             echo "No news changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/blog
           git commit -m "content: sync official news"
           git push
