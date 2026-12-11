@@ -8,19 +8,21 @@ slugId: "american-truck-simulator-1-62-update-release-fbc93b52b734"
 category: "SCS Software"
 ---
 
-我们非常高兴地宣布，[《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/)的1.62更新现已发布，并可在Steam上获取！
+我们非常高兴地宣布，[《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 的 1.62 更新现已发布，并已在 Steam 上架！
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFRTJ_l_U8_Te08g2lzsmy24Fqk3Zb4_DqGkjeMedroR9UdL00oqTsExfDuDlpOW2196iNItQRxypYGrs-Kd2KJExu4x2EEatanWxY4XZtbMxW-7BONdwIvI4dFOEns3_kxFWitNpU61vUQcwf170QVKK355Qf1S0WeGPCN2Mi4gf9k7cnjd2Kp7IuIJQk/w640-h108/blog_ATS_1.62_UPDATE.jpg)
 
-在详细介绍新功能之前，我们要向所有参与公开测试并帮助我们报告任何错误或其他问题的用户致以诚挚的感谢，正是你们的帮助让我们得以对此次更新进行微调。现在，就让我们来看看本次更新都包含哪些内容吧。 存储！
+在详细介绍新功能之前，我们要向所有参与公开测试版并帮助我们报告漏洞或其他问题的玩家致以诚挚的感谢，正是你们的协助让我们得以对此次更新进行精细调整。现在，就让我们一起来看看本次更新都带来了哪些内容吧！
 
-####
+::youtube{id="B74lMcjCBJk"}
 
-#### 公路旅行游客信息中心更新
+#### \
 
-如果您一直在享受最近发布的 [《公路旅行：福特 DLC》](https://store.steampowered.com/app/3793200/American_Truck_Simulator_Road_Trip_Ford/) 中的全新 Atlas 功能，我们还有更多惊喜等您！
+#### 公路旅行旅游委员会更新
 
-现在，您可以在 [爱荷华州](https://store.steampowered.com/app/3025440/American_Truck_Simulator__Iowa/)、[堪萨斯州](https://store.steampowered.com/app/2298430/American_Truck_Simulator__Kansas/)、[密苏里州](https://store.steampowered.com/app/2730870/American_Truck_Simulator__Missouri/)、[科罗拉多州](https://store.steampowered.com/app/1209471/American_Truck_Simulator__Colorado/)、[俄克拉荷马州](https://store.steampowered.com/app/2209650/American_Truck_Simulator__Oklahoma/)、[阿肯色州](https://store.steampowered.com/app/2585150/American_Truck_Simulator__Arkansas/) 发现全新的游客信息中心！ [德克萨斯州](https://store.steampowered.com/app/1465750/American_Truck_Simulator__Texas/)、[华盛顿州](https://store.steampowered.com/app/1015160/American_Truck_Simulator__Washington/)和[路易斯安那州](https://store.steampowered.com/app/3012580/American_Truck_Simulator__Louisiana/)，每个州新增一个旅游委员会；此外，[内布拉斯加州](https://store.steampowered.com/app/2543810/American_Truck_Simulator__Nebraska/)将新增两个旅游委员会。每完成一项，即可获得一张新明信片！
+如果您一直在享受全新的 Atlas 在近期发布的 [Road Trip: Ford DLC](https://store.steampowered.com/app/3793200/American_Truck_Simulator_Road_Trip_Ford/) 功能中，我们为您准备了更多内容！
+
+现在您可以在 [Iowa](https://store.steampowered.com/app/3025440/American_Truck_Simulator__Iowa/)、[Kansas](https://store.steampowered.com/app/2298430/American_Truck_Simulator__Kansas/)、[Missouri](https://store.steampowered.com/app/2730870/American_Truck_Simulator__Missouri/)、[Colorado](https://store.steampowered.com/app/1209471/American_Truck_Simulator__Colorado/)、[Oklahoma](https://store.steampowered.com/app/2209650/American_Truck_Simulator__Oklahoma/)、[Arkansas](https://store.steampowered.com/app/2585150/American_Truck_Simulator__Arkansas/)、[Texas](https://store.steampowered.com/app/1465750/American_Truck_Simulator__Texas/)、[Washington](https://store.steampowered.com/app/1015160/American_Truck_Simulator__Washington/) 和 [Louisiana](https://store.steampowered.com/app/3012580/American_Truck_Simulator__Louisiana/) 发现全新的旅游景点，这些州各新增了一个旅游景点；此外，[Nebraska](https://store.steampowered.com/app/2543810/American_Truck_Simulator__Nebraska/) 将新增两个旅游景点，完成探索即可获得一张新明信片。 所有这些都已完成后！
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJTazASzPf01qkebXRDl5mLmELtw_gICoNa7Fq65LVyc4_FLQnpVhPql-2ARNFfkYafwzekdUVo-AmRszzfvUptpm_swCkqUAIFXlfV7SwXwEC1XSLE0SqkESC5C7-gz6Q10bsUViiAFpPpES8v4vHODETup5Uqw_yFHqWEz8W4_Yg1Gl-oWKmab8gqPV5/s320/02.jpg)
 
@@ -30,7 +32,7 @@ category: "SCS Software"
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAOp4t9MCqtjLHCLkC-O6foQJQ2g-bN6uzLtP-U6wue6KCZbNGi7x0VFNtV6XHlrd1HCZ7sfKR_ujeIQMf_pkiyO5CnWP67udWqj89b6bOVyWWIG4HzWoPNXDFmSttOJMXqHiKQocOrFK0j2fukMi1Eo8GUROMKPZnV-rkfPBWPZlOyLm5DYX7saeJWfmw/s320/05.jpg)
 
-但这还不是全部。为庆祝第100个 在66号公路周年纪念之际，我们还增设了66号公路跨境旅游委员会，其探索地点横跨[伊利诺伊州](https://store.steampowered.com/app/3486960/American_Truck_Simulator__Illinois/)、[密苏里州](https://store.steampowered.com/app/2730870/American_Truck_Simulator__Missouri/)、[堪萨斯州](https://store.steampowered.com/app/2298430/American_Truck_Simulator__Kansas/)、[俄克拉荷马州](https://store.steampowered.com/app/2209650/American_Truck_Simulator__Oklahoma/)、[德克萨斯州](https://store.steampowered.com/app/1465750/American_Truck_Simulator__Texas/)、[新墨西哥州](https://store.steampowered.com/app/684630/American_Truck_Simulator__New_Mexico/)、[亚利桑那州](https://store.steampowered.com/app/463740/American_Truck_Simulator__Arizona/)以及加利福尼亚州。
+但这还不是全部。为庆祝66号公路100周年，我们还将新增66号公路跨境旅游委员会，其探索地点横跨[伊利诺伊州](https://store.steampowered.com/app/3486960/American_Truck_Simulator__Illinois/)、[密苏里州](https://store.steampowered.com/app/2730870/American_Truck_Simulator__Missouri/)、[堪萨斯州](https://store.steampowered.com/app/2298430/American_Truck_Simulator__Kansas/)、[俄克拉荷马州](https://store.steampowered.com/app/2209650/American_Truck_Simulator__Oklahoma/)、[得克萨斯州](https://store.steampowered.com/app/1465750/American_Truck_Simulator__Texas/)、[新墨西哥州](https://store.steampowered.com/app/684630/American_Truck_Simulator__New_Mexico/)、[亚利桑那州](https://store.steampowered.com/app/463740/American_Truck_Simulator__Arizona/)以及加利福尼亚州。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0cwuI6jT-Omrb8yzJkCr9jHI_W6tPBf2I0NxH2qvuE5z_KD9X6dR0jwryBkslMiFhgIKAa12qcQOE_t7qEP2x9-Kgxv1wTE4Oef0WJkHzBptTOA96Od5iKoK9YCB-Yd9jlTyy32zhLiEtkeaYg4dT0xg9LwDUha8mV8E8RMwODiOuFm6Ish5ZtdxqkbOS/s320/01_EN.jpg)
 
@@ -38,27 +40,27 @@ category: "SCS Software"
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk04GRgcxqlvCXVUfxdrTQq2d5ffiFFa5_ow0KkkMRF72Z5VquyENV1ANPAjdhtqqcpeX2T5-J1PcmsubHD9_dZrzoNyMNa8mqVOTbWYZcskpURKHS3_E63x_5IRGk-OwQRSMel4bm-G-X6m48CkCCD2_m5BqSigNI_ctKhMwIlSt_LrLlaEEysBcGINvN/s320/12.jpg)
 
-如果您没有所有这些地图 即使没有购买扩展包，您仍然可以探索您所拥有州内的地点。不过，要解锁特别明信片奖励，您需要拥有“66号公路跨境旅游委员会”涵盖的所有地图扩展包，并到访与之相关的每一个探索地点。此外还有一个额外惊喜：完成该跨境旅游委员会任务，您还将获得一个特别的“66号公路空气清新剂”配饰！
+如果您没有拥有全部 有了这些地图扩展，您仍然可以探索您所拥有州内的地点。不过，要解锁特别的明信片奖励，您需要拥有“66号公路跨境旅游委员会”所涵盖的所有地图扩展，并访问与之相关的每一个探索地点。此外还有一个额外惊喜：完成这个跨境旅游委员会任务，您还将获得一个特别的“66号公路空气清新剂”配饰！
 
-如果您想了解更多详情，可以阅读关于 此新增内容 [此处](https://blog.scssoft.com/2026/10/162-update-road-trip-tourist-boards.html)。
+如果您想了解更多详情，可以阅读相关内容 补充 [此处](https://blog.scssoft.com/2026/10/162-update-road-trip-tourist-boards.html)。
 
 #### 改进后的材料系统
 
-通过此次更新，我们将继续扩展改进后的材料系统，使其适用于更多卡车内饰。全新沃尔沃 VNL 是最新加入该系列的车型，它受益于更出色的照明效果和更高的视觉质量，尤其注重不同内饰材料对光线的反应。希望您能喜欢这些全新的精美视觉效果！您可以阅读更多关于此主题的信息 [这里](https://blog.scssoft.com/2026/10/162-update-improved-material-system.html)。
+我们正通过本次更新继续扩展改进后的材料系统，并将其应用于更多卡车内饰。全新沃尔沃 VNL 是最新加入该系列的车型，它受益于更出色的照明效果和更高的视觉质量，尤其注重不同内饰材料对光线的反应方式。希望您能喜欢这些全新的精美视觉效果！您可以阅读更多关于此主题的信息 [此处](https://blog.scssoft.com/2026/10/162-update-improved-material-system.html)。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjse11ymTZb1IFvevrF_tmow05rPdaqRzB85xG5yo5gf7CKjc4I1y_4dauGvTq8P5aLL7bdli5E9_MOPiUYiDGyVeiAY-XCogfcERuyXGMvyyBW0BvPWmDbovQvCwLy-NQ4UeBDf1qsZ1YK69rJui5uGzC7N-MJ2gknxUK-L31x9OMYR7G-4wJEDaycp0F6/s320/06.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzkGTE8Bx4CSPAtoPZZ4CJlrgi2NgzcAfzCG4lk3VQ27izyySMnOkkL3amfazGLFvdOXh_FUgi2ZSLv8tGg22MqPZVInAdWUmYNY5lRhqUz5CtS2UAfJwE9clF-uX5gLMeXpQrIzmXlZ4o4xGZuxpwcdhFa0aY6TicsYJu-OZz9eW_8EnMPI-AlKHAQdcU/s320/07.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-LYdQ2s96bQASSYR2mt7UUJRElmMik-nO-NSaxeqdo86XQq6-2ZXzduTdnP7EiRB8TmRoGKuVRuPBrYu6w0vn9zEK_NadV3kD5wVq1iVIoNn6QSN2doauKP3Byyml1l0j8AARGDEXGao7KVboh2rc89V-22Z6VXNproDWqWSdn9x3m4gfKzgaSozd7qu6/s320/08.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGPBrjuMNAkTDou4YUdnmmG3wSqfiK85L8leP1DADWcDF1I2QwGRo-yKOxb0mlwXW_iMaP2nrCTtqubJZ68A2N92y1IWPuXRv1fRrx9ljiMv0_ZAsVVABak79TN-3rc3FZDAuTasV47KVRLUxmKSgTZx67R3S60dfbW3NuK_GKN3kZ-BD6EVkjeAAI6QPk/s320/09.jpg)
 
 #### 固特异轮胎包更新
 
-我们正在更新 [固特异轮胎包](https://store.steampowered.com/app/1621740/American_Truck_Simulator__Goodyear_Tires_Pack/) 的涂装，以反映公司最新的品牌形象。最新的固特异徽标和经过微调的颜色现已应用于所有涂装，使其与当前的风格保持一致 设计.
+我们正在更新[固特异轮胎包](https://store.steampowered.com/app/1621740/American_Truck_Simulator__Goodyear_Tires_Pack/)的涂装，以反映公司最新的品牌形象。最新的固特异徽标和经过微调的颜色现已应用于所有涂装，使其与当前的设计风格保持一致。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM7kE0f9fZHavn4T6MJuQNb-HYqrRt4YWQJ-Zi8vLSZQIb8dsgnGeGqHZbzFtsNv9U9FxqgPIY-gCzVp5C80WHZPO0wiDL4pfHuydqEZKvKv2L1KzKjXfBTLUdKyTwDNqUeNCEWW9-Cpnekwqv4P5euDqu4eMy_OlqP2lJE-MXBxeP_O1UztSh5h8k5Iok/s320/01.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKFYKh0wvdnkgF-2Y9Hi38qYjujU-EYyPGs833k1pZrBmfouRaeC4qWlYzQve-wIUCoW3ofLMzKWPFLLK2d2AB8Lb7XNipl9qESaYXJx7mnW8UIQBVrYODEQXYZkmIsGZSvJkRNQM6sRMRRkPqXnaaYnxf0d1CKPdMmSZVgcZ8MhEKsxWoRTLeII8cjy5c/s320/02.jpg)
 
 #### 游戏电台更新
 
-我们还为游戏电台功能中的“逃离”电台带来了更新！作为我们游戏内电台阵容中唯一适合直播的电台，“逃离”是希望与社区分享自己游戏历程的内容创作者的绝佳选择。我们已移除导致版权问题的曲目，并新增了 11 首歌曲以扩充歌单，从而提供 延长运行时间，以更好地匹配我们的其他车站。
+我们还为游戏电台功能中的“Escape”电台带来了更新！随着 在我们游戏内的电台节目中，Escape 是唯一一个流媒体安全的电台，对于希望与社区分享自己旅程的内容创作者来说，它是一个绝佳的选择。我们已移除了导致版权问题的曲目，并新增了 11 首歌曲扩充歌单，使 Escape 的播放时长更长，与其他电台更加匹配。
 
-**变更日志：**
+**更新日志：**
 
 地图
 
@@ -66,15 +68,16 @@ category: "SCS Software"
 
 车辆
 
-- 全新 2025 款沃尔沃 VNL 的改进材料系统
+- 全新 2025 款沃尔沃 VNL 的材质系统改进
 - 固特异轮胎包更新
-- 在 AI 交通中新增全新 2025 款沃尔沃 VNL 车辆
+- 添加了 全新 2025 款沃尔沃 VNL 亮相 AI 交通车辆
 
 声音
 
 - 游戏电台更新
 
-记得通过 [订阅我们的新闻通讯](https://www.scssoft.com/newsletter) 或在 [X/Twitter](https://x.com/SCSsoftware)、[Facebook](https://www.facebook.com/scssoft)、[BlueSky](https://bsky.app/profile/scssoft.com) 和 [Instagram](https://www.instagram.com/scs.software/) 上关注我们，以了解《美国卡车模拟》的最新动态。下次见，我们路上见！ 路！
+请记得通过[订阅我们的新闻通讯](https://www.scssoft.com/newsletter)或在[X/Twitter](https://x.com/SCSsoftware)、[Facebook](https://www.facebook.com/scssoft)、[BlueSky](https://bsky.app/profile/scssoft.com)和[Instagram](https://www.instagram.com/scs.software/)上关注我们，以随时了解《美国卡车模拟》的最新动态。下次见，我们路上见！
+
 
 ---
 

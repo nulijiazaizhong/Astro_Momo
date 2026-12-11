@@ -8,13 +8,15 @@ slugId: "scs-fan-day-experience-vol-5-wrap-up-e1366c9b6ef2"
 category: "SCS Software"
 ---
 
-又一届SCS粉丝日活动已圆满落幕，这真是一段美妙的时光！我们很高兴能迎来来自世界各地的15位粉丝，到访我们位于布拉格的办公室，共同参加这一特别活动的第五届盛会。此次活动汇聚了我们\#史上最佳社区\#的成员，他们都对旗下的游戏以及我们创造的世界充满热情。
+又一届SCS粉丝日活动圆满落幕，这真是一段美妙的时光！我们很高兴能迎来来自世界各地的15位粉丝，来到我们位于布拉格的办公室，参加这一特别活动的第五届盛会。此次活动将我们\#BestCommunityEver社区中热爱我们的游戏以及我们所创造世界的成员们齐聚一堂。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTDiCOlyDRRvHzFcuJmprUYODqaSpPGk1MYTAlli_-LyWc4F3teXLB34qMGD46T2Ja2K6RvUzpO5n-nIz7FO41YHowkO7ZxGDEGs8STpNYFD-dH8eHy8XakWAVjQeWeH22100_ppHMj_rGUCPU7twEfvEMuYkONs0A49VnKdDMf5DCl_E4Z3u8gUVf_rkL/w640-h360/Socmedia_1920x1080_SCS_Fan_Day_Vol_5_Wrap_Up.jpg)
 
-在这一天里，我们的嘉宾有机会参观办公室、认识一些同事，并且 近距离了解一下他们在 [《欧洲卡车模拟2》](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/) 和 [《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 上的作品。这是一个绝佳的机会，让我们能够分享故事、交流想法，并向参观者展示 SCS Software 的日常工作生活，同时也让他们一睹我们正在开发的一些激动人心的项目。
+在这一天里，我们的客人们有机会参观我们的办公室，与部分同事见面，并近距离了解他们正在开发的[Euro 《卡车模拟2》(https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)和《美国卡车模拟》(https://store.steampowered.com/app/270880/American_Truck_Simulator/)。这是一个绝佳的机会，可以分享故事、交流想法，让访客一窥SCS Software的日常工作生活，同时也让他们提前了解我们目前正在开发的一些激动人心的项目。
 
-当然，如果没有足够的时间来讨论我们的游戏，SCS 粉丝日活动体验就不算完整！我们 很高兴看到我们的宾客参与其中、分享想法，并享受与我们团队成员共度的时光。像这样的活动让我们再次感受到社区的特别之处，也让我们体会到拥有如此热情的参与者从四面八方支持我们工作的意义有多么重大。 地球。
+\
+
+当然，如果没有足够的时间来讨论我们的游戏，SCS粉丝日活动体验就不算完整！我们很高兴看到客人们积极参与、分享他们的想法，并享受与我们共度的时光。 我们团队的成员。类似这样的活动提醒着我们，我们的社区是多么特别，拥有如此热情的玩家从世界各地支持我们的工作，对我们而言意义非凡。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSnrCFZKHmC4v5qyo6DoYhScIMdaLA03tdMgu8T7DR-gTtziqOA8t4L5Q3cpXm5V_XEJEuN5LRdZL5RTyelV5sDiPEy3mXwS_GVgIid6zF3-4V-gkp8QkcWZ1tcVekgWehhTaRSteD5weQBn61JGuTCL3rsAQVqAZmjBcrvniCHdnEzt3Wux4WAbgTHrcr/s320/0K4A5483-1.jpg)
 
@@ -28,7 +30,7 @@ category: "SCS Software"
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9Og_F7G1UJjDTbo1caj95C0sFRBA6yIMDnzQiQl_wGU4ELOwfUk-R-nD3LJe0frou0_8xOpPrB5ErOhOA41YAOpcm8T5sy2gNdV_ybx4qZRO691X-h9nC0SJqEfZrOcCij4FB-OKsQVp2iUkz7OXrDzJnx7bQPB1-5MaLkN0LKtYsj7sx9WOYRvsVaOlW/s320/0K4A5552-1.jpg)
 
-衷心感谢所有参加 SCS 粉丝日体验活动第 5 期的朋友们！我们希望您在布拉格与我们共度的时光和您希望我们在此迎接您的心情一样愉快。您的热情、好奇与支持对我们意义重大，我们正 能有机会与各位线下见面，我真的非常感激。
+衷心感谢所有参加 SCS 粉丝日体验活动第 5 季的参与者！我们希望您在布拉格与我们共度的时光和您希望我们在此迎接您时一样愉快。您的热情、好奇与支持对我们而言意义重大，而且 我们非常感激能有这个机会与各位线下见面。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih6UO2_lX0_IVirHBHel4TYRuabafmtiMmPkNeceTI_8sEA4TpXSM7lfDNZc0R5fn0h-KPJv1PmUdVDUlBRIiDxQZ5m3fjMLk4FnmLbPJ9YVE-KOpI7zMyWxyd47PbTRCXtifLbCTLr5x4QkOYnXL_oQDaBWrlPyk4DVr7LkVpz7RmCJTLqyC1GnAA_OYm/s320/0K4A5580-1.jpg)
 
@@ -40,7 +42,8 @@ category: "SCS Software"
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4TbdUHFf8C3hwnavuridV_zqwGW-HyOxX6nBTvN_j_ckPiJ-kRCQ9ZG_mfHwjMOhD3w7I8IaHvLbLG5jubAFTbTguE5tmM0Wo3GVcNc-7xPh5e746hkxgJreDGk4EAcILqtA0ApHurUKL1AdU2vDxuoSzsSmtUnsyh5s6x1Lo15zqY2-z-98Vmo2xzxTA/s320/0K4A5644-1.jpg)
 
-我们已经期待再次举办粉丝日，与更多粉丝见面！别忘了关注我们的 [X/Twitter](https://twitter.com/SCSsoftware)、[Instagram](https://www.instagram.com/scs.software/)、[Facebook](https://www.facebook.com/scssoft)， [关注Bluesky](https://bsky.app/profile/scssoft.com)和[TikTok](https://www.tiktok.com/@scssoftware)，这样您就能直接在动态中收到任何即将举行的活动的消息，或者[订阅我们的新闻通讯](https://www.scssoft.com/newsletter)以随时了解最新动态。下次见，继续加油！
+我们已经期待再次举办粉丝日，与更多粉丝见面！别忘了关注我们的 [X/Twitter](https://twitter.com/SCSsoftware)、[Instagram](https://www.instagram.com/scs.software/)、[Facebook](https://www.facebook.com/scssoft)、[Bluesky](https://bsky.app/profile/scssoft.com) 和 [TikTok](https://www.tiktok.com/@scssoftware)，这样您就能在动态中直接收到任何即将举行的活动资讯，或者 [订阅我们的 订阅我们的新闻通讯](https://www.scssoft.com/newsletter)以随时了解最新动态。下次见，继续加油！
+
 
 ---
 

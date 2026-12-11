@@ -8,19 +8,20 @@ slugId: "cruising-south-dakota-event-extended-7957679ae050"
 category: "SCS Software"
 ---
 
-我们有个好消息要告诉所有参与我们\#CruisingSouthDakota [World of Trucks](https://www.worldoftrucks.com/en/)活动（适用于[American Truck Simulator](https://store.steampowered.com/app/3749870/American_Truck_Simulator__South_Dakota/)）的玩家！为了让我们的\#BestCommunityEver有更多时间上路并为社区目标做出贡献，我们决定将活动延长至**2027年1月17日23:59（UTC时间）。**
+我们有个好消息要告诉大家！所有正在参与我们 \#CruisingSouthDakota [World of Trucks](https://www.worldoftrucks.com/en/) 活动（适用于 [American Truck Simulator](https://store.steampowered.com/app/3749870/American_Truck_Simulator__South_Dakota/)）的玩家，都将获得额外时间。为了让我们的 \#BestCommunityEver 社区有更多时间上路行驶并为社区目标做出贡献，我们决定将活动延长至 **2027年1月17日 23:59 UTC**。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFh70eJKWDI8cZt8YrsFL4V3VKgIklVOruSk5tfGKWQoyVMUukdXRapc1YT4RuiRAaRERX1by7YDMyGeGm1oiUgcsv73_Vett9qbuucivvh0WKErxVUwBq4j4fpFR2DDH-PItI_Xr4Wznxa2iiUkwHEiEAQWCMsM0DqeuXJZtqNUaDQsIdxFo9xX6tFMgN/w640-h360/Socmedia_1920x1080_Event_Cruising_South_Dakota_Extended.jpg)
 
-这意味着您将有更多时间完成个人目标，并帮助社区达成 其宏伟目标是通过在南达科他州任何城市之间进行的配送，行驶 150,000,000 英里（241,402,000 公里）。
+这意味着大家将有更多时间完成个人目标，并帮助社区实现行驶 150,000,000 英里（241,402,000 公里）的宏伟目标。 无论您是在探索南达科他州（“拉什莫尔山之州”），还是正努力到访全部13个城市，亦或是再次返回完成更多配送任务，每一英里都至关重要！您的贡献将有助于实现社区目标。
 
-无论您仍在探索“拉什莫尔山之州”，正努力到访全部 13 座城市，还是返回进行更多配送，每一英里都至关重要！您的贡献将有助于实现这一社区目标。
+感谢所有已经参与并为本次活动做出贡献的朋友！我们感谢您的持续支持，并期待看到社区总里程数再创新高。
 
-感谢所有已经参与并为本次活动做出贡献的人！我们感谢您的持续支持，并且 期待社区总里程数能再增加更多。
+您可以找到所有详细信息 关于我们[南达科他州巡游活动博客](https://blog.scssoft.com/2026/09/world-of-trucks-cruising-south-dakota.html)中的规则和奖励。
 
-您可以在我们最初的[“畅游南达科他”活动博客](https://blog.scssoft.com/2026/09/world-of-trucks-cruising-south-dakota.html)中找到有关规则和奖励的所有详细信息。
+所以，准备好您的卡车，规划好接下来的路线，让我们继续运送货物吧！祝您驾驶愉快！
 
-所以，准备好您的卡车，规划好接下来的路线，让我们继续把这些货物送出去吧！祝您驾驶愉快！
+::steam{appid="3749870"}
+
 
 ---
 

@@ -8,25 +8,29 @@ slugId: "iceland-dlc-release-3c0598cf0d26"
 category: "SCS Software"
 ---
 
-《[冰岛 DLC](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2__Iceland/)》现已为[《欧洲卡车模拟2》](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)重磅登场，邀您探索这片由火焰、冰川与全球最非凡自然景观共同塑造的土地！无数美景静待发掘，现在就启动车辆，从驾驶座视角体验冰岛的独特魅力吧！
+《欧洲卡车模拟2》(https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)的[冰岛DLC](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2__Iceland/)终于来了！快来探索这片由火焰、冰川以及全球最非凡的自然景观共同塑造的土地吧！如此多的美景正等待您的发现，现在就启动车辆，从驾驶座视角体验冰岛的独特之美！
 
-### **冰岛 DLC 现已发布，可在 Steam 上购买！**
+### **冰岛DLC现已发布，可在Steam上购买！**
 
-我们激动地欢迎您来到冰岛！从雷克雅未克充满活力的街道，到这个迷人岛屿人迹罕至的角落，沿途总有无数风景等待您去发现与体验。无论您是沿着著名的环岛公路前行，途经高耸的瀑布，还是驾车蜿蜒穿过火山地貌，每一次旅程都将为您带来全新的发现。
+\
+
+\
+
+我们非常欢迎您来到冰岛！从雷克雅未克繁华的街道到偏远的 在这座迷人岛屿的各个角落，沿途都有许多值得一看和体验的地方。无论您是沿着著名的环岛公路前行，经过高耸的瀑布，还是穿行于火山地貌的蜿蜒道路上，每一次旅程都会带来全新的发现。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1jE9Nh0p8qxqc7jIIKEhnf-jwaJAOb25Ii5ss9PVBflDDh_naObMXyS6bDpZOaINHiPu47oSs9OijPUI-JPbf2pktJq_r9a1k0c46Y4RCtkqYKx0ql2vY12bdx4tIybqNt6zrls2cAid9nBGnrIyBmceSpng5k1mbEuJZJ5y0zipfm5uMQ4f97xCThRLj/w640-h332/Iceland_blog_map_small.jpg)
 
-那么，准备好探索这片“冰与火之地”吧！ 冰！但在这个新的地图扩展中，您究竟可以期待些什么呢？
+那么，准备好探索这片冰与火之地吧！但在这张全新的地图扩展中，您究竟能期待些什么呢？
 
 - 探索14个城市和定居点，包括雷克雅未克和阿克雷里。
-- 发现壮观的自然地标，如杰古沙龙湖、戈达瀑布、黄金瀑布、塞里雅兰瀑布、维克黑沙滩、间歇泉、辛格维德利尔国家公园等等。
-- 体验冰岛独特的产业，从定制农场和采石场到一家别具特色的二氧化硅工厂，尽在 胡萨维克。
-- 沿着标志性的环岛公路旅行，它将充满活力的城市、宁静的居民点、壮丽的海岸线和偏远的岛屿角落连接起来。
-- 穿行于狭窄的单车道桥梁，司机必须让对向车辆先行，这为您的旅程增添了额外的真实感。
-- 欣赏令人惊叹的多样景观，从广阔的平原和火山地貌到雄伟的山脉、崎岖的悬崖和层叠的瀑布。
-- 享受 北极光的魔力照亮冰岛非凡的景致，而您正穿越全岛运输货物。
-- 体验地图扩展，每一公里都将带您更接近这片冰与火之国的原始之美。
-- 享受准确反映冰岛真实情况的白昼时光。 时间。
+- 发现 欣赏诸如约克萨湖（Jökulsárlón）、戈达瀑布（Goðafoss）、黄金瀑布（Gullfoss）、塞里雅兰瀑布（Seljalandsfoss）、维克黑沙滩（Víkurfjara）、盖锡尔间歇泉（Geysir）、辛格维德利尔国家公园（Thingvellir）等众多壮丽的自然奇观。
+- 体验冰岛独特的产业，从定制农场和采石场，到胡萨维克（Húsavík）别具一格的二氧化硅工厂。
+- 沿着标志性的环形公路前行，连接充满活力的城市、宁静的村镇、壮丽的海岸线以及岛屿的偏远角落。
+- 穿行于狭窄的单车道桥梁，司机必须让行对向来车，这带来了 为您的旅程增添一层额外的真实感。
+- 领略令人惊叹的多样景观，从广袤的平原和火山地貌，到雄伟的山脉、崎岖的悬崖和倾泻而下的瀑布。
+- 在穿越冰岛运送货物的过程中，欣赏北极光点亮冰岛非凡景色的奇幻景象。
+- 体验地图扩展，每走一公里都让您更接近这片“冰与火之国”的原始之美。
+- 享受准确反映冰岛真实世界的光照时长。 时间。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAPDNWV3I4-xWOAwk_jgI7Mo-6NgEm_K3mEpuhEL5H9KGA-IElerNvG-W2UJK15wjHlrNeYfb1clfySDxT_BX0n3HFiQ86mSeR4MqXbSgwmeCWBfGLGAUJfGzgjdJeFlu_IzuEVX3CbCEYaN21uSz2SOQVyhEHGnehDLRtWepfU25Vcfo52bpllo8zhm1J/s320/001.jpg)
 
@@ -48,33 +52,38 @@ category: "SCS Software"
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC1yUr8osrMq7fzJj2f-bhaJbrEJ1UlTCAsd5XNk8Op77AP0vTd7OmS1mVW9zN_O5uHqapZu3gtC55ZsPevYTzP425WkLmemQgWp2tBZ1XagsOshKajoeCPYG33LHhf4Tgm_N_vqEAiLSJuWzB2IWfEK9OA06z4NLgBbe0irGJHSHiBSr6TVEC7CeZw-sa/s320/010.jpg)
 
-从壮丽的海岸线到令人叹为观止的 冰岛内陆风光，这款扩展包为您带来《欧洲卡车模拟2》中前所未有的旅程。放慢脚步，欣赏沿途风景，探索我们的团队在这个非凡岛屿上精心呈现的众多细节。
+从壮丽的海岸线到冰岛内陆令人叹为观止的风景，此次扩展内容将为您带来《欧洲卡车模拟2》中前所未有的独特旅程。请放慢脚步，欣赏沿途风光，探索我们的团队在这片非凡岛屿上精心呈现的众多细节。
 
 **卡车世界：冰岛巡游活动**
 
-随着冰岛DLC的发布，我们诚邀您于11月10日（星期二）参加我们最新的“卡车世界”活动——冰岛巡游！踏上旅程，驰骋于…… 火焰与冰雪之地，饱览地球上一些最壮丽的景观：火山之巅、轰鸣的瀑布、古老的冰川，以及因极光而 glow 的天空。
+随着……的发布 在我们的冰岛DLC中，我们诚邀各位于11月10日星期二加入我们，参与最新的《欧洲卡车模拟2》活动——“驰骋冰岛”！穿越这片冰与火之地，饱览地球上最壮丽的景观：火山之巅、轰鸣的瀑布、古老的冰川，以及因极光而闪耀的天空。
 
-本次活动邀请您探索新地图，往返于众多城市之间运送货物，并为一个社区目标贡献力量，从而赢取特别且独特的游戏内奖励。
+\
+
+本次活动邀请您探索全新地图，往返于众多城市之间运送货物，并为一个社区目标贡献力量。完成目标后，您将赢得特别且独特的游戏内奖励。 奖励。
 
 **奖励**
 
-**个人目标**: 玩家将所有14个冰岛城市的送货任务（无论是送往还是来自这些城市）全部完成后，将获得一个个人**《欧洲卡车模拟2》成就**，以及一个**“火与冰”** ETS2卡车**涂装** Steam库存物品。
+**个人目标**：完成前往或来自冰岛全部14个城市的送货任务的玩家，将获得一项个人“**世界卡车成就**”，以及一个“**冰与火**”ETS2卡车**涂装**Steam库存物品。
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN7wfo9Qt1Oqt5ntpIMeFnYDqnSi4EGIaMFN9p-mQCCqxX69o7O6VQryvyBDjlDMJxgQCcMaXm2MNVFgHNziFrWmVv7m9zMECpz8H0B-WJE5bdydkbnBjIJMr7Yb7bi_ioMygXP4eL8R_UMzC2rynBK4xL_pjz0Jss1W41dBUUqGzvS1BhVUDML_0-K9UG/w640-h360/04.jpg)
 
-**社区目标**：当社区达成在冰岛任意城市之间完成送货任务、累计行驶175,000,000公里的目标时，同时已实现该成就的玩家将 他们的个人目标将获得一个“巨魔”悬挂式人偶 Steam 库存物品。
+**社区目标**：当社区达成“在前往或来自冰岛任意城市的送货任务中行驶175,000,000公里”的目标后，同时已完成个人目标的玩家将获得一个Tröll悬挂摆件Steam库存物品。 item.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBGDjpX3IoVIEt8oHqKUZHlT1_BvpeKA7e-OmoPo1ZniEBaEit3yVQkTGgylbYfgNe5HY-cJ0TOVsoy7u1GNt38Hm72yHsQoVTfUDxWqfUmtLQ8ENGBUISTnlJQ8H7PbmvhhrIUo1qkdV-65bBd8MTJj9a9c-F2hFUhaWrTinqYwpsX7mVfNHRzxs7Aywn/w640-h360/06.jpg)
 
-不仅如此！那些使用 **外部合同 或 外部市场** **前往** 或 **从帕特雷克斯峡湾** 完成任务的玩家，将获得一个特殊的 **大西洋海鹦** 小屋物品作为奖励。这件迷人的小纪念品灵感源自冰岛的特色之一…… 最受喜爱且最具辨识度的海鸟，将成为您穿越“火与冰之地”旅程的美好纪念！
+而这还不是全部！那些使用**外部合同或外部市场**，**往返**帕特雷克斯菲厄屈（Patreksfjörður）并完成一项任务的玩家，将获得一个特别的**大西洋海鹦**船舱物品作为奖励。这个迷人的小纪念品以冰岛最受欢迎、最具辨识度的海鸟之一为灵感，将成为您穿越“冰与火之地”旅程的美好纪念！
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiub9Lvqf6MRhb8eLzweUeTyCFOKrfpc60GGqqTHH7h3jtezwODUnrTgQCAJH7X_NGKw9iWrWCTx6SGrXs8tIJ-j44KbDce3ZjaxAygZ0ZsjdnaMyfwo3Wt6T6xEH9VB7oFSnfkQMlznk2TuLvC9HCCAy9r2kIPRoht7y87ljT7XY6S2X5DS2u3kM8rPM1/w640-h360/02.jpg)
 
-您可以在我们专门的[《冰岛巡游》DLC活动博客](https://blog.scssoft.com/2026/11/cruising-iceland-world-of-trucks-event.html)中找到所有规则及更多详情！
+您可以在我们的专属页面 [Cruising Iceland] 中找到所有规则及更多详情。 DLC 活动博客](https://blog.scssoft.com/2026/11/cruising-iceland-world-of-trucks-event.html)！
 
-我们迫不及待地想看到您踏上冰岛的公路！请务必在社交媒体上分享您的截图和视频，并带上话题标签 \#冰岛巡游。如果您喜欢探索这个全新扩展内容，我们非常感谢您能在其 Steam 商店页面留下评价。
+我们迫不及待地想看到您驰骋在冰岛的公路上！请务必在社交媒体上使用 #CruisingIceland 话题标签，与我们分享您的截图和视频。如果您喜欢探索这个全新扩展内容，我们非常感谢您能在其 Steam 商店页面留下评价。
 
-也请务必在 [X/Twitter](https://twitter.com/SCSsoftware)、[Instagram](https://www.instagram.com/scs.software/)、[Facebook](https://www.facebook.com/scssoft)、[Bluesky](https://bsky.app/profile/scssoft.com)、[YouTube](https://www.youtube.com/@SCSSoftware) 和 [TikTok](https://www.tiktok.com/@scssoftware) 上关注我们，或 [订阅我们的新闻通讯](https://www.scssoft.com/newsletter) 以接收所有最新动态。您也可以 [订阅我们的 订阅新闻通讯](https://www.scssoft.com/newsletter)以随时了解最新动态。感谢您一如既往的支持，下次见，祝您收货愉快！
+也别忘了在 [X/Twitter](https://twitter.com/SCSsoftware)、[Instagram](https://www.instagram.com/scs.software/)、[Facebook](https://www.facebook.com/scssoft)、[Bluesky](https://bsky.app/profile/scssoft.com)、[YouTube](https://www.youtube.com/@SCSSoftware) 和 [TikTok](https://www.tiktok.com/@scssoftware) 上关注我们，或 [订阅我们的 newsletter](https://www.scssoft.com/newsletter) 以接收所有最新动态。您也可以 [订阅我们的新闻通讯](https://www.scssoft.com/newsletter) 以随时了解最新信息。感谢您一如既往的支持，下次见，祝您 hauling 愉快！
+
+::steam{appid="3796990"}
+
 
 ---
 

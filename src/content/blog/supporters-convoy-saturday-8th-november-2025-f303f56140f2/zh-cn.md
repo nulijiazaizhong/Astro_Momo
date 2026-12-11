@@ -2,43 +2,43 @@
 title: "支持者车队 - 2025年11月8日星期六"
 pubDate: "2025-10-28T07:00:06.000Z"
 draft: false
-description: "卡车司机们，大家好！你们准备好参加我们下一场支持者车队活动了吗？快来加入我们专为支持者举办的独家车队活动，一起驾车穿越波罗的海地区的美景吧。千万不要错过——这将是一次绝佳的旅程！快来加入我们……"
-image: "https://static.truckersmp.com/images/supporters-convoy-saturday-8th-november-2025.1761634806.jpg"
+description: "各位卡车司机，大家好！你们准备好参加我们下一场支持者车队活动了吗？快来加入我们专为支持者举办的独家车队活动，一起驾车穿越波罗的海地区迷人的风景吧。千万不要错过——这将是一次绝佳的旅程！快来加入我们……"
+image: "https://yean.img.goodnightan.com/news/65a51f2ed640fa395dd1832174ec0a778cf9054e428641e9c0dd0f327a1a6a25.jpg"
 slugId: "supporters-convoy-saturday-8th-november-2025-f303f56140f2"
 category: "TruckersMP"
 ---
 
 卡车司机们，大家好！
 
-你们准备好参加我们下一场支持者车队活动了吗？\
-加入我们专为支持者举办的独家车队活动，一起驾车穿越波罗的海地区的美景。\
+准备好参加我们下一场支持者车队活动了吗？\
+加入我们专属的支持者车队，一起驾车穿越波罗的海地区美丽的风景。\
 千万不要错过——这将是一次精彩的旅程！
 
 ![Banner](https://i.ibb.co/XkDjcPwB/08112025-Discord.png)
 
-请于 **2025年11月8日星期六** **UTC时间19:00** **([其他时区时间](https://notime.zone/ObscuMrpj76gx))**加入我们。
+请于**2025年11月8日星期六** **UTC时间19:00** **([其他时区](https://notime.zone/ObscuMrpj76gx))**加入我们。
 
-预计车队活动将持续约90分钟。虽然途中不会安排休息或加油停靠，但如果你需要短暂休息或加油，可以随时安全靠边。
+预计车队活动将持续约90分钟。虽然沿途不会安排休息或加油停靠，但 如果需要短暂休息或加油，随时可以安全地将车靠边停下。
 
-欢迎在我们的 **[Discord](https://discord.gg/truckersmp)** 的 \#patrons 或 \#supporters 频道留言或提问！
-
----
-
-**这是一场仅限Patreon支持者、Nitro Boosters和Twitch订阅者参与的活动**，这意味着你必须有效订阅我们的Patreon之一。 等级，在我们的 Discord 上成为 Nitro Booster，或订阅我们的 Twitch 频道。
-
-请注意，要有资格作为 Twitch 订阅者加入 **您必须** 在我们的 Discord 中拥有一个已连接的 TruckersMP 帐户，并且将您的 Twitch 帐户连接到您的 Discord 个人资料。如果您在 **2025年11月4日** 之前未完成此操作，您将无法参与。
-
-**还不是赞助者，但想参与？** 现在还来得及，请确保在 **2025年11月6日** 之前成为我们的赞助者！在此处成为赞助者 **[here](https://www.patreon.com/bePatron?u=16310284)**。\
-别忘了将您的 Patreon 帐户与您的 TruckersMP 帐户关联！不确定如何操作？ **[点击此处](https://truckersmp.com/knowledge-base/article/598)**。
-
-**您也可以在此处订阅我们的 Twitch 频道 [here](https://twitch.tv/truckersmp_official)！**\
-不知道如何关联您的 Discord 帐户？ **[点击此处](https://truckersmp.com/knowledge-base/article/239)**。
-
-注意：如果您在2025年11月6日前为我们的Discord服务器提供助力，您也将有资格参与！
+欢迎在我们的 **[Discord](https://discord.gg/truckersmp)** 的 \#patrons 或 \#supporters 频道中发表评论或提问！
 
 ---
 
-![Route](https://i.ibb.co/35dLDMKb/Truckers-MP-Route-081125.png)
+**这是一场仅限赞助者、Nitro 助力者和 Twitch 订阅者的专属活动**，这意味着您必须有效订阅我们的 Patreon 某个等级，或是在 Discord 上成为 Nitro 助力者，或是在我们的 Twitch 频道拥有有效订阅。
+
+请注意，要有资格以 Twitch 身份加入 订阅者**必须**加入我们的 Discord，并连接您的 TruckersMP 帐户，同时将您的 Twitch 帐户与您的 Discord 个人资料关联。如果您未能在**2025年11月4日**前完成这些操作，您将无法参与。
+
+**还不是赞助者，但想参与？**现在还来得及，请务必在**2025年11月6日**前成为我们的赞助者！成为赞助者请点击**[此处](https://www.patreon.com/bePatron?u=16310284)**。\
+别忘了将您的 Patreon 帐户与 TruckersMP 关联。 账户！不确定该如何操作？ **[点击此处](https://truckersmp.com/knowledge-base/article/598)**。
+
+**您也可以在 [此处](https://twitch.tv/truckersmp_official)** 订阅我们的 Twitch 频道！**\
+ 不知道如何关联您的 Discord 账户？ **[点击此处](https://truckersmp.com/knowledge-base/article/239)**。
+
+注意：如果您在 2025 年 11 月 6 日之前为我们的 Discord 服务器提供高级支持，您也有资格参与！
+
+---
+
+![路线](https://i.ibb.co/35dLDMKb/Truckers-MP-Route-081125.png)
 
 **出发地：** 里加
 
@@ -46,12 +46,13 @@ category: "TruckersMP"
 
 **DLC：** 波罗的海之外
 
-别忘了在我们的**[活动页面](https://truckersmp.com/events/31158)**上签到并查看活动服务器规则。
+别忘了标记您的出席情况，并在我们的 **[活动]** 中查看活动服务器的规则 页](https://truckersmp.com/events/31158)**。
 
 我们期待在那里见到您！
 
 活动管理\
--TruckersMP团队
+ -TruckersMP 团队
+
 
 ---
 
