@@ -98,7 +98,7 @@
 
 `.github/workflows/sync-news.yml` 每 15 分钟及 `main` 分支有新提交时调用 Go API 的 `/api/v1/news/list`，并通过 `/api/v1/other/translation` 将 SCS Software、TruckersMP 的标题、摘要和正文翻译成中文，写入 `src/content/blog/<slug>/zh-cn.md`，一次提交全部变更并触发 EO 构建。Go API 必须启用 Index-Translate 或百度翻译；翻译失败时工作流会停止，不会发布英文替代内容。
 
-正文按 1000 字节分段翻译，避免长文本在模型侧超时；HTML 标签使用数字占位符保护，异常时会改用字母标记或逐文本段翻译，译文中的图片、链接和排版会保留。`src/content/blog/news-state.json` 记录源内容哈希，未变化的文章不会重复翻译。
+接口仍返回安全 HTML；同步脚本在写文前将其转换为 Markdown，把独立 YouTube 链接或嵌入转换为 `::youtube{id="视频ID"}`，独立 Steam 商店链接转换为 `::steam{appid="游戏ID"}`。正文按 500 字节分段翻译，避免长文本在模型侧超时；卡片指令、代码与链接地址使用数字占位符保护，异常时会改用字母标记或逐文本段翻译，译文中的图片、链接和排版会保留。`src/content/blog/news-state.json` 记录源内容哈希，未变化的文章不会重复翻译。
 
 使用前在仓库设置中配置：
 

@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { htmlToMarkdown } from './html-to-markdown.mjs';
 
 const TRANSLATION_REVISION = 'zh-cn-v1';
-// 大量连续 HTML 占位符的长分段会触发上游 502。
+// 大量连续语法占位符的长分段会触发上游 502。
 const TRANSLATION_CHUNK_BYTES = 500;
 const baseUrl = String(process.env.TMP_API_BASE_URL || '').trim().replace(/\/+$/, '');
 if (!baseUrl) {
@@ -48,7 +49,7 @@ for (const [index, item] of items.entries()) {
         ...item,
         title: await translateText(item.title),
         description: await translateText(item.description),
-        content: await translateHTML(item.content),
+        content: await translateMarkdown(htmlToMarkdown(item.content)),
     };
     const markdown = renderMarkdown(localized);
     await mkdir(articleDir, { recursive: true });
@@ -86,22 +87,28 @@ async function getAPI(pathname, text) {
 }
 
 async function translateText(text) {
-    if (!text || !text.trim()) return '';
+    if (!text || !text.trim()) return text || '';
     if (Buffer.byteLength(text, 'utf8') > 5000) throw new Error('翻译文本超过接口 5000 字节限制');
-    const payload = await getAPI('/other/translation', text);
+    const leading = text.match(/^\s*/)[0];
+    const trailing = text.match(/\s*$/)[0];
+    const source = text.slice(leading.length, text.length - trailing.length);
+    const payload = await getAPI('/other/translation', source);
     if (payload.code !== 200 || typeof payload.data !== 'string' || !payload.data.trim()) {
         throw new Error(`翻译接口响应无效：${payload.msg || '空译文'}`);
     }
-    return payload.data.trim();
+    return leading + payload.data.trim() + trailing;
 }
 
-async function translateHTML(html) {
-    if (!html || !html.trim()) return '';
-    const tags = [];
-    const template = html.replace(/<[^>]+>/g, (tag) => {
-        const index = tags.push(tag) - 1;
-        return `[[[${index}]]]`;
-    });
+async function translateMarkdown(markdown) {
+    if (!markdown || !markdown.trim()) return '';
+    const tokens = [];
+    const protect = (token) => `[[[${tokens.push(token) - 1}]]]`;
+    const template = markdown
+        .replace(/(`{3,})[\s\S]*?\1/g, protect)
+        .replace(/`[^`\r\n]+`/g, protect)
+        .replace(/::(?:youtube\{id="[A-Za-z0-9_-]{11}"\}|steam\{appid="\d+"\})/g, protect)
+        .replace(/(?<=\]\()\s*(?:<[^>\r\n]+>|https?:\/\/[^\s)]+)(?:\s+"[^"\r\n]*")?\s*(?=\))/g, protect)
+        .replace(/<[^>]+>/g, protect);
     const output = [];
     for (const { text, separator } of splitTranslationChunks(template, TRANSLATION_CHUNK_BYTES)) {
         const chunk = text;
@@ -109,7 +116,7 @@ async function translateHTML(html) {
         const markers = chunk.match(/\[\[\[\d+\]\]\]/g) || [];
         const markersValid = markers.every((marker) => localized.split(marker).length === 2);
         if (markersValid) {
-            localized = restoreNumericMarkers(localized, markers, tags);
+            localized = restoreNumericMarkers(localized, markers, tokens);
         } else {
             let alternativeChunk = chunk;
             const alternativeMarkers = markers.map((marker) => {
@@ -122,11 +129,11 @@ async function translateHTML(html) {
             if (alternativeValid) {
                 localized = alternative.replace(/</g, '&lt;').replace(/>/g, '&gt;');
                 for (const [index, marker] of alternativeMarkers.entries()) {
-                    localized = localized.replace(marker, tags[Number(markers[index].slice(3, -3))]);
+                    localized = localized.replace(marker, tokens[Number(markers[index].slice(3, -3))]);
                 }
             } else {
-                console.warn('翻译结果改写了 HTML 占位符，当前分段改为逐文本段翻译');
-                localized = await translateTextSegments(chunk, tags);
+                console.warn('翻译结果改写了语法占位符，当前分段改为逐文本段翻译');
+                localized = await translateTextSegments(chunk, tokens);
             }
         }
         output.push(localized + separator);
@@ -134,20 +141,20 @@ async function translateHTML(html) {
     return output.join('');
 }
 
-function restoreNumericMarkers(localized, markers, tags) {
+function restoreNumericMarkers(localized, markers, tokens) {
     let output = localized.replace(/</g, '&lt;').replace(/>/g, '&gt;');
     for (const marker of markers) {
-        output = output.replace(marker, tags[Number(marker.slice(3, -3))]);
+        output = output.replace(marker, tokens[Number(marker.slice(3, -3))]);
     }
     return output;
 }
 
-async function translateTextSegments(chunk, tags) {
+async function translateTextSegments(chunk, tokens) {
     const output = [];
     for (const part of chunk.split(/(\[\[\[\d+\]\]\])/g)) {
         const marker = /^\[\[\[(\d+)\]\]\]$/.exec(part);
         if (marker) {
-            output.push(tags[Number(marker[1])]);
+            output.push(tokens[Number(marker[1])]);
         } else if (!part.trim() || !/[\p{L}\p{N}]/u.test(part)) {
             output.push(part);
         } else {
@@ -159,7 +166,7 @@ async function translateTextSegments(chunk, tags) {
 }
 
 function splitTranslationChunks(text, maxBytes) {
-    const parts = text.match(/\[\[\[\d+\]\]\]|./gu) || [];
+    const parts = text.match(/\[\[\[\d+\]\]\]|[\s\S]/gu) || [];
     const chunks = [];
     let current = '';
     for (const part of parts) {

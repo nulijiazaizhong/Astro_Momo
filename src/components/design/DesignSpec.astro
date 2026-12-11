@@ -47,7 +47,7 @@ const sampleSpec = await getSpec(currentLang, 'design');
 const sampleRender = sampleSpec ? await render(sampleSpec) : null;
 const ProseSample = sampleRender?.Content ?? null;
 
-/* 自定义语法示例：直接渲染真实指令，卡片数据由插件脚本实时请求；换仓库 / 歌曲只改 src/content/spec/design/{github,music}/ */
+/* 自定义语法示例：直接渲染真实指令，与文章页共用同一条 Markdown 管线 */
 const githubCardSpec = await getSpec(currentLang, 'design/github');
 const githubRender = githubCardSpec ? await render(githubCardSpec) : null;
 const GithubCardSample = githubRender?.Content ?? null;
@@ -56,8 +56,16 @@ const musicCardSpec = await getSpec(currentLang, 'design/music');
 const musicRender = musicCardSpec ? await render(musicCardSpec) : null;
 const MusicCardSample = musicRender?.Content ?? null;
 
-/* 三条示例里任何一条含数学公式，就给这一页挂 KaTeX 样式（remark-has-math 写的标记） */
-const mathStyles = [sampleRender, githubRender, musicRender].some(
+const youtubeCardSpec = await getSpec(currentLang, 'design/youtube');
+const youtubeRender = youtubeCardSpec ? await render(youtubeCardSpec) : null;
+const YoutubeCardSample = youtubeRender?.Content ?? null;
+
+const steamCardSpec = await getSpec(currentLang, 'design/steam');
+const steamRender = steamCardSpec ? await render(steamCardSpec) : null;
+const SteamCardSample = steamRender?.Content ?? null;
+
+/* 示例里任何一条含数学公式，就给这一页挂 KaTeX 样式（remark-has-math 写的标记） */
+const mathStyles = [sampleRender, githubRender, musicRender, youtubeRender, steamRender].some(
   (result) => result?.remarkPluginFrontmatter?.hasMath === true,
 );
 
@@ -123,7 +131,7 @@ const T = {
       },
       custom: {
         title: '自定义语法',
-        desc: '音乐卡片、GitHub 卡片、居中引用与行内语法都由 Markdown 插件生成；下面用同一套类名渲染，两张卡片直接渲染真实指令、数据实时请求。',
+        desc: '视频、商店、音乐与 GitHub 卡片、居中引用和行内语法都由 Markdown 插件生成；下面的卡片直接渲染真实指令。',
       },
       comment: {
         title: '评论',
@@ -231,6 +239,10 @@ const T = {
       githubSyntax: '::github{repo="Motues/Momo"}',
       music: '音乐卡片',
       musicSyntax: '::music{id="30431366"}',
+      youtube: 'YouTube 视频卡片',
+      youtubeSyntax: '::youtube{id="aqz-KE-bpKQ"}',
+      steam: 'Steam 商店卡片',
+      steamSyntax: '::steam{appid="3793190"}',
       quote: '居中引用',
       quoteSyntax: '::quote[内容]',
       quoteBody: '同一类信息，用同一种样式呈现。',
@@ -343,7 +355,7 @@ const T = {
       },
       custom: {
         title: 'Custom syntax',
-        desc: 'Music cards, GitHub cards, centered quotes and inline syntax all come from Markdown plugins; the demos below use the same classes, and the two cards render the real directives with live data.',
+        desc: 'Video, store, music and GitHub cards, centered quotes and inline syntax all come from Markdown plugins; every card below renders a real directive.',
       },
       comment: {
         title: 'Comments',
@@ -451,6 +463,10 @@ const T = {
       githubSyntax: '::github{repo="Motues/Momo"}',
       music: 'Music card',
       musicSyntax: '::music{id="30431366"}',
+      youtube: 'YouTube video card',
+      youtubeSyntax: '::youtube{id="aqz-KE-bpKQ"}',
+      steam: 'Steam store card',
+      steamSyntax: '::steam{appid="3793190"}',
       quote: 'Centered quote',
       quoteSyntax: '::quote[content]',
       quoteBody: 'The same kind of information, shown the same way.',
@@ -1061,6 +1077,22 @@ const structureRows = t.structure.rows as unknown as string[][];
                 {MusicCardSample && <MusicCardSample />}
               </Markdown>
             </div>
+          </div>
+
+          <div class="ds-custom-block">
+            <h3>{t.custom.youtube}</h3>
+            <code class="ds-custom-syntax">{t.custom.youtubeSyntax}</code>
+            <Markdown noReveal={true}>
+              {YoutubeCardSample && <YoutubeCardSample />}
+            </Markdown>
+          </div>
+
+          <div class="ds-custom-block">
+            <h3>{t.custom.steam}</h3>
+            <code class="ds-custom-syntax">{t.custom.steamSyntax}</code>
+            <Markdown noReveal={true}>
+              {SteamCardSample && <SteamCardSample />}
+            </Markdown>
           </div>
 
           <div class="ds-custom-block">

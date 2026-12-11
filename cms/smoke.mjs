@@ -157,11 +157,21 @@ if (!previewOk) throw new Error('FAIL: 预览未渲染')
 console.log('PASS: 实时预览已渲染, srcdoc len=' + frame.srcdoc.length)
 
 // ---------- 5. 修改正文 → 防抖预览 ----------
-mdEditor.value = '# 冒烟测试\n\n::note[hello]\n\n$E=mc^2$'
+mdEditor.value = '# 冒烟测试\n\n::note[hello]\n\n::youtube{id="aqz-KE-bpKQ"}\n\n::steam{appid="3793190"}\n\n$E=mc^2$'
 mdEditor.dispatchEvent(new window.Event('input', { bubbles: true }))
-const preview2 = await waitFor(() => frame.srcdoc.includes('admonition-title'), 15000)
-if (!preview2) throw new Error('FAIL: 编辑后预览未更新（含 note 组件）')
-console.log('PASS: 编辑正文后实时预览更新（Alert 组件渲染成功）')
+const preview2 = await waitFor(() =>
+  frame.srcdoc.includes('class="note"') &&
+  frame.srcdoc.includes('data-video-id="aqz-KE-bpKQ"') &&
+  frame.srcdoc.includes('store.steampowered.com/widget/3793190/'),
+15000)
+if (!preview2) throw new Error('FAIL: 编辑后预览未更新（Alert / YouTube / Steam 组件）')
+if (!frame.srcdoc.includes('card-youtube') || !frame.srcdoc.includes('data-video-id="aqz-KE-bpKQ"')) {
+  throw new Error('FAIL: YouTube 卡片未渲染')
+}
+if (!frame.srcdoc.includes('card-steam') || !frame.srcdoc.includes('store.steampowered.com/widget/3793190/')) {
+  throw new Error('FAIL: Steam 卡片未渲染')
+}
+console.log('PASS: 编辑正文后实时预览更新（Alert、YouTube、Steam 组件渲染成功）')
 
 // ---------- 6. 保存 ----------
 const saveBtn = document.getElementById('btn-save')

@@ -25,6 +25,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Enable pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.15.0
+          run_install: false
+
+      - name: Install converter dependencies
+        run: pnpm install --frozen-lockfile
+
       - name: Fetch API and write articles
         env:
           TMP_API_BASE_URL: ${{ vars.TMP_API_BASE_URL }}

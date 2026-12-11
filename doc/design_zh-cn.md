@@ -278,13 +278,15 @@ Markdown 插件生成的卡片与行内语法，样式都在 `markdown.css`：
 | --- | --- | --- |
 | `::github{repo="owner/repo"}` | `.card-github` | 仓库卡片，仓库信息由卡片内脚本异步获取 |
 | `::music{id="歌曲 ID"}` | `.card-music` | 网易云音乐卡片 |
+| `::youtube{id="视频 ID"}` | `.card-youtube` | YouTube 视频卡片，标题与频道通过 oEmbed 获取，点击前往视频页 |
+| `::steam{appid="游戏 ID"}` | `.card-steam` | Steam 商店卡片，嵌入官方 Widget |
 | `::quote[内容]` | `.quote` | 居中引用 |
 | `{中文}(拼音)` | `<ruby>` | 注音 |
 | `!!内容!!` | `.spoiler` | 折叠（悬停或点击展开） |
 | `==内容==` | `.rainbow-text` | 彩虹文字 |
 | `++内容++` | `.underline-text` | 下划线 |
 
-规范页 `/design#custom` 直接渲染真实的 `::github` / `::music` 指令（`src/content/spec/design/{github,music}/`），卡片数据同样由脚本实时请求，和文章页一致。
+规范页 `/design#custom` 直接渲染真实的 `::github` / `::music` / `::youtube` / `::steam` 指令（`src/content/spec/design/{github,music,youtube,steam}/`），和文章页使用同一条渲染管线。
 
 > GitHub / 音乐卡片的图形（logo、星、叉、网易云图标）同样是内嵌颜色的 data URI，不随 token 变色；悬停只过渡描边与阴影（`--momo-t-fast` / `--momo-t-base`），不用 `all`。
 
@@ -344,7 +346,7 @@ Markdown 插件生成的卡片与行内语法，样式都在 `markdown.css`：
 | `src/styles/design.css` | `/design` 规范页专用 |
 | `src/components/design/DesignSpec.astro` | 规范页结构与中英文文案 |
 | `src/pages/[...locale]/design.astro` | 规范页唯一入口（`/design` / `/en/design` 由 locale 路由生成） |
-| `src/content/spec/design/*.md` | 规范页里的真实 Markdown 示例（`github/` / `music/` 是卡片示例） |
+| `src/content/spec/design/*.md` | 规范页里的真实 Markdown 示例（`github/` / `music/` / `youtube/` / `steam/` 是卡片示例） |
 | `doc/design_zh-cn.md` / `doc/design_en.md` | 本文档 |
 
 ## 16. 检查清单

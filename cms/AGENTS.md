@@ -27,7 +27,7 @@ pnpm cms
 - **批量操作**（列表页）：默认**关闭**，列表里没有任何多选框；顶部「批量操作」按钮开启后才显示批量操作条与卡片/表格多选框（表格多选列也随开关出现/消失），再点「退出批量」清空选中并收起。批量操作条支持全选当前筛选结果、改分类（含「未分类」）、置顶 / 取消置顶、设为草稿 / 发布、批量删除（二次确认并显示数量）与**导出 Markdown**（ZIP，包含每篇文章的全部语言版本）；没有选中时动作按钮禁用。操作成功后局部刷新列表，失败项逐条列出并保持选中以便重试；切换筛选 / 视图后选中集合只保留当前可见项
 - **媒体库**（`#/media`）：统一浏览 `src/content/blog/**` 与 `public/**` 下的图片，按文章目录（blog）或目录（public）分组，显示相对路径、宽高、大小与修改时间；blog 分组顺序可在**博客顺序**（置顶优先 → 发布日期倒序，与文章列表默认排序一致）与 **ID 顺序**（文章路径字母序）之间切换，选择记在 localStorage。上传采用**图床式弹窗**：选择目标文章（图片统一保存到 `<文章目录>/images/`，引用写作 `./images/xxx.png`）或 public 目录后，把图片拖进弹窗（也可点击选择、或在弹窗里粘贴外链直接生成引用），逐张显示上传状态与可复制的 Markdown；目标文章列表与文章列表页的默认顺序一致（置顶优先、发布日期倒序），下拉面板顶部带搜索框（同时匹配标题与目录）；**压缩质量可在弹窗里拖动滑块调整（40-100，默认 82），并按同一套 sharp 参数实时预估压缩后大小（总大小 / 单张节省比例）**；上传仍会压缩长边 > 2400px 的图片并按内容 sha256 跨同 scope 去重。**卡片本身不再放操作按钮**：点缩略图 / 卡片打开大图详情，详情里统一提供复制 Markdown / alt / 路径、原路径替换、移动到其他博客或 public 目录（会提示受影响的引用文件，但不会自动改写引用）、重命名与删除。其它已有能力包括搜索、**批量选择删除**、**未引用图片扫描清理**（扫描 `src/**` 与根目录配置后列出可确认删除的图片）
 - **编辑器从媒体库选图**：Markdown 工具栏的「媒体库」与封面图旁的「媒体库」都会打开选图弹窗；「本文图片 / public 图片」两个标签只列出当前文章目录与 `public` 下的图片（本文没有图片时提示先去媒体库上传/移动）。**正文选图默认开启「多选」**：点选多张后点「插入 N 张」，按点选顺序一次写入正文（多张之间空一行）；关掉「多选」则恢复点一张即插入并关闭。封面选图不支持多选，点击即回填封面（选中文字会作为单张图片的 alt）
-- **Markdown 编辑器**：frontmatter 表单 + 正文源码，左侧编辑右侧**实时预览**（防抖 500ms，重绘后保持原滚动位置）；编辑区上方**快速插入工具栏**（加粗/斜体/行内代码/链接/图片/引用（`> `）/自定义引用（`:::quote`）、代码块/Typst、行内/块公式、提示块（note/tip/important/caution/warning）、GitHub/音乐卡片、注音/折叠/彩虹/下划线），支持选中文本包裹与光标定位
+- **Markdown 编辑器**：frontmatter 表单 + 正文源码，左侧编辑右侧**实时预览**（防抖 500ms，重绘后保持原滚动位置）；编辑区上方**快速插入工具栏**（加粗/斜体/行内代码/链接/图片/引用（`> `）/自定义引用（`:::quote`）、代码块/Typst、行内/块公式、提示块（note/tip/important/caution/warning）、GitHub/YouTube/Steam/音乐卡片、注音/折叠/彩虹/下划线），支持选中文本包裹与光标定位
 - **预览里拖拽调整图片顺序**：右侧预览中，连续放置的多张图片（拼图组）可以直接按住拖动重排；拖动时**其它图片一律不动**，只在目标位置显示插入标记（目标格子描边 + 插入侧竖线），松手后按新顺序改写左侧 Markdown 里这几段 `![]()`、预览立即重绘，并标记未保存（保存/自动保存后生效；拖完可直接 **Ctrl+Z** 一步撤回这次换位）。悬停在组内图片上会出现抓手光标与「拖动排序」提示；拖动中 Esc 可取消，触屏需长按起拖。只改图片本身的先后，不移动图片之间的空行、不动图片文件与媒体库
 - **自动保存**：编辑页每 60 秒自动写盘一次（`EditorPage.ts` 的 `AUTOSAVE_INTERVAL`），只在「有改动且没有保存在进行」时保存；提示做在顶栏（`已自动保存 HH:MM`），不弹 toast，也**不重建界面**（`navigate` 会重建编辑器、丢掉光标与撤销栈），只有 slugId 改名真的移动了文件夹时才静默对齐地址栏
 - **完整自定义语法预览**：与博客渲染管线一致（见下方语法表）
@@ -73,7 +73,7 @@ cms/
 ```
 
 - **API 端口**：5188（唯一端口，Vite dev server 内嵌 Hono）
-- **预览管线**：直接复用 `../src/plugins/*.ts`（remark-typst、remark-directive-rehype、remark-combined、admonition、github/music/quote 卡片、figure 插件）+ KaTeX，与博客 astro.config.mjs 的插件顺序一致，跳过仅构建期需要的 reading-time 与 LQIP 插件。`server/` 在 `cms/vite.config.ts` 里整体外部化，由 **Node 原生加载**，因此插件是 `.ts` 就要靠 Node 的类型擦除（**Node ≥ 22.18**）与 import 里的显式 `.ts` 扩展名。
+- **预览管线**：直接复用 `../src/plugins/*.ts`（remark-typst、remark-directive-rehype、remark-combined、admonition、github/music/youtube/steam/quote 卡片、figure 插件）+ KaTeX，与博客 astro.config.mjs 的插件顺序一致，跳过仅构建期需要的 reading-time 与 LQIP 插件。`server/` 在 `cms/vite.config.ts` 里整体外部化，由 **Node 原生加载**，因此插件是 `.ts` 就要靠 Node 的类型擦除（**Node ≥ 22.18**）与 import 里的显式 `.ts` 扩展名。
 - **代码块**：使用官方 **Expressive Code**（`rehype-expressive-code`）渲染，配置与博客共用根目录 `ec.config.mjs`（折叠 / 行号插件、`defaultProps` 与中文文案），通过 `customCreateRenderer` 复用同一个渲染器（shiki 主题只加载一次）；主题与开关取自 `src/config.ts` 的 `siteConfig.expressiveCode`（用 `config-file.mjs` 的 `readConfig()` 解析，按文件 mtime 缓存，改完配置无需重启 CMS），`enable: false` 时预览退化为纯文本代码块（与博客关闭语法高亮一致）；`/api/preview` 的 `lang` 字段用于让代码块内的界面文案跟随文章语言。样式与复制 / 折叠脚本由 EC 随代码块内联注入，无需在 `prose.css` 中重复实现。
 
 ## API 一览
@@ -123,6 +123,8 @@ cms/
 | `:::note{name="提示"}`…`:::`（note/tip/important/caution/warning） | Alert 提示块（块级容器，`{name="..."}` 可选） |
 | `::github{repo="owner/repo"}` | GitHub 仓库卡片 |
 | `::music{id="歌曲ID"}` | 网易云音乐卡片 |
+| `::youtube{id="视频ID"}` | YouTube 视频卡片 |
+| `::steam{appid="游戏ID"}` | Steam 官方商店 Widget 卡片 |
 | `::quote[内容]` / `:::quote`…`:::` | 居中引用组件（两种写法等价；工具栏「自定义引用」用容器写法） |
 | `$...$` / `$$...$$` | KaTeX 数学公式 |
 | ```` ```typst ```` | Typst 代码块 → SVG 渲染 |

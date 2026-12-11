@@ -13,6 +13,8 @@ import { admonition } from "./src/plugins/rehype-component-admonition.ts";
 import { parseDirectiveNode } from "./src/plugins/remark-directive-rehype.ts";
 import { MusicCardComponent } from "./src/plugins/rehype-component-music-card.ts";
 import { GithubCardComponent } from './src/plugins/rehype-component-github-card.ts';
+import { YoutubeCardComponent } from './src/plugins/rehype-component-youtube-card.ts';
+import { SteamCardComponent } from './src/plugins/rehype-component-steam-card.ts';
 import { QuoteComponent } from "./src/plugins/rehype-component-quote.ts"
 import { customFigurePlugin } from "./src/plugins/rehype-figure-plugin.ts";
 import { rehypeLinkTarget } from "./src/plugins/rehype-link-target.ts";
@@ -125,6 +127,8 @@ export default defineConfig({
             components: {
               github: GithubCardComponent,
               music: MusicCardComponent,
+              youtube: YoutubeCardComponent,
+              steam: SteamCardComponent,
               quote: QuoteComponent,
               note: admonition("note"),
               tip: admonition("tip"),

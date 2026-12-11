@@ -278,13 +278,15 @@ Cards and inline syntax produced by the Markdown plugins; all styles live in `ma
 | --- | --- | --- |
 | `::github{repo="owner/repo"}` | `.card-github` | Repo card; repo info is fetched by the card script |
 | `::music{id="songId"}` | `.card-music` | NetEase music card |
+| `::youtube{id="videoId"}` | `.card-youtube` | YouTube video card; title and channel use oEmbed, and the card links to the video |
+| `::steam{appid="appId"}` | `.card-steam` | Steam store card using the official widget |
 | `::quote[content]` | `.quote` | Centered quote |
 | `{base}(reading)` | `<ruby>` | Ruby annotation |
 | `!!content!!` | `.spoiler` | Collapsed (hover or click to reveal) |
 | `==content==` | `.rainbow-text` | Rainbow text |
 | `++content++` | `.underline-text` | Underline |
 
-The `/design#custom` page renders the real `::github` / `::music` directives (`src/content/spec/design/{github,music}/`); card data is fetched live by script, exactly as in articles.
+The `/design#custom` page renders the real `::github` / `::music` / `::youtube` / `::steam` directives (`src/content/spec/design/{github,music,youtube,steam}/`) through the same pipeline as articles.
 
 > The GitHub / music card graphics (logo, star, fork, NetEase icon) are likewise embedded-color data URIs that do not follow tokens; hover only transitions the border and shadow (`--momo-t-fast` / `--momo-t-base`), never `all`.
 
@@ -344,7 +346,7 @@ Maintenance flow:
 | `src/styles/design.css` | Styles for the `/design` page only |
 | `src/components/design/DesignSpec.astro` | Design page structure and zh / en copy |
 | `src/pages/[...locale]/design.astro` | Single entry point (`/design` and `/en/design` come from the locale route) |
-| `src/content/spec/design/*.md` | Real Markdown samples rendered on the page (`github/` / `music/` hold the card demos) |
+| `src/content/spec/design/*.md` | Real Markdown samples rendered on the page (`github/` / `music/` / `youtube/` / `steam/` hold the card demos) |
 | `doc/design_zh-cn.md` / `doc/design_en.md` | This document |
 
 ## 16. Checklist

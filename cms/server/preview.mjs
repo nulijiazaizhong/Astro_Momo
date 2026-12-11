@@ -29,6 +29,8 @@ import { annotatePreviewImages, tagPreviewCollage } from './preview-images.mjs'
 import { admonition } from '../../src/plugins/rehype-component-admonition.ts'
 import { GithubCardComponent } from '../../src/plugins/rehype-component-github-card.ts'
 import { MusicCardComponent } from '../../src/plugins/rehype-component-music-card.ts'
+import { YoutubeCardComponent } from '../../src/plugins/rehype-component-youtube-card.ts'
+import { SteamCardComponent } from '../../src/plugins/rehype-component-steam-card.ts'
 import { QuoteComponent } from '../../src/plugins/rehype-component-quote.ts'
 import { rehypeSearchAnchor } from '../../src/plugins/rehype-search-anchor.ts'
 import ecConfig, { ecThemeOptions } from '../../ec.config.mjs'
@@ -161,6 +163,8 @@ function createProcessor(base, locale, ec, collage, imageMeta) {
       components: {
         github: GithubCardComponent,
         music: MusicCardComponent,
+        youtube: YoutubeCardComponent,
+        steam: SteamCardComponent,
         quote: QuoteComponent,
         note: admonition('note'),
         tip: admonition('tip'),

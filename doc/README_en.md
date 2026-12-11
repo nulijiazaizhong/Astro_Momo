@@ -18,7 +18,7 @@ Momo originates from Xiaohongshu📕, serving as the default nickname for every 
 * **Client-side navigation**: in-site links are handled by [swup](https://swup.js.org/) instead of full page reloads, with hover preloading, fade transitions and "back / forward returns to the same spot"
 * **Mobile Adaptation**: Components optimized for mobile devices, delivering the same experience as desktop browsers
 * **Image experience**: Click any image to open the lightbox; consecutive images are automatically laid out as a grid; images inside posts support an LQIP gradient placeholder
-* **Extensive Markdown syntax**: KaTeX, Typst (compiled to SVG at build time), Alert components, GitHub / NetEase Music cards, quote component, ruby annotations, spoilers, rainbow text, underline, new-tab links, Expressive Code and more
+* **Extensive Markdown syntax**: KaTeX, Typst (compiled to SVG at build time), Alert components, GitHub / NetEase Music / YouTube / Steam cards, quote component, ruby annotations, spoilers, rainbow text, underline, new-tab links, Expressive Code and more
 * **External link notice**: click a link to another site and a dialog asks whether to continue or stay, so visitors don't leave the site by accident; subdomains of the same root domain are not treated as external, and it can be turned off with `siteConfig.externalLink`
 * **Share articles**: one click at the bottom of a post copies the link or generates a share poster with a QR code (cover, avatar, author and site title included, following the light and dark theme); turn it off with `siteConfig.share`
 * **Local search**: Built-in index generated at build time and split by language, with Chinese-aware matching and deep links to the matched paragraph; no external service required

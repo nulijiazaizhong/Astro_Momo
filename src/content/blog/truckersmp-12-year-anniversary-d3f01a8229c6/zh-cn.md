@@ -8,7 +8,159 @@ slugId: "truckersmp-12-year-anniversary-d3f01a8229c6"
 category: "TruckersMP"
 ---
 
-<p><img src="https://static.truckersmp.com/truckersmp12/Banner-TruckersMP-12.avif" alt=""></p><p>向卡车司机MP社区致以问候！</p><p>又是一年，又逢一周年！TruckersMP即将迎来十二岁生日，我们正筹备丰富多彩的活动，共同庆祝这个非凡社区成立的十二周年！</p><p>TruckersMP于2014年5月1日首次向公众开放，我们期待共同庆祝#TMP12。在这十二年间，我们见证了许多重大的发展和变化，也感受到了来自伟大社区的支持与成长。</p><p>时间快进到去年，TruckersMP实现了注册用户突破600万的巨大里程碑！</p><p>过去一年，我们为该社区举办了一些精彩的活动和车队活动，例如<a href="https://truckersmp.com/blog/323" target="_blank" rel="noopener noreferrer nofollow">TruckersMP露营活动</a>、<a href="https://truckersmp.com/blog/325" target="_blank" rel="noopener noreferrer nofollow">2025年复活节活动</a>、<a href="https://truckersmp.com/blog/327" target="_blank" rel="noopener noreferrer nofollow">TruckersMP 11周年庆典</a>、<a href="https://truckersmp.com/blog/328" target="_blank" rel="noopener noreferrer nofollow">横跨欧洲的运输任务！</a>、<a href="https://truckersmp.com/blog/330" target="_blank" rel="noopener noreferrer nofollow">真实运营V17</a>、<a href="https://truckersmp.com/blog/332" target="_blank" rel="noopener noreferrer nofollow">TruckersMP 2025年万圣节活动</a>， <a href="https://truckersmp.com/blog/335" target="_blank" rel="noopener noreferrer nofollow">TruckersMP 2025 锦标赛</a>、<a href="https://truckersmp.com/blog/336" target="_blank" rel="noopener noreferrer nofollow">2025 圣诞车队</a>。</p><p>过去一年也新增了许多功能、内容和改进，包括活动槽位预订系统、在专用活动服务器上设置时间的功能、VTC 联系系统以及我们合作伙伴的拖车皮肤。</p><p>回顾我们这个伟大社区共同取得的所有成就，实在令人欣喜。<strong>请在您的玩家标签中佩戴 <em>#TMP12</em> 以表示支持</strong></p><p>为庆祝 TruckersMP 成立十二周年，我们将举办一场盛大的派对，诚邀各位参加！</p><hr><h2>2026 年 5 月 1 日（星期五）- TruckersMP12 音乐节</h2><p><img src="https://static.truckersmp.com/truckersmp12/Banner-Festival-Day.avif" alt=""></p><p>与往年一样，我们再次携手 <a href="https://truckers.fm/" target="_blank" rel="noopener noreferrer nofollow">TruckersFM</a>，为您带来一场 <strong>长达五小时的音乐节</strong>。</p><p><strong>Milestone Bay</strong> 岛屿将正式开放。音乐节场地将设在 一个紧邻赛道的巨大场地。我们的活动团队将在那里为您提供指引。</p><p>但这还不是全部！该岛屿还设有一个壮观的定制舞台、大量派对装饰、一条定制直线加速赛道、一条泥地赛道、一条赛车赛道，最重要的是：来自 TruckersFM 演播室的现场音乐直播。</p><p><em>要前往里程碑湾，您需要从 TruckersMP 总部搭乘火车</em></p><p><em>音乐节将于 <strong>5月1日星期五</strong> 的 <strong>16:00 - 21:00 UTC</strong> 期间开放。</em></p><ul><li><strong>服务器：</strong> TruckersMP12 - 音乐节</li><li><strong><a href="https://truckersmp.com/events/35117-truckersmp12-anniversary-festival" target="_blank" rel="noopener noreferrer nofollow">活动链接</a></strong></li><li><strong><a href="https://notime.zone/OrKcQRWuNZd9O" target="_blank" rel="noopener noreferrer nofollow">其他时区</a></strong></li></ul><h3>卡车展览</h3><p>今年，我们将在音乐节当天举办一场卡车展览，欢迎 <strong>最多二十位参与者</strong>！快让您的卡车和拖车擦亮，以最佳状态亮相吧！ 向节日参与者展示它们。</p><p><strong>报名表</strong>您可以通过填写<a href="https://truckersmp.com/survey/79-truckersmp12-truck-fest-registration-form" target="_blank" rel="noopener noreferrer nofollow">报名表</a>来报名参加卡车展。报名将于2026年5月1日17:00 UTC截止。</p><p><strong>投票表</strong>节日参与者将通过填写<a href="https://truckersmp.com/poll/158-truckersmp12-truck-show-voting-form" target="_blank" rel="noopener noreferrer nofollow">卡车节投票表</a>来为他们最喜欢的卡车投票。排名前三的卡车将获得专属个人资料奖和一张Steam礼品卡。</p><p><strong>卡车展奖品</strong></p><ul><li>第一名 - 25欧元Steam礼品卡</li><li>第二名 - 15欧元Steam礼品卡</li><li>第三名 - 5欧元Steam礼品卡</li></ul><p><strong>卡车展时间</strong></p><ul><li><strong>卡车展开始时间：</strong> 17:00 UTC</li><li><strong>投票开始时间：</strong> 17:15 UTC</li><li><strong>投票结束时间：</strong> 18:00 UTC</li><li><strong>获奖者 公布：</strong> 18:20 UTC</li><li><strong><a href="https://notime.zone/OrFjxGGY0bsJA" target="_blank" rel="noopener noreferrer nofollow">其他时区</a></strong></li></ul><p><strong>卡车秀获奖者</strong></p><p><strong>第一名</strong> Sellme<br><strong>第二名</strong> ETS 2NIN Babasi<br><strong>第三名</strong> shreee19</p><p>祝贺我们首届卡车节卡车秀的获奖者。</p><p>节日服务器将设置为无碰撞模式，以便大家轻松游览并结识社区其他成员。欢迎所有人参与！</p><h2>视频比赛</h2><p>今年，我们将再次举办视频比赛！这是您在参与节庆活动的同时赢取奖品的又一途径。</p><p><strong>参与方式</strong>您可以通过向 <a href="https://truckersmp.com/survey/80-truckersmp12-competitions-entry-form" target="_blank" rel="noopener noreferrer nofollow">TruckersMP12 比赛报名表</a>提交作品来参与不同的比赛。所有作品必须在 <strong>2026年5月24日</strong>前提交，所有获奖者都将收到通知。 <strong>2026年6月14日</strong>。</p><p><strong>最佳角色扮演视频</strong>尽情发挥你的想象力：内容可以是角色扮演你在参加的TruckersMP活动中最喜爱的时刻，也可以是现实生活中的某个瞬间。<strong>奖品：</strong>20欧元Steam礼品卡。</p><p><strong>最佳展示ETS或ATS DLC区域的视频</strong>你是否有特别喜欢驾驶的DLC区域？那就录制你的驾驶过程并参赛吧！<strong>奖品：</strong>10欧元Steam礼品卡。</p><p><strong>最佳展示卡车与拖车DLC的视频</strong>你是否有特别喜欢驾驶的卡车与拖车组合？那就自豪地展示出来吧！这可以是基础游戏中的卡车与拖车，也可以是DLC组合。<strong>奖品：</strong>10欧元Steam礼品卡。</p><p><strong>最佳多人游戏时刻</strong>你在TruckersMP任一服务器上游玩时，是否有令你印象深刻的瞬间？这 可以是 TruckersMP 的官方活动、你参加过的 VTC 活动，或者只是和朋友们一起驾驶时遇到的某个瞬间。<strong>奖品：</strong> 10 欧元 Steam 礼品卡。</p><p><strong>最具创意的 VTC 主题事件</strong>主题事件在我们的社区中越来越受欢迎，因此让我们发挥创意，构思一些精彩的内容吧！只要符合 <a href="https://truckersmp.com/rules" target="_blank" rel="noopener noreferrer nofollow">TruckersMP 规则</a>，你的想象力可以创造出任何内容。<strong>奖品：</strong> 5 款你选择的 DLC。</p><h2>社交媒体竞赛</h2><p><strong>最佳隐藏宝藏地点</strong>你是否知道一些在旅途中发现的真正令人惊叹的隐藏宝藏？在社交媒体上分享这些地点，并标记我们、使用 <strong>#TMP12COMP</strong> 标签即可参赛。<strong>奖品：</strong> 获赞最多的帖子将赢得一张 15 欧元 Steam 礼品卡。</p><p><img src="https://static.truckersmp.com/truckersmp12/Map_1.avif" alt=""></p><h2>障碍赛道</h2><p>我们一直在忙碌地添加全新的 <strong>障碍赛道</strong>前往该岛。你可以在豪利港以东找到这些赛道。总共有四条赛道，因此你可以与朋友或其他VTC司机一较高下！</p><hr><h2>2026年5月2日星期六 - ATS车队</h2><p><img src="https://static.truckersmp.com/truckersmp12/Banner-ATS-Convoy.avif" alt=""></p><p>在庆祝活动的第二天，我们将前往美国公路参加ATS车队活动。以下是详细信息：</p><ul><li><strong>出发地点：</strong> 贝克斯菲尔德（城市）</li><li><strong>出发时间：</strong> 17:00 UTC</li><li><strong>目的地：</strong> 埃尔科（城市）</li><li><strong>预计车队行驶时间：</strong> 2小时</li><li><strong>服务器：</strong> TruckersMP12 - ATS车队</li><li><strong><a href="https://truckersmp.com/events/35119-truckersmp12-anniversary-ats-convoy" target="_blank" rel="noopener noreferrer nofollow">活动链接</a></strong></li><li><strong><a href="https://notime.zone/OrIpkECpgjffK" target="_blank" rel="noopener noreferrer nofollow">其他时区</a></strong></li></ul><p><img src="https://static.truckersmp.com/truckersmp12/ATS_1.avif" alt=""></p><hr><h2>2026年5月3日星期日 - ETS2 车队</h2><p><img src="https://static.truckersmp.com/truckersmp12/Banner-ETS-Convoy.avif" alt=""></p><p>在庆祝活动的第三天，我们将踏上欧洲的道路，参加一次ETS2车队活动。以下是详细信息：</p><ul><li><strong>出发地点：</strong>柏林（城市）</li><li><strong>出发时间：</strong>17:00 UTC</li><li><strong>目的地位置：</strong>纽伦堡（城市）</li><li><strong>预计车队时间：</strong>2小时</li><li><strong>服务器：</strong>TruckersMP12 - ETS2 车队</li><li><strong><a href="https://truckersmp.com/events/35121-truckersmp12-anniversary-ets-convoy" target="_blank" rel="noopener noreferrer nofollow">事件链接</a></strong></li><li><strong><a href="https://notime.zone/OrIoC0C0J8P0S" target="_blank" rel="noopener noreferrer nofollow">替代时区</a></strong></li></ul><p><img src="https://static.truckersmp.com/truckersmp12/ETS2_1.avif" alt=""></p><hr><h2>5月4日（星期一）至5月24日（星期日） - TMP12 自由漫游服务器</h2><p><img src="https://static.truckersmp.com/truckersmp12/Banner-Freeroam-Server.avif" alt=""></p><p>没有这个服务器的开启，就不是TruckersMP的周年庆！</p><p>“自由漫游”服务器又回归了一年。它已成为我们的一项常规内容。 周年纪念日，为社区成员提供了一种有趣的沙盒式玩法，让大家可以一起畅玩。</p><p>那么这个服务器有什么特别之处呢？在我们的 <strong>TMP12 自由漫游 [无道路规则]</strong> 服务器中，玩家可以驾驶我们团队专属的警用侦察车！</p><p>为了让玩家能享受更少的限制，该服务器将实行 <strong>无道路规则</strong>，但 <strong>允许玩家之间发生碰撞</strong>。</p><p>此外，该服务器还将开放里程碑湾岛屿，您可以与好友竞速，或在直线加速赛道上一较高下。</p><p>该服务器将在 ETS2 中于 <strong>5月4日（星期一）至5月24日（星期日）期间开放（含首尾两天）</strong>。</p><p>感谢您的参与——我们期待与您一同庆祝！</p><p>-TruckersMP 团队</p>
+![](https://static.truckersmp.com/truckersmp12/Banner-TruckersMP-12.avif)
+
+向卡车司机MP社区致以问候！
+
+又是一年，又逢一周年！TruckersMP即将迎来十二岁生日，我们正筹备丰富多彩的活动，共同庆祝这个非凡社区成立的十二周年！
+
+TruckersMP于2014年5月1日首次向公众开放，我们期待共同庆祝\#TMP12。在这十二年间，我们见证了许多重大的发展和变化，也感受到了来自伟大社区的支持与成长。
+
+时间快进到去年，TruckersMP实现了注册用户突破600万的巨大里程碑！
+
+过去一年，我们为该社区举办了一些精彩的活动和车队活动，例如[TruckersMP露营活动](https://truckersmp.com/blog/323)、[2025年复活节活动](https://truckersmp.com/blog/325)、[TruckersMP 11周年庆典](https://truckersmp.com/blog/327)、[横跨欧洲的运输任务！](https://truckersmp.com/blog/328)、[真实运营V17](https://truckersmp.com/blog/330)、[TruckersMP 2025年万圣节活动](https://truckersmp.com/blog/332)， [TruckersMP 2025 锦标赛](https://truckersmp.com/blog/335)、[2025 圣诞车队](https://truckersmp.com/blog/336)。
+
+过去一年也新增了许多功能、内容和改进，包括活动槽位预订系统、在专用活动服务器上设置时间的功能、VTC 联系系统以及我们合作伙伴的拖车皮肤。
+
+回顾我们这个伟大社区共同取得的所有成就，实在令人欣喜。**请在您的玩家标签中佩戴 *\#TMP12* 以表示支持**
+
+为庆祝 TruckersMP 成立十二周年，我们将举办一场盛大的派对，诚邀各位参加！
+
+---
+
+## 2026 年 5 月 1 日（星期五）- TruckersMP12 音乐节
+
+![](https://static.truckersmp.com/truckersmp12/Banner-Festival-Day.avif)
+
+与往年一样，我们再次携手 [TruckersFM](https://truckers.fm/)，为您带来一场 **长达五小时的音乐节**。
+
+**Milestone Bay** 岛屿将正式开放。音乐节场地将设在 一个紧邻赛道的巨大场地。我们的活动团队将在那里为您提供指引。
+
+但这还不是全部！该岛屿还设有一个壮观的定制舞台、大量派对装饰、一条定制直线加速赛道、一条泥地赛道、一条赛车赛道，最重要的是：来自 TruckersFM 演播室的现场音乐直播。
+
+*要前往里程碑湾，您需要从 TruckersMP 总部搭乘火车*
+
+*音乐节将于 **5月1日星期五** 的 **16:00 - 21:00 UTC** 期间开放。*
+
+- **服务器：** TruckersMP12 - 音乐节
+- **[活动链接](https://truckersmp.com/events/35117-truckersmp12-anniversary-festival)**
+- **[其他时区](https://notime.zone/OrKcQRWuNZd9O)**
+
+### 卡车展览
+
+今年，我们将在音乐节当天举办一场卡车展览，欢迎 **最多二十位参与者**！快让您的卡车和拖车擦亮，以最佳状态亮相吧！ 向节日参与者展示它们。
+
+**报名表**您可以通过填写[报名表](https://truckersmp.com/survey/79-truckersmp12-truck-fest-registration-form)来报名参加卡车展。报名将于2026年5月1日17:00 UTC截止。
+
+**投票表**节日参与者将通过填写[卡车节投票表](https://truckersmp.com/poll/158-truckersmp12-truck-show-voting-form)来为他们最喜欢的卡车投票。排名前三的卡车将获得专属个人资料奖和一张Steam礼品卡。
+
+**卡车展奖品**
+
+- 第一名 - 25欧元Steam礼品卡
+- 第二名 - 15欧元Steam礼品卡
+- 第三名 - 5欧元Steam礼品卡
+
+**卡车展时间**
+
+- **卡车展开始时间：** 17:00 UTC
+- **投票开始时间：** 17:15 UTC
+- **投票结束时间：** 18:00 UTC
+- **获奖者 公布：** 18:20 UTC
+- **[其他时区](https://notime.zone/OrFjxGGY0bsJA)**
+
+**卡车秀获奖者**
+
+**第一名** Sellme\
+**第二名** ETS 2NIN Babasi\
+**第三名** shreee19
+
+祝贺我们首届卡车节卡车秀的获奖者。
+
+节日服务器将设置为无碰撞模式，以便大家轻松游览并结识社区其他成员。欢迎所有人参与！
+
+## 视频比赛
+
+今年，我们将再次举办视频比赛！这是您在参与节庆活动的同时赢取奖品的又一途径。
+
+**参与方式**您可以通过向 [TruckersMP12 比赛报名表](https://truckersmp.com/survey/80-truckersmp12-competitions-entry-form)提交作品来参与不同的比赛。所有作品必须在 **2026年5月24日**前提交，所有获奖者都将收到通知。 **2026年6月14日**。
+
+**最佳角色扮演视频**尽情发挥你的想象力：内容可以是角色扮演你在参加的TruckersMP活动中最喜爱的时刻，也可以是现实生活中的某个瞬间。**奖品：**20欧元Steam礼品卡。
+
+**最佳展示ETS或ATS DLC区域的视频**你是否有特别喜欢驾驶的DLC区域？那就录制你的驾驶过程并参赛吧！**奖品：**10欧元Steam礼品卡。
+
+**最佳展示卡车与拖车DLC的视频**你是否有特别喜欢驾驶的卡车与拖车组合？那就自豪地展示出来吧！这可以是基础游戏中的卡车与拖车，也可以是DLC组合。**奖品：**10欧元Steam礼品卡。
+
+**最佳多人游戏时刻**你在TruckersMP任一服务器上游玩时，是否有令你印象深刻的瞬间？这 可以是 TruckersMP 的官方活动、你参加过的 VTC 活动，或者只是和朋友们一起驾驶时遇到的某个瞬间。**奖品：** 10 欧元 Steam 礼品卡。
+
+**最具创意的 VTC 主题事件**主题事件在我们的社区中越来越受欢迎，因此让我们发挥创意，构思一些精彩的内容吧！只要符合 [TruckersMP 规则](https://truckersmp.com/rules)，你的想象力可以创造出任何内容。**奖品：** 5 款你选择的 DLC。
+
+## 社交媒体竞赛
+
+**最佳隐藏宝藏地点**你是否知道一些在旅途中发现的真正令人惊叹的隐藏宝藏？在社交媒体上分享这些地点，并标记我们、使用 **\#TMP12COMP** 标签即可参赛。**奖品：** 获赞最多的帖子将赢得一张 15 欧元 Steam 礼品卡。
+
+![](https://static.truckersmp.com/truckersmp12/Map_1.avif)
+
+## 障碍赛道
+
+我们一直在忙碌地添加全新的 **障碍赛道**前往该岛。你可以在豪利港以东找到这些赛道。总共有四条赛道，因此你可以与朋友或其他VTC司机一较高下！
+
+---
+
+## 2026年5月2日星期六 - ATS车队
+
+![](https://static.truckersmp.com/truckersmp12/Banner-ATS-Convoy.avif)
+
+在庆祝活动的第二天，我们将前往美国公路参加ATS车队活动。以下是详细信息：
+
+- **出发地点：** 贝克斯菲尔德（城市）
+- **出发时间：** 17:00 UTC
+- **目的地：** 埃尔科（城市）
+- **预计车队行驶时间：** 2小时
+- **服务器：** TruckersMP12 - ATS车队
+- **[活动链接](https://truckersmp.com/events/35119-truckersmp12-anniversary-ats-convoy)**
+- **[其他时区](https://notime.zone/OrIpkECpgjffK)**
+
+![](https://static.truckersmp.com/truckersmp12/ATS_1.avif)
+
+---
+
+## 2026年5月3日星期日 - ETS2 车队
+
+![](https://static.truckersmp.com/truckersmp12/Banner-ETS-Convoy.avif)
+
+在庆祝活动的第三天，我们将踏上欧洲的道路，参加一次ETS2车队活动。以下是详细信息：
+
+- **出发地点：**柏林（城市）
+- **出发时间：**17:00 UTC
+- **目的地位置：**纽伦堡（城市）
+- **预计车队时间：**2小时
+- **服务器：**TruckersMP12 - ETS2 车队
+- **[事件链接](https://truckersmp.com/events/35121-truckersmp12-anniversary-ets-convoy)**
+- **[替代时区](https://notime.zone/OrIoC0C0J8P0S)**
+
+![](https://static.truckersmp.com/truckersmp12/ETS2_1.avif)
+
+---
+
+## 5月4日（星期一）至5月24日（星期日） - TMP12 自由漫游服务器
+
+![](https://static.truckersmp.com/truckersmp12/Banner-Freeroam-Server.avif)
+
+没有这个服务器的开启，就不是TruckersMP的周年庆！
+
+“自由漫游”服务器又回归了一年。它已成为我们的一项常规内容。 周年纪念日，为社区成员提供了一种有趣的沙盒式玩法，让大家可以一起畅玩。
+
+那么这个服务器有什么特别之处呢？在我们的 **TMP12 自由漫游 \[无道路规则\]** 服务器中，玩家可以驾驶我们团队专属的警用侦察车！
+
+为了让玩家能享受更少的限制，该服务器将实行 **无道路规则**，但 **允许玩家之间发生碰撞**。
+
+此外，该服务器还将开放里程碑湾岛屿，您可以与好友竞速，或在直线加速赛道上一较高下。
+
+该服务器将在 ETS2 中于 **5月4日（星期一）至5月24日（星期日）期间开放（含首尾两天）**。
+
+感谢您的参与——我们期待与您一同庆祝！
+
+-TruckersMP 团队
 
 ---
 

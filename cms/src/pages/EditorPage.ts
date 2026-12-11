@@ -152,6 +152,8 @@ function buildToolbar(root: HTMLElement, state: EditorState, getMd: () => HTMLTe
       onclick: () => applyTool(getMd(), { template: `:::${noteSelect.value}{name="提示"}\n{sel}{cur}{ph:内容}\n:::` }),
     }, ['提示块']),
     btn({ label: 'GitHub', title: 'GitHub 仓库卡片 ::github{repo="owner/repo"}', template: '::github{repo="{cur}{sel}{ph:owner/repo}"}' }),
+    btn({ label: 'YouTube', title: 'YouTube 视频卡片 ::youtube{id="视频ID"}', template: '::youtube{id="{cur}{sel}{ph:视频ID}"}' }),
+    btn({ label: 'Steam', title: 'Steam 商店卡片 ::steam{appid="游戏ID"}', template: '::steam{appid="{cur}{sel}{ph:游戏ID}"}' }),
     btn({ label: '音乐', title: '网易云音乐卡片 ::music{id="歌曲ID"}', template: '::music{id="{cur}{sel}{ph:歌曲ID}"}' }),
     btn({ label: '注音', title: '注音 {中文}(pinyin)', template: '{{sel}{ph:中文}}({cur}pinyin)' }),
     btn({ label: '模糊', title: '模糊内容（hover 显示）!!文字!!', wrap: ['!!', '!!'] }),
@@ -299,7 +301,7 @@ function buildShell(root: HTMLElement, state: EditorState) {
           class: 'md-editor',
           id: 'md-editor',
           spellcheck: false,
-          placeholder: '在这里编写 Markdown 正文…\n\n支持博客全部自定义语法：:::note{...}、$公式$、```typst、::github{}、{注音}(かたかな)、!!折叠!!、==彩虹==、++下划线++',
+          placeholder: '在这里编写 Markdown 正文…\n\n支持博客全部自定义语法：:::note{...}、$公式$、```typst、::github{}、::youtube{}、::steam{}、{注音}(かたかな)、!!折叠!!、==彩虹==、++下划线++',
         }),
       ]),
       el('section', { class: 'editor-right', id: 'editor-right' }, [
