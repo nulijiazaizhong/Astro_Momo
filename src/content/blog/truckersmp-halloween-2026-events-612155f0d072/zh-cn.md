@@ -3,12 +3,12 @@ title: "TruckersMP 2026年万圣节 - 活动"
 pubDate: "2026-10-11T10:12:24.000Z"
 draft: false
 description: "各位卡车司机，大家好！我们又迎来了一个惊悚又精彩的万圣节，为大家准备了超多惊喜和好礼，等你来体验。今年，我们为您带来一连串三重活动，包括“巨型南瓜大收集”、万圣节车队，以及我们独具特色的……"
-image: "https://yean.img.goodnightan.com/news/70364e7061d122044d90764589fee1d5502a6a44be3669ef10b56c1727d31b9f.png"
+image: "https://static.truckersmp.com/images/truckersmp-halloween-2026-events.1791714034.png"
 slugId: "truckersmp-halloween-2026-events-612155f0d072"
 category: "TruckersMP"
 ---
 
-![Header](https://yean.img.goodnightan.com/news/1f18d61e374f49c8f4e9576e8c9c1b85ebf59f590f62448448c987451c6c29a6.avif)
+![Header](https://cdn.truckersmp.com/assets/a564f166-e855-46c7-a356-756d205caef2.avif)
 
 卡车司机们，大家好！
 
@@ -22,21 +22,21 @@ category: "TruckersMP"
 
 ### 大南瓜收集活动
 
-![Header](https://yean.img.goodnightan.com/news/ee27f33ebecd2bd3911041f0c3f76f6f9643c265c48d4d73a4c9af80d1283f15.avif)
+![Header](https://cdn.truckersmp.com/assets/c4e3b774-94bb-41d9-abdc-23023efb1294.avif)
 
 今年卡车司机严重短缺，这已经导致了严重的 欧洲各地企业积压了大量南瓜配送订单。我们需要您的帮助，在万圣节前作为社区力量，一起运输10万批南瓜和万圣节装饰品。
 
-![货物图片 1 & 2](https://yean.img.goodnightan.com/news/af3a6ae22be2ef97b98a39411d38a4e173e0e441c29d8bed81967bd18fc1274e.avif)
+![货物图片 1 & 2](https://cdn.truckersmp.com/assets/c98e6032-961b-470f-b938-29bd515ef047.avif)
 
-![货物图片 3 & 4](https://yean.img.goodnightan.com/news/97386d37acf6119fd80336eb6c63fa833bc242adf7a1981ae2b872940030003c.avif)
+![货物图片 3 & 4](https://cdn.truckersmp.com/assets/dd6ef7d2-704c-4c29-a517-2a897fbc6da8.avif)
 
 如需取货这些季节性货物，只需前往我们的南瓜农场即可，农场位于汉堡和马格德堡之间。
 
-![农场地图](https://yean.img.goodnightan.com/news/b60e04adb6c9d80719ebd354dc3a8dcda968900f5d478598a60913870147c177.avif)
+![农场地图](https://cdn.truckersmp.com/assets/c061e06f-8f50-40b3-bea7-26d628a4de86.avif)
 
 作为参与“大型南瓜取货活动”的奖励，您将获得一个特别个人资料 成就。
 
-![成就图片](https://yean.img.goodnightan.com/news/64df10456790ad2379850a09c8fc85aea042c49e7d0acf58ece14793670c2ad0.avif)
+![成就图片](https://cdn.truckersmp.com/assets/fffad9bf-4f1d-4ac9-b79b-71b959853b1b.avif)
 
 - 要获得此成就，您必须在地图上运送至少 **5 件万圣节货物**。
 - 每次任务必须行驶至少 150 公里/93 英里才能计入。
@@ -50,7 +50,7 @@ category: "TruckersMP"
 
 ### 万圣节车队
 
-![车队横幅](https://yean.img.goodnightan.com/news/cbfdaab2800919a4b8599fda72b83ca998da8d4bcae5ee60d6944d0d1f7edffa.avif)
+![车队横幅](https://cdn.truckersmp.com/assets/934890e0-bb18-491a-8752-c87e769794de.avif)
 
 我们将在午夜时分的“女巫时刻”驶入ETS2的道路。你有足够的勇气进入吗？谁知道阴影中可能隐藏着什么！
 
@@ -65,17 +65,17 @@ category: "TruckersMP"
 
 **加入服务器后，您可以停放在任何非碰撞区域。**
 
-![车队路线](https://yean.img.goodnightan.com/news/c66f5f9221bf420d48bbd44db0413bf7358610077af66fd32ccce6137fc18abc.avif)
+![车队路线](https://cdn.truckersmp.com/assets/40c74b71-7a64-47ba-9bc4-a65bdfab5293.avif)
 
 **作为参与万圣节车队的奖励，您将获得一项特殊的个人资料成就。**
 
-![车队奖励](https://yean.img.goodnightan.com/news/dccbfe1eebc108ba56718741961219c586ca5b3bfc0f16a3c2d333b69bf3c834.avif)
+![车队奖励](https://cdn.truckersmp.com/assets/86e014d6-c41f-487e-adfa-ec9a848218e6.avif)
 
 ---
 
 ### 万圣节寻宝
 
-![横幅](https://yean.img.goodnightan.com/news/9332d0ccd5b7f91e60f81aedf055c89deceb08f68353dba5eb9029ce8020dd76.avif)
+![横幅](https://cdn.truckersmp.com/assets/8526449c-c3f4-4b25-98c7-82463c6841f0.avif)
 
 我们的部分幽灵从南瓜中失踪了 所以我们认为他们藏在一些拖车里。我们需要你的帮助，在整个区域找到所有七只不同颜色的幽灵。这些幽灵只在夜间出现，因此伸手不见五指的天空将会给寻找它们增加额外的挑战！你能成为最快找到它们的人吗？
 
@@ -97,7 +97,7 @@ category: "TruckersMP"
 
 它们不会出现在标签菜单或 TruckersMP 地图上，因此你只能通过四处留意并观察 GPS 来寻找它们！
 
-![万圣节狩猎](https://yean.img.goodnightan.com/news/30429dd136453033b830377a8ea32878acb13a0e970f732873cc7b062cead10e.avif)
+![万圣节狩猎](https://cdn.truckersmp.com/assets/3a343db1-8a33-4f4e-8370-411b9c5a4e98.avif)
 
 ---
 
@@ -125,7 +125,7 @@ category: "TruckersMP"
 
 此外，所有成功猎杀全部七个幽灵并在活动结束前提交有效参赛作品的参与者，都将获得一枚特殊的个人资料奖励！这些奖励非常稀有，是展示您的技能和参与度的绝佳方式——所以千万不要错过！
 
-![成就图片](https://yean.img.goodnightan.com/news/5d34031cc0a3a8f07b64695c53e78ed33f6ebb30b2c12700b7f519f62ccc01d6.avif)
+![成就图片](https://cdn.truckersmp.com/assets/df11eca4-a79a-491d-a37c-83abb392c6a7.avif)
 
 您可以查看活动规则 [此处](https://truckersmp.com/event-request/7941)。
 
@@ -149,27 +149,27 @@ category: "TruckersMP"
 
 # 提示 1
 
-![](https://yean.img.goodnightan.com/news/554621e1b4922bf9f3a2e5573002b085685a79aebf1a8da2e25d1ed1475d12df.avif)
+![](https://cdn.truckersmp.com/assets/c5f70335-a15c-465a-8e11-22747b367d5b.avif)
 
 # 提示 2
 
-![](https://yean.img.goodnightan.com/news/dae4c20a2b42740ef57131c33ac47ef55bae7372c1b3c7859890dc911ac12404.avif)
+![](https://cdn.truckersmp.com/assets/ebb15227-0f89-4a68-98b4-4d2a6d9ec07e.avif)
 
 # 提示 3
 
-![](https://yean.img.goodnightan.com/news/cb24d39a04c9f788e272c4d30c083127a3576c062391c10e8583c7ac4c7e5641.avif)
+![](https://cdn.truckersmp.com/assets/b1d40aec-3f45-4281-9a1a-78a933e37b84.avif)
 
 # 提示 4
 
-![](https://yean.img.goodnightan.com/news/025b9928b9ef74ef768aa4720f29dac282a1ddc4c5115f564d26bb283e860a8e.avif)
+![](https://cdn.truckersmp.com/assets/f4a96a11-1b00-4256-83d7-895bc18b6ab7.avif)
 
 # 提示 5
 
-![](https://yean.img.goodnightan.com/news/6c9fe5eda3375f87b8604375546b157acaf5a9c045ea71dcd4b97514da0cb850.avif)
+![](https://cdn.truckersmp.com/assets/684b9e1d-3a95-469f-85ae-b17e99181bb9.avif)
 
 # 提示 6
 
-![](https://yean.img.goodnightan.com/news/020fb3e23bd6ef964c526b3faa6412d69116c7632c90adf9c30572d9402f566d.avif)
+![](https://cdn.truckersmp.com/assets/1efaa17f-0871-4494-b0ff-1d88b2f9320e.avif)
 
 -TruckersMP 团队
 

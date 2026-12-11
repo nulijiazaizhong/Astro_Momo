@@ -3,7 +3,7 @@ title: "TruckersMP 11周年庆典"
 pubDate: "2025-04-27T19:40:47.000Z"
 draft: false
 description: "各位卡车司机MP社区的朋友们，大家好！又是一年，又逢一周年！TruckersMP即将迎来它的十一岁生日，我们准备了丰富多彩的活动，来庆祝这十一年来令人难以置信的旅程！TruckersMP首次向公众开放是在……"
-image: "https://yean.img.goodnightan.com/news/f2810ca704e8bf1692862c42d24574fa8eb5199eeb4705df17531541231b41ff.png"
+image: "https://static.truckersmp.com/images/truckersmp-11-year-anniversary.1745782847.png"
 slugId: "truckersmp-11-year-anniversary-d1aad50a5359"
 category: "TruckersMP"
 ---

@@ -3,7 +3,7 @@ title: "支持者车队 - 2026年8月23日星期日"
 pubDate: "2026-08-09T13:11:50.000Z"
 draft: false
 description: "卡车司机们，大家好！你们准备好参加我们下一届支持者车队活动了吗？欢迎加入我们的专属支持者车队，一起驱车穿越挪威和瑞典美丽的乡村。请于2026年8月23日星期日17:00 UTC加入我们（…"
-image: "https://yean.img.goodnightan.com/news/048b777090f2efac849591ad0294cd2ae94b57569e8e915ceccc514a7301a792.png"
+image: "https://static.truckersmp.com/images/supporters-convoy-sunday-23rd-august-2026.1786281109.png"
 slugId: "supporters-convoy-sunday-23rd-august-2026-d2ae234d34a6"
 category: "TruckersMP"
 ---
@@ -11,7 +11,7 @@ category: "TruckersMP"
 卡车司机们，大家好！
 
 您准备好参加我们下一场支持者车队活动了吗？\
-加入我们专为支持者举办的车队活动，一起穿越挪威和瑞典美丽的乡村风光。![Banner](https://yean.img.goodnightan.com/news/40008881b5ba65743a78c868bdaaf0838172941d95f31893e9e0bfc8f1445d8a.avif)
+加入我们专为支持者举办的车队活动，一起穿越挪威和瑞典美丽的乡村风光。![Banner](https://static.truckersmp.com/supporter0826/supporters-230826.avif)
 
 请于**2026年8月23日星期日** **17:00 UTC** **([其他时区](https://notime.zone/OwwQb2kV_IFrD))** 加入我们。
 
@@ -36,7 +36,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://yean.img.goodnightan.com/news/7d7a1c5688729e0e0437f462bc04f5fe9bbe0b8fa41f32cfe5c9e7940d1430c5.png)
+![路线](https://static.truckersmp.com/images/event/map/36645.1784472818.png)
 
 **出发地：** 博德市
 

@@ -3,7 +3,7 @@ title: "TruckersMP 推出长途客车"
 pubDate: "2026-01-01T14:35:50.000Z"
 draft: false
 description: "各位卡车司机和巴士司机，大家好！我们很高兴地宣布与 Heavy Vehicles Turkey 建立新的合作伙伴关系。我们将携手把一辆真正的长途巴士引入 TruckersMP，让您可以运送乘客穿越欧洲。直到不久前，我们仍然支持……"
-image: "https://yean.img.goodnightan.com/news/2ac58c6703184e8ebaac02f8d28af2ffff644a385fa260182bec42ac5aefd69f.png"
+image: "https://static.truckersmp.com/images/truckersmp-introduces-coach-buses.1767278149.png"
 slugId: "truckersmp-introduces-coach-buses-0b3c2f40fa5f"
 category: "TruckersMP"
 ---
@@ -18,8 +18,8 @@ category: "TruckersMP"
 
 新款 我们将要支持的教练巴士是一款长13米、设有41个座位的巴士，非常适合城际旅行。
 
-![bus image](https://yean.img.goodnightan.com/news/988cccc39996e42a6ffe84b595707e0a1a47877fe14ab16788e79edaee55cf70.jpg)\
- ![bus image interior](https://yean.img.goodnightan.com/news/cd218fe4034afdf4ef53f070ab3116879c289c93f1a98aac7040c6b1530ec7f6.jpg)\
+![bus image](https://static.truckersmp.com/2025-12-31/Mercedes_Yeni_Travego_16SHD2.jpg)\
+ ![bus image interior](https://static.truckersmp.com/2025-12-31/Mercedes_Yeni_Travego_16SHD_Ic2.jpg)\
  图片仅供参考。
 
 **Heavy Vehicles Turkey** 自2011年以来一直在为《欧洲卡车模拟2》制作改装内容，是一个主要在土耳其社区享有盛誉的知名品牌。

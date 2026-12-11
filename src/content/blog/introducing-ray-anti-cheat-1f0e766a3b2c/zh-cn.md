@@ -3,7 +3,7 @@ title: "隆重推出 Ray 反作弊系统"
 pubDate: "2026-11-10T10:29:52.000Z"
 draft: false
 description: "今天，我们隆重推出 Ray Anti-Cheat——一款专为 TruckersMP 打造的、基于用户模式的定制反作弊系统，并已于今日在所有服务器上全面启用。它的名称源自我们自研的游戏引擎 Ray。其实，我们更愿意和大家分享一些激动人心的新功能……"
-image: "https://yean.img.goodnightan.com/news/b6734e5cbf9d1e4d4a783225218e12ae744c1054606f8f89175414d62447dcf4.jpg"
+image: "https://static.truckersmp.com/images/introducing-ray-anti-cheat.1794306591.jpg"
 slugId: "introducing-ray-anti-cheat-1f0e766a3b2c"
 category: "TruckersMP"
 ---

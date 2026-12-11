@@ -3,7 +3,7 @@ title: "冰岛：雷克雅未克 + 冰岛BIG"
 pubDate: "2026-11-04T16:00:00.000Z"
 draft: false
 description: "欢迎来到雷克雅未克！今天，我们将前往冰岛首都雷克雅未克，近距离了解它在即将推出的《欧洲卡车模拟2》冰岛DLC中的再现效果。该DLC将于11月10日发布，同时还将推出全新的特种运输路线……"
-image: "https://yean.img.goodnightan.com/news/e90c2fb0e093a4f014fc5fd2723f071b7e58bcefd33415df983f43ece2deab48.jpg"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzGnHhONLZQGWLNxOYOk1YJCYxrGnYaiEM7LOxNUgfgTz5RzIlJWJvQuC72YEu4fvH06Zs3r7kM6Zy46vwOU-Yr6sw-iPO3bC4SiCo_Jt4IysaYhibhduPDNTHjwvssq7uRLtZt_BIXHV30J-qIBWXoeN28_gtNH6EeobGIrYxrKAv2kbifopuvYw_f2o/s72-w640-h360-c/01.jpg"
 slugId: "iceland-reykjav-k-big-in-iceland-56d6a8b949db"
 category: "SCS Software"
 ---

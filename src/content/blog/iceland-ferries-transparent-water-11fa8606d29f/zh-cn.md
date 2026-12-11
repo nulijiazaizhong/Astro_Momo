@@ -3,7 +3,7 @@ title: "冰岛：渡轮 + 透明水域"
 pubDate: "2026-10-31T16:00:00.000Z"
 draft: false
 description: "有时，下一次伟大的卡车冒险就从道路的尽头开始！今天，我们将启航前往冰岛，近距离了解即将于11月10日发布的《欧洲卡车模拟2》冰岛DLC中所呈现的渡轮线路！…"
-image: "https://yean.img.goodnightan.com/news/871af760cb3687655b9ac003848d14b12ce1e099732a20faa278ecb12913c960.jpg"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKeDcmWzWuLZyYEnIAH6ypthpiD81xHFyWIJbGgC96KKK1qR4oFiNyqXV4r-PsDcINk94VuD39vlYpAdE3f3RKKSpzyXePZYPJXfRu6hjo049-AIDcbBUsy3CaoZugBlziGTD_fuYHEB_oGBZTZ4ylBYSux6_tlHDF0OSXW1gMbd62obbjAZU1TuJPrLw/s72-w640-h360-c/01_1.jpg"
 slugId: "iceland-ferries-transparent-water-11fa8606d29f"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "2026年复活节活动"
 pubDate: "2026-03-29T10:10:13.000Z"
 draft: false
 description: "各位卡车司机，大家好！准备好换挡出发吧，因为我们有一些“蛋”无伦比的好消息要告诉大家！TruckersMP 年度复活节活动再度回归，这次不仅有送货活动，还有寻彩蛋活动！《Eggspress 快递》活动将于……"
-image: "https://yean.img.goodnightan.com/news/26aee9051e20bfff340e4ab2b9450aaddd9092611e098c9ad24a71b9829c5dbe.png"
+image: "https://static.truckersmp.com/images/easter-event-2026.1774779012.png"
 slugId: "easter-event-2026-23dfc1cb30c3"
 category: "TruckersMP"
 ---

@@ -3,7 +3,7 @@ title: "隆重推出土耳其重型客车！"
 pubDate: "2026-07-10T10:10:26.000Z"
 draft: false
 description: "各位卡车司机和巴士司机，大家好！我们很高兴能正式发布适用于 TruckersMP 的“土耳其重型车辆”长途巴士。这款全新的长途巴士是与“土耳其重型车辆”合作开发的，将为玩家带来完整的乘客运输体验……"
-image: "https://yean.img.goodnightan.com/news/e20e58af0489f2f7136f297e5772c2f6b64674ffea990f12c82a706a7eb50afe.jpg"
+image: "https://static.truckersmp.com/images/introducing-the-heavy-vehicles-turkey-coach-bus.1783678225.jpg"
 slugId: "introducing-the-heavy-vehicles-turkey-coach-bus-06fbb668e511"
 category: "TruckersMP"
 ---

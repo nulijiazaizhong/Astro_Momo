@@ -3,7 +3,7 @@ title: "支持者车队 - 2025年11月8日星期六"
 pubDate: "2025-10-28T07:00:06.000Z"
 draft: false
 description: "各位卡车司机，大家好！你们准备好参加我们下一场支持者车队活动了吗？快来加入我们专为支持者举办的独家车队活动，一起驾车穿越波罗的海地区迷人的风景吧。千万不要错过——这将是一次绝佳的旅程！快来加入我们……"
-image: "https://yean.img.goodnightan.com/news/65a51f2ed640fa395dd1832174ec0a778cf9054e428641e9c0dd0f327a1a6a25.jpg"
+image: "https://static.truckersmp.com/images/supporters-convoy-saturday-8th-november-2025.1761634806.jpg"
 slugId: "supporters-convoy-saturday-8th-november-2025-f303f56140f2"
 category: "TruckersMP"
 ---

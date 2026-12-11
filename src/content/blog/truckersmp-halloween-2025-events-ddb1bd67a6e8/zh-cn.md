@@ -3,7 +3,7 @@ title: "TruckersMP 2025年万圣节 - 活动"
 pubDate: "2025-10-12T14:00:02.000Z"
 draft: false
 description: "各位卡车司机，大家好！万圣节又来了——而且今年的规模比以往任何时候都更大！所以，系好安全带，准备好再次踏上旅途吧！今年，TruckersMP 的幽灵和怪物们决定用一连串三重活动来庆祝这个惊悚的季节……"
-image: "https://yean.img.goodnightan.com/news/6d4a5df75ba220ce6ad58d2c8684b4d3d01631223e430815ed7cc87eed098948.png"
+image: "https://static.truckersmp.com/images/truckersmp-halloween-2025-events.1760277602.png"
 slugId: "truckersmp-halloween-2025-events-ddb1bd67a6e8"
 category: "TruckersMP"
 ---
@@ -20,23 +20,23 @@ category: "TruckersMP"
 
 ### 大南瓜采摘
 
-![大南瓜 [取货](https://yean.img.goodnightan.com/news/925620ecd3a3e7d729728657d40b6843f0d77078e9a025c1a7588fe4871f73df.jpg)
+![大南瓜 [取货](https://static.truckersmp.com/hw25/Halloween-Delivery-Event-Header.jpg)
 
 今年，卡车司机严重短缺，导致南瓜运送到当地企业的进度大幅延迟！我们需要您的帮助，在万圣节到来之前，作为社区的一份子，共同完成至少200,000批南瓜和万圣节装饰品的运输！
 
-![货物图片 1](https://yean.img.goodnightan.com/news/0cd9dd50f42f5127877f448709cf81fc76b1ed383109d6f1c6fe294e2f9daa21.jpg)
+![货物图片 1](https://static.truckersmp.com/hw25/FDFSFD.jpg)
 
-![货物图片 2](https://yean.img.goodnightan.com/news/21bc7999395f4e6017ee24a2adc5db4cf00ede91f5b0bce203e0ba9904700297.jpg)
+![货物图片 2](https://static.truckersmp.com/hw25/Pumpken.jpg)
 
 我们呼吁社区伸出援手，确保所有货物都能及时送达！以下是全部详情：
 
 要取这些季节性货物， 只需前往我们处境艰难的南瓜农场，它就在日内瓦、伯尔尼和第戎的正中央！
 
-![农场地图](https://yean.img.goodnightan.com/news/66ef0281d24f6704f917b08f2812ceadcd3443b03c95692af8e128a3a7c827e7.jpg)
+![农场地图](https://static.truckersmp.com/hw25/delivery_map_1.jpg)
 
 作为参与“大型南瓜采摘活动”的奖励，您将在您的个人资料中获得一项特殊成就。
 
-![成就图片](https://yean.img.goodnightan.com/news/bed6269efabc3dadd128a2655652d6ff1b4fc51486bf8a443ec4e2ddc38fe88d.png)
+![成就图片](https://static.truckersmp.com/hw25/Halloween-Delivery-Image.png)
 
 - 要获得此成就，您必须在地图范围内运送至少 **5 批季节性货物**。
 - 每次任务必须行驶至少 100 公里/62 英里才算数。
@@ -48,7 +48,7 @@ category: "TruckersMP"
 
 ### TruckersMP的万圣节体验
 
-![体验横幅](https://yean.img.goodnightan.com/news/0db0c1d47ba43d35365d4827a9de99d93186ce2e76da361a48a045cc23f45c95.jpg)
+![体验横幅](https://static.truckersmp.com/hw25/Halloween-Experience-Event-Header.jpg)
 
 我们重返ETS2，带来史上最惊悚的活动，比以往更加恐怖刺激！这个万圣节，快来TruckersMP挑战穿越阴影的驾驶之旅吧！
 
@@ -65,7 +65,7 @@ category: "TruckersMP"
 
 只要您勇敢参与万圣节体验，即可解锁一枚专属个人档案奖励，以表彰您的勇气。
 
-![成就图片](https://yean.img.goodnightan.com/news/4fcd037f5fdf9c0fe3273f94911ac5d23b2ff4d31cc2d9b0827fa2a02ac792c0.png)
+![成就图片](https://static.truckersmp.com/hw25/Halloween-Experience-Image.png)
 
 ---
 
@@ -91,7 +91,7 @@ category: "TruckersMP"
 
 他们不会出现在标签菜单或TruckersMP地图上，因此你唯一能找到他们的办法就是保持警惕、密切留意…… GPS！
 
-![万圣节狩猎](https://yean.img.goodnightan.com/news/6ae6a5ed67fd37e5d20af7a1106605f815ed3d686d7578c042aa9059a66ed61c.jpg)
+![万圣节狩猎](https://static.truckersmp.com/hw25/Truckers-MP-Route.jpg)
 
 ---
 
@@ -121,7 +121,7 @@ category: "TruckersMP"
 
 此外，所有成功猎杀全部十二只鬼魂并在活动结束前提交有效参赛作品的参与者，都将获得一枚特殊的个人资料奖章！
 
-![成就图片](https://yean.img.goodnightan.com/news/fd935207b7d91e28bbe765045a75f4a807fd41f72ad154e4537e716c00e4d72e.png)
+![成就图片](https://static.truckersmp.com/hw25/Halloween-Hunt-Image.png)
 
 个人资料奖章非常稀有，是展示您的技能和参与度的绝佳方式——所以千万不要错过！
 
@@ -141,29 +141,29 @@ category: "TruckersMP"
 
 这些提示将在活动当天出现，为您指引正确的方向！
 
-![](https://yean.img.goodnightan.com/news/4116d84b8f263dff9d46f5e7e3af63628eeecdaaed543d72e8eeb38d4de90c27.jpg)
+![](https://static.truckersmp.com/hw25/1.jpg)
 
-![](https://yean.img.goodnightan.com/news/4a56bc47167a944cef4a6a660b803f60fae6d01e19406662de01f1131e9dab55.jpg)
+![](https://static.truckersmp.com/hw25/2.jpg)
 
-![](https://yean.img.goodnightan.com/news/28c767c5efe928334e9dcffc7e6db313c8098699e76b2e65ea1e27f7a43a1154.jpg)
+![](https://static.truckersmp.com/hw25/3.jpg)
 
-![](https://yean.img.goodnightan.com/news/f0bdf73960a6fa195cff5f0bd518f232099d5b0dcd822b801decfb302f8db809.jpg)
+![](https://static.truckersmp.com/hw25/4.jpg)
 
-![](https://yean.img.goodnightan.com/news/1a4307448a1069a3de11f98c0c955f4cecdfb3e8a23f7bab612a124d09227d48.jpg)
+![](https://static.truckersmp.com/hw25/5.jpg)
 
-![](https://yean.img.goodnightan.com/news/0781af1e10d1df0fc5a02a5a479bfb4142cf4bd70da87f979c288062fa582ff4.jpg)
+![](https://static.truckersmp.com/hw25/6.jpg)
 
-![](https://yean.img.goodnightan.com/news/e2e7934c34ae8b7d137c417288d25deb45f35b3d0cff61a47c3bfcd76dcdd605.jpg)
+![](https://static.truckersmp.com/hw25/7.jpg)
 
-![](https://yean.img.goodnightan.com/news/2dd20457b65c827e29e16ef98dba628286fbef17e1494a22cbfcf403325791e0.jpg)
+![](https://static.truckersmp.com/hw25/8.jpg)
 
-![](https://yean.img.goodnightan.com/news/12eb30cbc3c5fc7ffac3b35d555c62edc0bdda12536238865b251c13e0e250a6.jpg)
+![](https://static.truckersmp.com/hw25/9.jpg)
 
-![](https://yean.img.goodnightan.com/news/6080d198ae6bbd4eebda16af3c7449320d451fc94a695dc00b55696e1c2138c7.jpg)
+![](https://static.truckersmp.com/hw25/10.jpg)
 
-![](https://yean.img.goodnightan.com/news/fff8730d59ff9bd39b1f1310100d747e82edca4881f2934bb3adfeef906aa7dc.jpg)
+![](https://static.truckersmp.com/hw25/11.jpg)
 
-![](https://yean.img.goodnightan.com/news/34432cc35906769967233d8c4607be3e8220e608a8f4be2655215fd35f7eb3a9.jpg)
+![](https://static.truckersmp.com/hw25/12.jpg)
 
 —
 

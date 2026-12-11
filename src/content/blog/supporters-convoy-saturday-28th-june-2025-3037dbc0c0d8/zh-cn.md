@@ -3,7 +3,7 @@ title: "支持者车队 - 2025年6月28日星期六"
 pubDate: "2025-06-22T16:18:39.000Z"
 draft: false
 description: "卡车司机们，大家好！你们准备好参加我们下一届支持者车队活动了吗？我们将重返《美国卡车模拟》游戏，在风景如画的内华达州公路上，为支持者举办一场专属活动。请于2025年6月28日（星期六）世界标准时间17:00加入我们（替代…"
-image: "https://yean.img.goodnightan.com/news/1b3afb6b27daafab13dfa440a42a61a60e57d175ea37103ffd0d15af6760c2d4.jpg"
+image: "https://static.truckersmp.com/images/supporters-convoy-saturday-28th-june-2025.1750609119.jpg"
 slugId: "supporters-convoy-saturday-28th-june-2025-3037dbc0c0d8"
 category: "TruckersMP"
 ---
@@ -14,7 +14,7 @@ category: "TruckersMP"
 
 我们将重返《美国卡车模拟》游戏，在内华达州风景优美的道路上举办一场仅限支持者参与的专属活动。
 
-![Banner](https://yean.img.goodnightan.com/news/e269506bc718e102f88efafc8b85d7cd8f193e4fc23f0e60fc6f4a4c145d00c5.png)
+![Banner](https://i.imgur.com/Bwl0g1m.png)
 
 请于 **2025年6月28日星期六** **UTC时间17:00** **([其他时区](https://notime.zone/OStY3CVUSxqLI))** 加入我们。
 
@@ -38,7 +38,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://yean.img.goodnightan.com/news/1e5f6111bdeb8eb17a3a640a02a1849c78bd86c2622fc7029f31ea041bc77a8e.png)
+![路线](https://i.imgur.com/0kXFmQD.png)
 
 **出发地：** Elko, Enterpriser / Plaster & Sons
 

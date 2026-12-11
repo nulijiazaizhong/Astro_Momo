@@ -3,7 +3,7 @@ title: "1.62 更新：DAF XG+ 捷克共和国翡翠、蓝宝石及 30 周年纪�
 pubDate: "2026-10-16T15:00:00.000Z"
 draft: false
 description: "我们很高兴能与大家一同近距离了解即将随 1.62 更新登陆《欧洲卡车模拟 2》的三款全新 DAF XG+ 车型！这三款车型——Emerald、Sapphire 和 30……——拥有独特的涂装、专属的外部配件以及特别设计的内饰。"
-image: "https://yean.img.goodnightan.com/news/ffb1c5d9105f3cb222a385815f1a8f7167756b9204fd215b72e724323f6c8c7d.jpg"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgyRTT6z5MaRyOG_49PaxHyDh4_YcaLJ-vkpvS7A67dgVgVqgGfRQrH65l9_pL44VG2dwyP6i4AfP04wYD4pHEBm8w_dBkeiXKJqycLJ33nxQ34XWP065jqb1AlFhzEpE2xLJgNA25WY3V7Yk6eoEBCf3PIsWdcmT0GDv2Fk0dhoS3Q2OhFjk4mIpCOpw/s72-w640-h360-c/11.jpg"
 slugId: "1-62-update-daf-xg-emerald-sapphire-30-years-in-czechia-editions-98e78eb26d64"
 category: "SCS Software"
 ---

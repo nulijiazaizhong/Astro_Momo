@@ -3,16 +3,16 @@ title: "2026年圣诞车队"
 pubDate: "2026-12-09T17:20:21.000Z"
 draft: false
 description: "吼吼吼，卡车司机们！这是一年中最美好的时光。每年，TruckersMP 社区都会齐聚一堂，庆祝圣诞节！作为社区的一项著名传统，数百名玩家和我们的团队会聚在一起，参加一场长达 12 小时的盛大活动……"
-image: "https://yean.img.goodnightan.com/news/8fffcabf437bbbb3f89c951449a11225ec40f313b28deb4afca27e2857b14c91.jpg"
+image: "https://static.truckersmp.com/images/christmas-convoy-2026.1796836820.jpg"
 slugId: "christmas-convoy-2026-ef53fa84ca43"
 category: "TruckersMP"
 ---
 
-![BANNER](https://yean.img.goodnightan.com/news/859bef898e6fda161f4afa5afb9964e0456064aa319a295fa89c8ab5e1e08286.avif)
+![BANNER](https://cdn.truckersmp.com/assets/32f5a408-8290-4d73-834c-bc9e80391603.avif)
 
-吼吼吼，卡车司机们！![🎅](https://yean.img.goodnightan.com/news/a6d07b05fc3352a691343b83db98872722a79bd86cd7374b7c352aa89ed6c765.png ":santa:")
+吼吼吼，卡车司机们！![🎅](https://cdn.jsdelivr.net/joypixels/assets/4.5/png/32/1f385.png ":santa:")
 
-这是一年中最美好的时光。![❄](https://yean.img.goodnightan.com/news/a07e5573845305d9fbc5f2c8f528046d8c2e7a10afcaa890a81565f7f57808dc.png ":snowflake:")
+这是一年中最美好的时光。![❄](https://cdn.jsdelivr.net/joypixels/assets/4.5/png/32/2744.png ":snowflake:")
 
 每年，TruckersMP 社区都会齐聚一堂，共同庆祝 **圣诞节！** 按照社区的一项著名传统，数百名玩家和我们的团队会齐聚一堂，参加一场盛大的 **12 小时车队活动**。
 
@@ -37,7 +37,7 @@ category: "TruckersMP"
 每位捐赠者还可获得一个“支持者”个人资料奖章，用于其TruckersMP个人资料。如需领取，您必须通过我们的官方筹款链接进行捐赠，并确保选择 “**TruckersMP 个人资料奖励**”作为奖励。
 
 **捐赠时别忘了附上您的 TruckersMP 个人资料链接！您的奖励将在几天内显示。**\
- ![奖励预览](https://yean.img.goodnightan.com/news/15546f87e4c7f82f6c80dccc4bcce47a194f3154235458b163f725c97022de64.avif)
+ ![奖励预览](https://cdn.truckersmp.com/assets/8d57f21e-3190-428a-99a4-8f8104c0e9dd.avif)
 
 *我们将在活动期间通过活动服务器以及社交媒体公布里程碑和重大捐赠信息。*
 
@@ -49,7 +49,7 @@ category: "TruckersMP"
 
 为了支持“脑肿瘤慈善机构”，我们特别设计了一款涂装，希望尽可能多的人在本次车队活动中在您的拖车上使用！请注意，这款涂装**只能应用于标准的SCS单拖车**。
 
-![拖车皮肤](https://yean.img.goodnightan.com/news/96892f32405e2de035fab6f6daac68f10aab966b3630e81f3df341fed431a285.avif)
+![拖车皮肤](https://cdn.truckersmp.com/assets/a6f955e4-9ce3-46aa-8ff3-fd7dd422eb4d.avif)
 
 如果您计划参加我们神奇的圣诞活动，请务必在我们的[活动页面](https://truckersmp.com/events/39179)上标记您的出席！
 
@@ -57,35 +57,35 @@ category: "TruckersMP"
 
 ---
 
-![路线1地图](https://yean.img.goodnightan.com/news/22929c16c65681d3d80ce7b5b39377fb40486dde43b95e7e0f60493b67ec7b75.avif) **出发时间：** 09:00 UTC\
+![路线1地图](https://cdn.truckersmp.com/assets/1c3e9bb4-6f1e-4f2d-8985-9511d6a8d456.avif) **出发时间：** 09:00 UTC\
  **起点：** 米兰，城市\
  **终点：** TruckersMP总部，城市\
  **DLC：** 无
 
 ---
 
-![路线2地图](https://yean.img.goodnightan.com/news/629b7ad179792fb33f3e3ce353dddba010eea88cf032ff3471d435be9cfed3c6.avif) **出发时间：** 11:30 UTC\
+![路线2地图](https://cdn.truckersmp.com/assets/5b7b4aba-3a34-406d-b3df-b511908449b9.avif) **出发时间：** 11:30 UTC\
  **起点：** TruckersMP总部，城市\
  **终点：** 巴尼亚卢卡，城市\
  **DLC：** 西巴尔干
 
 ---
 
-![路线3地图](https://yean.img.goodnightan.com/news/9b53e0ebe0a852ee0f210e23162d8248955cd2b6a088cae962eacf72c9857a32.avif) **出发时间：** 16:00 UTC\
+![路线3地图](https://cdn.truckersmp.com/assets/98401f10-e67a-4255-8750-717636980771.avif) **出发时间：** 16:00 UTC\
  **起点：** 巴尼亚卢卡，城市\
  **终点：** 布加勒斯特，城市\
  **DLC：** 西巴尔干DLC及 通往黑海之路
 
 ---
 
-![路线4地图](https://yean.img.goodnightan.com/news/2df704e8c4c775fb6c9b8c6c83061177d4da65ac913869131aefac300ffb94f3.avif) **出发时间：** 19:00 UTC\
+![路线4地图](https://cdn.truckersmp.com/assets/ae8cec64-451e-4db5-aad2-80f3e87be6f2.avif) **出发时间：** 19:00 UTC\
  **起点：** 布加勒斯特市\
  **终点：** 雅西市\
  **DLC：** 通往黑海之路
 
 作为加入圣诞车队的奖励，您将获得一项特殊的个人资料成就！
 
-![车队出勤奖](https://yean.img.goodnightan.com/news/bf0b87cecff27380bc83450664ba18603b231e14cd103a7b716bd827e0f422e9.avif)
+![车队出勤奖](https://cdn.truckersmp.com/assets/31acb697-00f3-4e8c-bce2-dd8bf73402e3.avif)
 
 ---
 
@@ -93,11 +93,11 @@ category: "TruckersMP"
 
 在本季，我们的附加内容团队还为 **Master Trucker 赞助者** 准备了一款节日货物，供他们在圣诞节期间使用。该货物从12日起即可获取 十二月。
 
-![Patreon 货运](https://yean.img.goodnightan.com/news/d0540dce255fa4ad75562daadc8f266036ddf74f52120c49a956e458b5243ddf.avif)
+![Patreon 货运](https://cdn.truckersmp.com/assets/0f0c965b-da52-4a5a-9f74-37ea395efd58.avif)
 
 如果您还不是赞助人，可以[在此处](https://www.patreon.com/cw/truckersmp_official)成为赞助人。也请记得将您的 TruckersMP 帐户关联到 Patreon。如需更多说明，请阅读这篇[知识库文章](https://truckersmp.com/knowledge-base/article/598)。
 
-*来自 **TruckersMP** 全体成员，祝您 **圣诞快乐**，并期待在车队中与您相见！* ![🎄](https://yean.img.goodnightan.com/news/f471f641c19c9b1db4e144678bfa7224ed7d6b4c60580c2de8f9fdf4e0120ddc.png ":christmas_tree:")
+*来自 **TruckersMP** 全体成员，祝您 **圣诞快乐**，并期待在车队中与您相见！* ![🎄](https://cdn.jsdelivr.net/joypixels/assets/4.5/png/32/1f384.png ":christmas_tree:")
 
 -TruckersMP 团队
 

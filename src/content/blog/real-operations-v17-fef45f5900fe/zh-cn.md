@@ -3,7 +3,7 @@ title: "真实操作 V17"
 pubDate: "2025-08-18T14:17:40.000Z"
 draft: false
 description: "各位卡车司机，大家好！“真实运营”活动强势回归，比以往更加精彩！这一次，我们即将推出第十七届活动。由于这是本年度最盛大的活动之一，所有环节都将实时上演，随时等待各位卡车司机前来见证！…"
-image: "https://yean.img.goodnightan.com/news/94180f5b137ad1e603235093ededcff07a81c150c039eccb7ba14b0af2b52fdb.jpg"
+image: "https://static.truckersmp.com/images/real-operations-v17.1756514452.jpg"
 slugId: "real-operations-v17-fef45f5900fe"
 category: "TruckersMP"
 ---
@@ -14,7 +14,7 @@ category: "TruckersMP"
 
 这一次，我们即将推出第十七届活动。
 
-![](https://yean.img.goodnightan.com/news/6661b73d8fea7dbec04dd2e4813808bec8953028ec0d090e7cda666065b6b71c.png)
+![](https://i.imgur.com/DGYgp9F.png)
 
 由于这是本年度规模最大的活动之一，所有事件都将实时上演，随时等待各位卡车司机前来见证！从动态行动到紧急车辆、警方追捕，应有尽有！
 
@@ -34,9 +34,9 @@ category: "TruckersMP"
 
 作为参与此次特别活动的奖励，您的个人资料上将获得一项专属的特殊奖励，该奖励仅限本次活动期间提供！
 
-![](https://yean.img.goodnightan.com/news/ec81100fdc40f1cef405b1b1f561372d0a8950876dec1d6b4c474339c4b26756.png)
+![](https://i.imgur.com/UQdA01s.png)
 
-![](https://yean.img.goodnightan.com/news/6048d63fec78183b894f71af6017dee8f3af98ed4d94b94f448cc646c5004410.png)
+![](https://i.imgur.com/bBCdPJ3.png)
 
 在“真实行动 V17”期间，您可以选择活动区域内的任意一座城市。 上方。您也可以在该区域内从一座城市前往另一座城市工作，或者如果您有拖车，也可以使用自己的拖车。
 

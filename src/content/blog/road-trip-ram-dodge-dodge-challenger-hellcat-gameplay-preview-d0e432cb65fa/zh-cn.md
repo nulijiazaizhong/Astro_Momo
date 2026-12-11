@@ -3,7 +3,7 @@ title: "公路旅行：RAM 与道奇 - 道奇挑战者地狱猫游戏试玩预�
 pubDate: "2026-11-27T16:00:00.000Z"
 draft: false
 description: "今天，我们非常激动地分享一段游戏实机预览，其中展示了道奇挑战者地狱猫。这款车型将作为我们即将推出的“公路旅行”DLC（RAM & Dodge 扩展包）的一部分，登陆《美国卡车模拟》！继“公路旅行”DLC和福特车型发布之后，我们将继续拓展……"
-image: "https://yean.img.goodnightan.com/news/c9868d835ff91c007c5e295d28dcd90f921269ad3b9970e4ac4de0e9845424c7.jpg"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxzEA2Q8n76AHBP0DFazNOCHioYi_zeajbeKfzJTXYkP78eSCmFBRLOcOz7leiGheEdNmBiHMpsTgwb9PHVNgO5Dy6j0MQbQ7TrgpNMxwFTbIDEu4LEhTmCFEPH1_ZQtlusFgslN29g-n5cZgzL21wm8MxryaRC0N4J75eLI77Df9mR1fJG58PHOG5ydw/s72-w640-h360-c/Socmedia_1920x1080_ATS_Road_Trip-Dodge_Challenger_Hellcat_Gameplay_Preview.jpg"
 slugId: "road-trip-ram-dodge-dodge-challenger-hellcat-gameplay-preview-d0e432cb65fa"
 category: "SCS Software"
 ---

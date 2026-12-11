@@ -3,12 +3,12 @@ title: "再见，CD路"
 pubDate: "2026-05-07T08:30:29.000Z"
 draft: false
 description: "连接法国加莱与德国杜伊斯堡的著名公路现已不复存在。随着SCS Software为《欧洲卡车模拟2》发布的最新更新，比荷卢地区的重制内容也已推出。此次重制涵盖了数万……所行驶道路的重要路段。"
-image: "https://yean.img.goodnightan.com/news/517ac4080d4e761c847a09d2fc0a1275f94e434530096c9aeae52540c6c3b895.png"
+image: "https://static.truckersmp.com/images/bye-bye-cd-road.1778142628.png"
 slugId: "bye-bye-cd-road-92430bd6193d"
 category: "TruckersMP"
 ---
 
-![](https://yean.img.goodnightan.com/news/5e862a3e8d8f125cfe060d27d5466f3af3fa0ae1e8f0ff54581eb6a7c18bc54d.avif)
+![](https://static.truckersmp.com/images/header_1.avif)
 
 那条连接法国加莱与德国杜伊斯堡的臭名昭著的公路已经不复存在了。\
 随着SCS Software发布的[《欧洲卡车模拟2》最新更新](https://blog.scssoft.com/2026/05/euro-truck-simulator-2-159-update.html?ref=truckersmp.com)，比荷卢地区的道路重制内容现已推出。此次重制涵盖了成千上万玩家每日行驶的其中一段重要道路。
@@ -23,14 +23,14 @@ category: "TruckersMP"
 
 当TruckersMP（前身为ETS2MP）于2014年5月首次发布时，CD路远未达到如今的人气。然而，当时确实有许多玩家在欧洲大陆与英国之间执行任务——需要记住的是，那时的地图要小得多，也没有如今这么多的DLC。这使得鹿特丹附近的Europoort逐渐受到欢迎，多年来，这里一直是…… 玩家热点。
 
-![](https://yean.img.goodnightan.com/news/fc7d41ad85fb4d7a57e6252c6eea95c3c39ab414535371ba871cef5706be3268.avif)
+![](https://static.truckersmp.com/images/EUkSW98WAAUkGpY.avif)
 
 大约2016年，加莱-杜伊斯堡路线开始逐渐流行起来，并迅速成为TruckersMP中最繁忙的路线。为了适应越来越多以这两座城市为起点和终点的玩家，SCS Software和TruckersMP都对加莱和杜伊斯堡进行了多次重制。通往布鲁塞尔和鹿特丹的高速公路交叉口也经过了重新设计，因为该路口两侧开始出现交通拥堵。随着…… 在 COVID-19 疫情期间，人们在交通中仍与朋友一同驾车出行，对更大休息区的需求促使沿途的两座加油站进行了扩建，同时也引入了仅供会员使用的停车场。
 
-![](https://yean.img.goodnightan.com/news/195a91aacb3e26642c84a975f7c21cb70a52689a7013d40622f65f6052a3a75f.avif)
+![](https://static.truckersmp.com/images/GgYNKwLXMAAykH6.avif)
 
 如果您想了解更多关于从加莱到杜伊斯堡的路线、为何如此多玩家聚集在同一地点的科学解释，以及这条道路在过去十年中的变化，敬请观看由我们的游戏版主兼主播 Krewlex 制作的这段视频：
- ![https://youtu.be/iJyX5AiCaPQ?ref=truckersmp.com](https://yean.img.goodnightan.com/news/235b910b5fd3f0d36a730b5001f1d74899a05344a1c00f2475070e723d189b6c.png)
+ ![https://youtu.be/iJyX5AiCaPQ?ref=truckersmp.com](https://i.ibb.co/XrQTsBx7/videothumb-1.png)
 
 ### 我们的下一步计划
 
