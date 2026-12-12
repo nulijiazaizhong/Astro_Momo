@@ -3,7 +3,7 @@ title: "TruckersMP 2025 回顾"
 pubDate: "2026-04-18T09:00:26.000Z"
 draft: false
 description: "让我们通过统计数据和趣闻回顾一下 TruckersMP 的 2025 年！社区概览 2025 年，我们离 600 万注册用户的目标又近了一步！全年平均每月新增 32,000 名注册用户……"
-image: "https://static.truckersmp.com/images/truckersmp-2025-recap.1776502826.png"
+image: "https://yean.img.goodnightan.com/news/59240faf838942ff22b0ea1bdf485a41d8b2ba404437078275b7a112727fc17c.png"
 slugId: "truckersmp-2025-recap-3b0967bba30b"
 category: "TruckersMP"
 ---
@@ -14,13 +14,13 @@ category: "TruckersMP"
 
 # 摘要
 
-![摘要](https://static.truckersmp.com/recap2025/Overview_2026.avif)
+![摘要](https://yean.img.goodnightan.com/news/6559e8c24d58ac451c083759e9dfdc290f8cf4ae90e3c6d3e4f57ee80d746f00.avif)
 
 ---
 
 # 社区
 
-![社区](https://static.truckersmp.com/recap2025/Folie3.avif)
+![社区](https://yean.img.goodnightan.com/news/bf6b788d26c96524fcdd35ebbd2571a748622a14dc7cc3ff1ab1ee403d22929c.avif)
 
 2025 年，我们距离 600 万注册用户又近了一步！全年注册用户平均每月增加 32,000 名新玩家。
 
@@ -36,7 +36,7 @@ category: "TruckersMP"
 
 # 活动
 
-![活动](https://static.truckersmp.com/recap2025/Folie6.avif)
+![活动](https://yean.img.goodnightan.com/news/e91bec96456646440553f743e9cc0e00d76640767cc7a30052335460954b463c.avif)
 
 全年，社区共组织了5,170场活动，其中81.22%由Virtual Trucking举办。 公司（VTC）。即平均每天有14场活动。
 
@@ -48,7 +48,7 @@ category: "TruckersMP"
 
 # 虚拟运输公司
 
-![虚拟运输公司](https://static.truckersmp.com/recap2025/Folie4.avif)
+![虚拟运输公司](https://yean.img.goodnightan.com/news/274c9a8bbb3489c3b11a4caf61b524fccf26bdab76b6f40f9dae5433e51b2ed6.avif)
 
 截至 2025 年底，超过 20 万名用户加入了 5.9 万家虚拟运输公司（VTC）中的一家。2025 年共创建了 7,484 家 VTC。到年底时，有 861 家 VTC 的成员超过 20 人，其中 355 家 VTC 的成员超过 50 人；99 家 VTC 获得了“已验证”状态，58 家获得了“经认证”状态。有 5 家 VTC 突破了神奇的门槛： 1000 名成员：[中国ACC车队](https://truckersmp.com/vtc/54329)、[中国鼎盛车队](https://truckersmp.com/vtc/56050-dingsheng)、[中国XM散人车队](https://truckersmp.com/vtc/62637-cn-xm-team)、[中国顶尖车队](https://truckersmp.com/vtc/49581)、[Prime Logistics](https://truckersmp.com/vtc/7-prime)。
 
@@ -56,7 +56,7 @@ category: "TruckersMP"
 
 # TruckersMP 团队
 
-![TruckersMP 团队](https://static.truckersmp.com/recap2025/Folie2.avif)
+![TruckersMP 团队](https://yean.img.goodnightan.com/news/c07295d00511a6addcd063ed1e0ee2d95974adee80f2bfe4468e81965b6a33aa.avif)
 
 我们的团队规模从 304 人增长到 324 人，增幅达 6.58%！这一增长体现在所有团队中，例如，游戏管理团队从 175 人增加到 179 人，翻译团队 从24人增加到35人，活动团队则从38人增加到44人。
 
@@ -85,7 +85,7 @@ category: "TruckersMP"
 - 尽情挥手吧！玩家之间互发了 692,000 次挥手动作。请继续传递这些友好的挥手吧，o/。
 - 使用最频繁的聊天命令是 `/fix`，共使用了 10,900,000 次。
 - 运输量排名前 5 的货物分别是巨型货运车（带篷）、医用疫苗、鲜切花、医疗设备和机车，它们 总计 3,801,790。
-- 2025 年，共触发了 5,400,000 次自动踢出。其中 4,461,321 次是由于玩家长时间离开键盘，515,386 次是由于未打开前大灯，另有 15,336 次是由于成员尝试使用警察配件！[👮](https://cdn.jsdelivr.net/joypixels/assets/4.5/png/32/1f46e.png ":police_officer:")。我们不会评判 ![👀](https://cdn.jsdelivr.net/joypixels/assets/4.5/png/32/1f440.png ":eyes:")。
+- 2025 年，共触发了 5,400,000 次自动踢出。其中 4,461,321 次是由于玩家长时间离开键盘，515,386 次是由于未打开前大灯，另有 15,336 次是由于成员尝试使用警察配件！[👮](https://yean.img.goodnightan.com/news/2961d47c0d7d48f15707214f1e59c6f6cf1d467a442291f787525e42e8e7c917.png ":police_officer:")。我们不会评判 ![👀](https://yean.img.goodnightan.com/news/5017bee4aa904476714e93b37398a21608a9840393cab71370a5fc8af4eb25f0.png ":eyes:")。
 - 服务器上启动了超过 21,500,000 份工作，其中 71.76% 已完成！12.72% 被取消，其余 15.52% 则消失于虚空（其中包括中途结束 在与 TruckersMP 服务器断开连接后结束任务（无论是在单人模式下还是在车队模式下结束，还是从未结束任务）。
 - “Sorry”及其变体形式被说出口了超过 1,200,000 次。
 

@@ -3,12 +3,12 @@ title: "圣诞节服务器与慈善活动更新"
 pubDate: "2025-12-21T15:35:04.000Z"
 draft: false
 description: "各位卡车司机，大家好！慈善活动 我们希望您喜欢我们为支持国际动物救援组织而举办的圣诞车队活动。令人惊叹的是，我们已经筹集了超过3,300英镑，打破了我们在2024年创下的纪录！国际动物救援组织是一个……"
-image: "https://static.truckersmp.com/images/christmas-server--charity-update.1766331303.png"
+image: "https://yean.img.goodnightan.com/news/356615156af5b2ff7ed5a3fdcf40d6c652bad0c23bce90a4eb606156376079d9.png"
 slugId: "christmas-server-charity-update-2ad4a15c9e9e"
 category: "TruckersMP"
 ---
 
-![Banner](https://static.truckersmp.com/2025-12-19/xmas-server-and-charity-update.png)
+![Banner](https://yean.img.goodnightan.com/news/2306974dd96300b175cecb673c34d9ae83d66a24424ccf864a4b32ba7a78bf14.png)
 
 卡车司机们，大家好！
 
@@ -28,7 +28,7 @@ category: "TruckersMP"
 —
 
 为感谢每一位捐赠者，我们将在您的《卡车司机多人游戏》（TruckersMP）个人资料中添加“支持者”奖项。要获得该奖项，您需要 通过我们的官方捐赠链接进行捐赠，并确保选择“**TruckersMP 个人主页奖励**”作为回报。**别忘了添加您 TruckersMP 个人主页的链接！您的奖励将在几天内显示。**\
- ![奖励预览](https://static.truckersmp.com/xmas25/7.png)
+ ![奖励预览](https://yean.img.goodnightan.com/news/956b6f697891a9079f2f398865e943068f1b1fdbce028f15891724f8f852dcff.png)
 
 —
 
@@ -38,19 +38,19 @@ category: "TruckersMP"
 
 您可以在“TruckersMP 圣诞特别”专属服务器中找到此区域。该服务器已关闭碰撞检测，以便您和朋友们自由畅玩。请查看下方银石赛道所包含的内容：
 
-![Drag Strip](https://static.truckersmp.com/2025-12-19/drag-strip.png)
+![Drag Strip](https://yean.img.goodnightan.com/news/8a6e0584fd2934a22b9b63afbbfcfcedc455860b7753ecccacc3ce26b3cc29dc.png)
 
 经典的直线加速赛道，设有最多 8 条车道，可供您与朋友们一较高下，看看谁的卡车是整个车队中最快的。该赛道位于赛车场内，您 可以看到卡车在附近赛道上飞驰而过。这绝对是不容错过的景象！
 
-![撞倒锥桶](https://static.truckersmp.com/2025-12-19/knock-the-cone.png)
+![撞倒锥桶](https://yean.img.goodnightan.com/news/cf314f9ca9819dc15690fd3c9f308c18ea13892cd88ebfd6bdab37a1eddfb8de.png)
 
 我们臭名昭著的撞倒锥桶挑战。与直线加速赛类似，但这项挑战还会考验你的制动能力。目标是撞倒第一个锥桶，但不要碰到后面两个锥桶，否则挑战失败！本次活动最多可邀请六位朋友一较高下！
 
-![倒车挑战](https://static.truckersmp.com/2025-12-19/reversing-challenge.png)
+![倒车挑战](https://yean.img.goodnightan.com/news/c0bdafd6215853e08d67785a2a62e2d080fd260a113acc2f7082f2554b472341.png)
 
 这项挑战位于场地边缘，这段宽阔的道路提供了两个 不同类型的倒车挑战。但要小心那些白线，你需要保持在白线内才能成功完成这项测试。每个挑战都有四个相同的赛道可供选择，你可以和朋友们一较高下，看看谁的倒车技术最出色！
 
-![National Circuit](https://static.truckersmp.com/2025-12-19/national-circuit-race.png)
+![National Circuit](https://yean.img.goodnightan.com/news/0ddeb0f2fbd808e4494627b13e7043920219398e66c3ef8d0339effbba7cf61d.png)
 
 最后是激动人心的压轴大戏！国家赛道充满了刺激的弯道和坡道。但要注意，赛道上还增加了许多需要留意的障碍物！
 

@@ -3,14 +3,14 @@ title: "南达科他州巡游活动延期"
 pubDate: "2026-11-17T16:00:00.000Z"
 draft: false
 description: "我们有个好消息要告诉大家！所有正在参与《美国卡车模拟》#CruisingSouthDakota 世界卡车活动的玩家请注意！为了让我们的#BestCommunityEver 社区有更多时间上路，并为社区目标做出贡献，我们决定延长……"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFh70eJKWDI8cZt8YrsFL4V3VKgIklVOruSk5tfGKWQoyVMUukdXRapc1YT4RuiRAaRERX1by7YDMyGeGm1oiUgcsv73_Vett9qbuucivvh0WKErxVUwBq4j4fpFR2DDH-PItI_Xr4Wznxa2iiUkwHEiEAQWCMsM0DqeuXJZtqNUaDQsIdxFo9xX6tFMgN/s72-w640-h360-c/Socmedia_1920x1080_Event_Cruising_South_Dakota_Extended.jpg"
+image: "https://yean.img.goodnightan.com/news/b906541200d53dbbfdc8929cc9c373df07cabca6cccb8bf2c27c926060a2c362.jpg"
 slugId: "cruising-south-dakota-event-extended-7957679ae050"
 category: "SCS Software"
 ---
 
 我们有个好消息要告诉大家！所有正在参与我们 \#CruisingSouthDakota [World of Trucks](https://www.worldoftrucks.com/en/) 活动（适用于 [American Truck Simulator](https://store.steampowered.com/app/3749870/American_Truck_Simulator__South_Dakota/)）的玩家，都将获得额外时间。为了让我们的 \#BestCommunityEver 社区有更多时间上路行驶并为社区目标做出贡献，我们决定将活动延长至 **2027年1月17日 23:59 UTC**。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFh70eJKWDI8cZt8YrsFL4V3VKgIklVOruSk5tfGKWQoyVMUukdXRapc1YT4RuiRAaRERX1by7YDMyGeGm1oiUgcsv73_Vett9qbuucivvh0WKErxVUwBq4j4fpFR2DDH-PItI_Xr4Wznxa2iiUkwHEiEAQWCMsM0DqeuXJZtqNUaDQsIdxFo9xX6tFMgN/w640-h360/Socmedia_1920x1080_Event_Cruising_South_Dakota_Extended.jpg)
+![](https://yean.img.goodnightan.com/news/e8a521e90cb777d894430f8be8fc6a8cba8d67ad37615231981c6a965ca88104.jpg)
 
 这意味着大家将有更多时间完成个人目标，并帮助社区实现行驶 150,000,000 英里（241,402,000 公里）的宏伟目标。 无论您是在探索南达科他州（“拉什莫尔山之州”），还是正努力到访全部13个城市，亦或是再次返回完成更多配送任务，每一英里都至关重要！您的贡献将有助于实现社区目标。
 

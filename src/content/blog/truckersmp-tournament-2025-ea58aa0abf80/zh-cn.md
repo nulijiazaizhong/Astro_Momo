@@ -3,12 +3,12 @@ title: "TruckersMP 2025 锦标赛"
 pubDate: "2025-11-05T15:49:22.000Z"
 draft: false
 description: "卡车司机们，大家好！又到了那个时刻：TruckersMP 锦标赛回归了！TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登陆 Milestone Bay！这些挑战包括直线加速赛、倒车挑战以及……"
-image: "https://static.truckersmp.com/images/truckersmp-tournament-2025.1762357761.png"
+image: "https://yean.img.goodnightan.com/news/9b6d1db14718980ac1a48790d9c95fb561a936f75384795cf66deef7bf37c6eb.png"
 slugId: "truckersmp-tournament-2025-ea58aa0abf80"
 category: "TruckersMP"
 ---
 
-![标题](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header.png)
+![标题](https://yean.img.goodnightan.com/news/5d235bca32c5ed0db2b051ace39ee45291bf255c052a9bf142323baf1c6ee076.png)
 
 卡车司机们，大家好！
 
@@ -36,7 +36,7 @@ TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登
 
 ## 第一轮
 
-![直线加速赛道](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header_1.png)
+![直线加速赛道](https://yean.img.goodnightan.com/news/b0ca5c72d4c81597b73ed63691b48a25f6be45469b20c2025d7ccf4ce6b6de5f.png)
 
 首个赛事为直线加速赛，每场比赛有八名玩家参赛。以下是参赛要求和说明：
 
@@ -64,7 +64,7 @@ TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登
 
 ## 第二轮
 
-![泥地赛道](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header.webp)
+![泥地赛道](https://yean.img.goodnightan.com/news/6e6573f44abdfc193e3888bc2a234f45be5c75de6b12c4c815413e928670d88a.webp)
 
 如果您成功晋级锦标赛，第二轮将是您的高光时刻！本轮比赛将在我们的泥地赛道上进行，届时您将有机会检验自己的越野驾驶技术。准备好迎接挑战了吗？ 泥泞？
 
@@ -76,7 +76,7 @@ TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登
 
 ## 第三轮 • 四分之一决赛
 
-![反向挑战](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header1.webp)
+![反向挑战](https://yean.img.goodnightan.com/news/3bfc2160c7dd431b19c75ae79d6b8b4c004f8e8ed702b671e7ffb4b5b9716d63.webp)
 
 随着赛事第二天的开始，一项备受喜爱的经典项目再度回归——反向挑战！这是整个锦标赛中对精准度要求最高的挑战，你将不容许有任何失误。
 
@@ -90,7 +90,7 @@ TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登
 
 ## 第四轮 • 半决赛
 
-![赛道](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header2.webp)
+![赛道](https://yean.img.goodnightan.com/news/24562826161f812f5b1418a338f03eff7557dc92dc1c4b424945f678f7ad24a8.webp)
 
 恭喜你一路走到这里！
 
@@ -104,7 +104,7 @@ TruckersMP 锦标赛将在 ETS2 上举办一系列竞技挑战，并且首次登
 
 ## 第五轮 • 决赛
 
-![竞速赛道](https://static.truckersmp.com/tournament-nov25/Blog-Post-Header2.webp)
+![竞速赛道](https://yean.img.goodnightan.com/news/24562826161f812f5b1418a338f03eff7557dc92dc1c4b424945f678f7ad24a8.webp)
 
 恭喜你成功晋级决赛六强！
 

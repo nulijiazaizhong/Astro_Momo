@@ -3,7 +3,7 @@ title: "冰岛上映日期及视频预告片公布"
 pubDate: "2026-10-24T15:00:00.000Z"
 draft: false
 description: "各位卡车司机，漫长的等待即将结束！准备好踏上一段难忘的旅程，穿越这片由火焰、冰雪和自然力量塑造的土地吧。我们激动地正式宣布《欧洲卡车模拟2》冰岛DLC的发布日期，它将为您带来……"
-image: "https://img.youtube.com/vi/bXADAkBGtPA/default.jpg"
+image: "https://yean.img.goodnightan.com/news/9514118c2add91a63abec2025776ce3dbeb8ccebe9bd13d19670125c9ab68dee.jpg"
 slugId: "iceland-release-date-video-trailer-reveal-e6f209b78788"
 category: "SCS Software"
 ---
@@ -21,29 +21,29 @@ category: "SCS Software"
 
 沿途有14个城市和居民点可供探索，包括雷克雅未克和阿克雷里，你的旅途中将有众多新目的地等你发现。你将沿着标志性的环岛公路前行，连接繁华的都市、宁静的居民点、崎岖的海岸线以及岛屿的偏远角落，每一条路线都将为你呈现不同的体验。 一窥冰岛的独特魅力。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhebdCrvQCJrWzh9igG9PJqzgSbErPZcbf6AA7NA2We6dt8ofmosKJgIbYuoKy2unWqgO7r59kQfTQ_ig6OYaKuB65Kob1E-BKyquuRZtOI4phwRUdmzNZR6zJo9kE0DJyoUD_y7RmIp6Oa2sW5e5ymNGPCF9MCL9iHeyh4j49KG-fJ7BVbdIf8GN_S5UKJ/s320/001.jpg)
+![](https://yean.img.goodnightan.com/news/3d2d22f30d3a7299f400637de1a7c3086c51830f661631b8081851dac350c409.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilaJHMC2Ws_6-KXPlpK6aqbUk-L_g74kKlhBmmRb-37hP9_WAu2O3F9siqC5avvANx04K44D49J-RLA2iqTVIX1qIkl-6E1L-xmuO7d8RlymcT61cY-Fp0WSPp7HjlvQxQU2RtEWtUi-Y2JURgI6_dDt24Mw0t5q1-xm2F9PVDn2WhF8EIlwytwd4vtvBA/s320/002.jpg)
+![](https://yean.img.goodnightan.com/news/7578e1846dc0d2e92b9267f747ab792701a2c44ccad365880817e3236c1aba3c.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8DiRARqMTMN74bbCf3ejypbzE7M5qwMGiyQk3c1HIYxmhDxwyHmgFW79SzfQfFp5JiHeQQFGNkSb95iGI-FW09iY06ROnJF-zSBWkiNt0-0cUW8qm1MTPsVez2x7J26ZYKJ6bY2CAHbL8EJnefxR8cnzkngIFgUnJTC5SVE7XnDBw0cGNo7ioDqnJaMcb/s320/003.jpg)
+![](https://yean.img.goodnightan.com/news/280be59e7783b8b30b2b15008508f5766624366a1cd8f6a1c7f88a6567265600.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWKNbyQ-_F-JMnGju49zmlVg4ECAsttuF0ZbZD-NDjweiaFvrMHQPqOSWgPhF38Pb8sMrSnA5iRojSK-vyLHShp5_42e_-l-eaavGX-yZ1mnpZ1R8I1Gt02ppdLNARO6vsK_0t2ygQk-9v-cy3eTB2-32ag1QBp5smRglgOEdGEJFtmgbKJfe9WjX7-ZPB/s320/004.jpg)
+![](https://yean.img.goodnightan.com/news/0cdfcb2fe744040e98e068c940f9e2ec5c0479ae1d6e775bef76213a6ae6ad13.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMBmWWkvEAQAsVcNXQOUUeU7YnmV7gNI1a9QbsErwZ-fdQnViWznfutyDmb9reZlUbhfb1vXDQXr9Xa0vAqzExpZJlvmtnIgTQZvxlLE5YjYylIjmujNnDPaKQVgfWfdnDB28tlqO-IP8MCFt7Xm5382lCo52aGQjV9DtogEX2ycSZJX_rDZ4YFJMSVzCh/s320/005.jpg)
+![](https://yean.img.goodnightan.com/news/6428f58d1bcaf4070dd9af9112b5145d227821958f2e7b24d06a2b232a41716a.jpg)
 
 沿途，您将邂逅冰岛一些最具辨识度的自然地标，包括杰古沙龙冰湖、戈达瀑布、黄金瀑布、塞里兰瀑布、维克黑沙滩、间歇泉和辛格维利尔国家公园等众多景点。您还将遇到一些仅容单车通行的狭窄桥梁，司机必须让行于对向来车，这为您的旅程增添了全新的真实感与谨慎体验。 无论你是驾车驶过雄伟的山脉、穿越广阔的平原和火山地带，还是行驶在被高耸悬崖环绕的道路上，你都将有许多机会欣赏这座岛屿壮丽的风景。
 
 但冰岛的迷人之处远不止其自然风光！这款 DLC 还将引入多种行业和运输机会，从定制农场和采石场，到胡萨维克独具特色的二氧化硅工厂。这些地点将为游戏带来各自独特的特色。 体验，让你有充分的理由在整座岛屿上不断前行。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi17CQO9eRKF-GLSyumM1juG-CLbiRnzYyyl45Xtq56Cmqx42x_OiiWDm0072wP3ZxkFNqbeeujN0o1VDv8Slm8cZIFW6-y85TFn8UjN2OV6dmyMizTSwVx0R1b354GqBdYEjKFhnw19W2XtxqajdVgTuZoTAN1yKJsXTEqqo-LkE28bFnSlQafezIxKcK4/s320/006.jpg)
+![](https://yean.img.goodnightan.com/news/ef90101749d010d9f416d87e01db99273c4e3aeeba75847a6c4b052f729e1ec7.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGIBH6aW90ha6MXKg7rKqUEQjVhn8ZUIyrx0Z9lJQ8P5h1VNbfZX7xm5nQM-QMVtb9t9gSdrL-ji_ZzmZseJzUfe0Th53SuxABzHUIPNym7TIq8_YV6rIunUG85kBcfWnZ3iIPdqPwaN-52KGzkF20FxSzqDpHfyfK1-POFixOOjH151Ipl9GoOd_XL8zq/s320/007.jpg)
+![](https://yean.img.goodnightan.com/news/ac25c081dea517d6173e0d5b7e864e5072256b12167aa7508e4413bc93a45284.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAyIoLAD7MWPknHMF8JiEiTilaAxE3a07eiU-bsPLg6ekACfo7hnk72TE6NSs1DPGXolNSo7dLZ1fm1lYaocB7NXPTpUeCMmL7iQI-ztVUNBOq1qxxyhCgB7-dCbsjNAT6VPSMVggRYcCBV370_6xDQVNpyLsMJM7ohk21Ie9uztaz0NBjVHpGl8FBqGCR/s320/008.jpg)
+![](https://yean.img.goodnightan.com/news/75c9be5f0d953f946b5fdd1a641da41418483faee1fb051c71aff7281e971dba.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiNQxwDXVDcMMc09OWZDNEz-nS0Jhoy766W6yI__CTJzoBIcHeQ8PiSdsB0t42Xztwody4pptq_uQ4Ngp-4PzuhVV9WjIi7jaT2nZWXNwtB9iipCaVKjzBSfI3_LBss4VSL2PNISeli3TY4_HE5s7EvWoNV4SEGuIxVxZjf_jpm_OjHIbsue0OrX_oTgtM/s320/009.jpg)
+![](https://yean.img.goodnightan.com/news/b047a885e43b683dbd0f4bde278dc61da1ca0676956d1da74a9f06fe3e653794.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3yvBidJSjBh7Nzk4MF3aR1ZTqMJXTkXjXspHhOj9EXJu2upFs2OU8D_XlTkjoQf9yATfDD-UHqKE4sNIaIU_CCukW0p49Ow0koX984pZCxa0XboHTDm81GZOIym2E8wotJSiTrWuq6cOLeDT6IUmgq9JAJrx3io-pDWRFiS44ipqn8mB9XbRhYb0Atkzt/s320/010.jpg)
+![](https://yean.img.goodnightan.com/news/836010bc2a9c7d4e9e38a2491a838cbfe86eccb7d10359ac00ef55a3f7659ee1.jpg)
 
 当夜幕降临时，别忘了抬头看看天空。在合适的条件下，北极光可能会照亮这片土地，为你的送货之旅营造出真正令人难忘的背景。为了让你的旅程更具沉浸感，白昼时长将准确反映冰岛的真实时间，从而增添另一重真实感。 为您的旅程增添真实感。
 

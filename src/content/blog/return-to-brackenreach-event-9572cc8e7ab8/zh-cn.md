@@ -3,12 +3,12 @@ title: "返回布雷肯里奇事件"
 pubDate: "2026-10-15T07:39:49.811Z"
 draft: false
 description: "今夜，秋日的帷幕渐薄，  \n一道传送门翻涌旋转，  \n从其中，你听见  \n来自布雷肯里奇之地的女巫们清晰如水晶的呼唤。  \n她们再次向你招手，邀你相助，  \n并在她们的海岸上欢迎你。  \n她们以火、土与气说道：“三件礼物……”"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZCo8PmY3EJhMgBWfcvOAWBEQ6eIaA0oinS5a9Ga_q7FI7yPba1SJ3QfQuRye85E9s-CYE0fVK59c9gY24EK0vBUX024RSnW6Zlei7ugfHCUWjD0nUJtW4Rd2CZA41x4-V9Mtb1qwDQ_IyE1x6ThCjug2F8g4cgjKpbAt2baeVi32ygZAqDFSNUW1x5KE/s72-w197-h640-c/B.jpg"
+image: "https://yean.img.goodnightan.com/news/0b4c7b1f2cffaf866804b1d57c8abcf293a68c1ed8115b1778c72d5b8cf3ea08.jpg"
 slugId: "return-to-brackenreach-event-9572cc8e7ab8"
 category: "SCS Software"
 ---
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZCo8PmY3EJhMgBWfcvOAWBEQ6eIaA0oinS5a9Ga_q7FI7yPba1SJ3QfQuRye85E9s-CYE0fVK59c9gY24EK0vBUX024RSnW6Zlei7ugfHCUWjD0nUJtW4Rd2CZA41x4-V9Mtb1qwDQ_IyE1x6ThCjug2F8g4cgjKpbAt2baeVi32ygZAqDFSNUW1x5KE/w197-h640/B.jpg)***今夜**，秋之帷幕渐薄，\
+![](https://yean.img.goodnightan.com/news/f0675995c746aa9220c9318757535ec42210c4aa90371c289354ae714827fe66.jpg)***今夜**，秋之帷幕渐薄，\
 **一**扇传送门旋动，自其深处\
 **你**听见来自布雷肯里奇之境\
 **女巫**们的呼唤，清晰如水晶。 *
@@ -57,7 +57,7 @@ category: "SCS Software"
 
 在这个万圣节，准备好在我们的 **“重返布雷肯里奇”** - [《卡车世界》](https://www.worldoftrucks.com/en/) 活动中穿越帷幕吧！布雷肯里奇那些隐秘而险峻的道路已对《欧洲卡车模拟2》(https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/) 和《美国卡车模拟》(https://store.steampowered.com/app/270880/American_Truck_Simulator/) 的卡车司机重新开放，无论你是重返此地，还是首次踏入这片领域，都将有冒险和新奖励等着你，那么，让我们开始吧！ 开始！
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL3UqqEovHmFMdoJAyJnFZru_vO3Mdfl66NQOMI6cECsH74QNUrxgGpCJa6FTv85b_lU-Nu8CrQUe3BYRfklLzA15vpMCw8qXymldWeK0unnYtpu8ieHMqGrCMCLtc0mMzOtwWHyQnrDKv3hCmKsD5uxl0EtGHwA3uVFEi5zij5fGtS9tgtB4-qbCmygo/w640-h154/blog_banner_Return_to_Brackenreach_2026_Event.jpg)
+![](https://yean.img.goodnightan.com/news/005fe2bcef19764fb69f409613a81367edc51eb86f1b95b67835d9c8316bd438.jpg)
 
 今年，我们邀请我们的 \#**史上最佳社区** 齐心协力，共同实现 **1,300,000 次配送** 的社区总目标。这又是一个充满雄心的挑战，但鉴于我们的社区在去年万圣节所取得的一切成就，我们知道没有任何目标是你们无法实现的！
 
@@ -69,17 +69,17 @@ category: "SCS Software"
 
 在往返布莱肯里奇的旅途中，你还将通过在各地城市之间运送物资，为整个家园的城市带去万圣节的欢庆氛围。被施了魔法的货物也将经由传送门往返，捎去些许…… 延伸至外部世界，或许是女巫们为回应她们召唤的人们所献上的一份感谢之意。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPfvsXaBB-m907e9okI5VQNCY_oavvy_mcL6T7E8HRFZq0DZEB3H0kylDVH1taAVRBMPozHhPchm5uq5sGYNZRIjqg7NtmlO6ap4e0x1Arme4yvFx65DUbWu1o9SgDUNXjlLfBADZQkzNZnGL-5-otLQOBsp27Trp0Rkmv_VS7sOqK4xsQ-rShZ1SbtGs/s1600/01.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3B5-BeQf0lIxEvKfXA6X5bXYl-LCbWGlO7VL3h621q-NIdWlIsE-1P1Rs6kWNCZnjMyZYhdX2rkj5JTFu7jhRP6gXeinziXyN0mjLRJn2m166tW3tURcZHIUUmDPjxjq9Ej6Qp__2lpbnmYcBZP8Mcc3ENQXnANPsy3VPcYYVaOFB3ZgCiSxQL3EcV9A/s1600/01.jpg)
+![](https://yean.img.goodnightan.com/news/df716f2ac9a554801663c397c80c0bfe84c08266d3eba55fbfc89e2b6dcdb66b.jpg)![](https://yean.img.goodnightan.com/news/3240967b2c41fac887d91548c22c57078d26fedd53c11e0246f7620ccb01377f.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi86Ccw-6bSmC-_NdjNqx_vChvp3-06fsosguXhaKy0o8RwsecTRs_EOkFUJR9bS06uQLjSiqkl4pVgu_85YusK_r_6LTzfjFt2vBeg4YcY6t4GfGYdDz2n9O5VwRYLrNY-VXY7dc-6qm8zTZTrsLgKu4JBwGw2d00Nr_8P95F2EzO_WWmgsgSZITGVNLw/s1600/02.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaP3BuHurXcKg9-7xidCitFZvhNQKOjznRxVfgOaoHpg924zQqM7j1K4zJjUn1_sgqkXIxfnYtKMhqggJB7XnnYNVKBcsBKePgwewWi_CpoH4BbzqfBa4F6tNwZ9GcLPSP2pkONGTFn0KNrngxjSLWuxHIS5N93whv_fAd3ClJ06ewkIYYcViVaO0oH2Q/s1600/02.jpg)
+![](https://yean.img.goodnightan.com/news/71425d1276d56b1d5b3fc15ed6ac6edf2e2119fdbb8917c57b6e0f132d5355d5.jpg)![](https://yean.img.goodnightan.com/news/b897631e60e61785bd6bd94641d0eb75f78fdf66113db01d4e871ccce1426cb2.jpg)
 
 我们的 \#**重返布兰克林** 活动将再次以其引人入胜的万圣节主题，把布兰克林的魔法带到您的桌面上。我们希望其活泼而诡谲的氛围能为每一次跨越帷幕的旅程营造氛围！
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcgWhJtP26MBn_lmYVFFGrtZNOdSIczINHL6npjat2gbBvBv9F_X6xute9_-_lpzZBkx_qiKBJFmaEhx94iOGq7WidpxFGXY7SIe7igmM6czQ4JnhsVVwu1eux1Y5antAPzLo4JdXUN7469Zh_87_suCsgwnkcyxGpOe7B-A0GIO6_PDiuo1G5j_xFwj4/s320/11.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFluJT3RkUPOeBOSVWklCTzr6y4i0lmPDNwc3SX6wCSL9UCgPE7r5-5raCN11WDYk4BjUwj2gHMDpOqN_oV3xek34F1hHsrh9xXM78-o2rsqJqdTtPTAMwg5pZz6pzqE9hxBL7ACnZ9bl_SNmkLsAUPDzCgR-kpTdVPuRzmnADUwJa3mjNonjUp4f-kQ4/s320/13.jpg)
+![](https://yean.img.goodnightan.com/news/209726d13d761299936ec5a99dad7b5393fdde4b608487ee9e14f3cbcf6e5608.jpg)![](https://yean.img.goodnightan.com/news/9d451e8bbd9ded1529aab10d4a08d36d76506688229586dfe0d131cd2397c51b.jpg)
 
 我们还将举办一场特别的开发者直播，届时 我们将讨论该活动的设计方式，分享有趣的见解，并在轻松愉快的氛围中享受万圣节，同时参与游戏并为社区目标做出贡献。欢迎于10月19日（星期一）欧洲中部夏令时间下午6点起，通过[Twitch](https://www.twitch.tv/scssoftware/)、[YouTube](https://www.youtube.com/@SCSSoftware)或[Facebook](https://www.facebook.com/scssoft)加入我们，一同踏足布雷肯里奇！
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4bhin3p6XFbNyaC1TXdjawFPgzn3k-1U4XxO0W_6h5zv3SpoGjdjrWGy8SpKJ6hzSr81oyfGX8GXk9CREQw4l5oUNx1_LsA3JYy_WUye6eTsIF03Pugi24f_Wh_Mv69t71cY1Ih7QMiU8doTdg_RusPT0ada2JvCyBxMYQ-Fy4NvhmBlgJHLjZBKjKEeg/w640-h360/PROMO_SOCIALS1920X1080_SOCKY.jpg)
+![](https://yean.img.goodnightan.com/news/13f9de1b1d75cb8e0aa399ea1bdb916d103e2a8ac567355584c6e2a70180ec04.jpg)
 
 **重返布雷肯里奇规则：**\
 \
@@ -100,23 +100,23 @@ category: "SCS Software"
 
 - **个人奖励**：完成至少15次万圣节指定配送任务的玩家将获得一项独特的**World of Trucks成就**，以及一个神秘的**幽光提灯**小屋物品（作为Steam库存物品）。 项目。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFdPDe5o-iz-ZBz-eFN1oCIxu56M2gjdZYszONAyaWVoiaDRjHzo3XenY4Yt8Y-me03AL0Lbj6vB-kNexd1anoaTTizc1eWVdhDEVZqni75rnnIKeW-xqwenMTH9sT9HNTxIC8hfY34FrraETTX3LYU1w9XK4E13H263ASrRhX1ZjMXiU_AvMPVhZ5EQU/w640-h360/Personal_Reward.jpg)
+![](https://yean.img.goodnightan.com/news/d29bc98d2dd06834009bed01bc4892f4800ff80ea7fffc28553759f8e123f902.jpg)
 
 - **社区**：当社区达成 1,300,000 次万圣节配送的目标后，如果玩家也完成了自己的个人目标，那么他们将额外获得传说中的 **Brackenreach 钥匙**小屋物品，该物品将以 Steam 库存物品的形式发放。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyXI2paoWs9cedWrLXicvuSZaUNw42r8ZKr0LY_Bb6MXYWUB0Qu-INuPFFVHDFk63wn_0aORsPciH7KE7Z6gEfsyjw9aTb7hfyrrKIkXUOcBrgjEv7YJc51iHN5YdbPi265wt_qdmGzeE4KobFfdp1VhIe6aQIxt-RUpXi2wTDKGYIBb7Lm1yds6hlV-Y/w640-h360/Community_Reward.jpg)
+![](https://yean.img.goodnightan.com/news/d8dac844c45f46cc2f1c804bcf821dcda59a6a3f86c532cfd85383c90a2d7476.jpg)
 
 - **发现**：当玩家在 Brackenreach 地区发现隐藏的巫婆屋时，他们将获得神秘的 **余烬魔典**小屋物品，该物品将以 Steam 库存物品的形式发放。玩家 同时，你还将获得去年的奖励——**“幽灵号角”**车辆配件。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAn0Vxtqlkq27vFP8VkMGJGkqBUQqPvebKlpH1kv6xoAJ86HrDMAwStPZWqyr9LZvCJ7t_pDV9lPQ2mDU_8GMhX_TMh6W6QIlPOtxpoWXaAl1LZdzNFyGW5f90QZolAdV-w2riZzg-VQcU2mN5R43ro_xQ-R4TszavtaoTAnYPHT085suK8yyVPxPF2Vc/w640-h360/Special_Reward.jpg)
+![](https://yean.img.goodnightan.com/news/47b51233f14acfa630b6016e4e431f35e3c9a21a5a3e62449556513e9a098df0.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuSgjDOHxi3EoF3XybowgYyR8_Y_AxfqK1Yok2Aw3R33UWKGXfnh9FmRdC6G2FU1AjDUjGul6YH5sEWlA1xGVZyke0xV_NND5TvO3ZJAgYyE9YIKpxGZjnKF9giEQTJDVkwExnK87BUrHHMdhA8lSH1q6XujOJQe_4uzasX-YQTZqUXWSkG7BUiKHZ8YyC/w640-h360/12.jpg)
+![](https://yean.img.goodnightan.com/news/315d7dcfa034ea9c518ffc6b13ae4db187d6e842192dfefcf363384c159f79b0.jpg)
 
 **前往布雷肯里奇的指引**：
 
 一旦你接受了运往布雷肯赫姆城堡的活动货物，通往布雷肯里奇的传送门就会出现。在地图上找到它（一个螺旋形图标），然后导航前往。留意那些伴有飘落秋叶的闪光！
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikVHo3hU8mRgccsfzhS7iIzQy7Txau_0PzeCuVpQVR76KI5TI9c8ojeJyY4XIJ_AfPVGATUxnTqyJWJ0aPL5eeQ-38hvJIj1UNICqCzKF1kodTH8sMXZZ0QVIleV8NPwD3SEJDwJSrYZHgzDuMetFiB29a0bSIKsdAZxq1Alsafdyt77LsGkKYRo59v7U/w640-h360/03_EN.jpg)![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuaYeI2H5XRmOv5QwHlaoGDdbFaOFgsOkTmdz0bZSIS7UFALqgVqRtemSNUurjdvMK_AEN5x6ICnItWMXd7-ZSZbMlsN_x7yIJao-gwexLPk8qrWnx8WYt8ANkBEswX9_2Z9PKZKNsOtUU2DIp9leleQPXXxfX77G8K3hb-EFFYFBgB0QLl5mwJl9MBjE/w640-h360/03.jpg)
+![](https://yean.img.goodnightan.com/news/fcae35ad403abfe011b8b37013e2dab66337570c784268d2b1a1a1b5ff12fafd.jpg)![](https://yean.img.goodnightan.com/news/74cc5589ec2c607c785dc4d48fd8eb7d34961c7ee6d371bc5d1d8eef8a1efa16.jpg)
 
 携带货物离开布雷肯里奇会将你送达目的地；若未携带货物，则会被传送至一座随机城市，进行 新工作。
 

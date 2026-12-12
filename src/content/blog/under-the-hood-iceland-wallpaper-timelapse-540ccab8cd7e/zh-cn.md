@@ -3,14 +3,14 @@ title: "幕后揭秘：冰岛壁纸延时摄影"
 pubDate: "2026-11-16T16:00:00.000Z"
 draft: false
 description: "今天，我们想为大家带来一些与众不同的内容！在这篇较短的《幕后揭秘》博客中，我们将一同探索那些以我们游戏为灵感创作的精美壁纸背后的创意过程——这些作品出自我们才华横溢的2D概念艺术家之手。首先……"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYv7-88ucVLYeIGtG888K5CYasIiFMd763N29jFdRN-IUKdkRKUDxGvCEIaoD6UwoJAW3egStMZF0xoHqy9cRD38jW8PBS-P4qtnMaeikJoUT5m24g66CKVu-TGsVQixsmMHzBqBzwCQ5xXiddVfAy4T3wVV4JzT8S6xOcAxoTiY1FI4Ip8VEFvMqI9-uW/s72-w640-h360-c/Socmedia_1920x1080_Iceland_Wallpaper_Timelapse.jpg"
+image: "https://yean.img.goodnightan.com/news/a07a00ad38eeff2f7145b89cb38ef675bc48b4ec0767dab53f658fc535dabf99.jpg"
 slugId: "under-the-hood-iceland-wallpaper-timelapse-540ccab8cd7e"
 category: "SCS Software"
 ---
 
 今天，我们为大家带来一些与众不同的内容！在这篇较短的《幕后揭秘》博客中，我们将一同探索那些以我们游戏为灵感创作的精美壁纸背后的创意过程，这些作品出自我们才华横溢的2D概念艺术家之手。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYv7-88ucVLYeIGtG888K5CYasIiFMd763N29jFdRN-IUKdkRKUDxGvCEIaoD6UwoJAW3egStMZF0xoHqy9cRD38jW8PBS-P4qtnMaeikJoUT5m24g66CKVu-TGsVQixsmMHzBqBzwCQ5xXiddVfAy4T3wVV4JzT8S6xOcAxoTiY1FI4Ip8VEFvMqI9-uW/w640-h360/Socmedia_1920x1080_Iceland_Wallpaper_Timelapse.jpg)
+![](https://yean.img.goodnightan.com/news/91688043b76aca0659321e3b418bfc04adacb89a2ec02440ef8c113bff29e8a5.jpg)
 
 首先，我们分享一段同事创作[Iceland](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2_Iceland/)壁纸的过程快进视频，以此庆祝该DLC于上周在《欧洲卡车模拟2》中正式发布。
 

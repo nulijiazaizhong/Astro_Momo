@@ -3,12 +3,12 @@ title: "TruckersMP 12周年庆典"
 pubDate: "2026-04-24T17:56:36.000Z"
 draft: false
 description: "卡车司机多人游戏社区的朋友们，大家好！又是一年，又逢一周年！TruckersMP 即将迎来十二岁生日，我们正筹备丰富多彩的活动，共同庆祝这个非凡社区走过的十二年历程！TruckersMP 首次向公众开放……"
-image: "https://static.truckersmp.com/images/truckersmp-12-year-anniversary.1777053396.jpg"
+image: "https://yean.img.goodnightan.com/news/e742179db2e4eb276e226f0a29005d4319d659efd684567024e3d1f0250e1d30.jpg"
 slugId: "truckersmp-12-year-anniversary-d3f01a8229c6"
 category: "TruckersMP"
 ---
 
-![](https://static.truckersmp.com/truckersmp12/Banner-TruckersMP-12.avif)
+![](https://yean.img.goodnightan.com/news/8e55b71eb3d49293b3bcb15d6244687e644937971af24358d63f27ccd71e6780.avif)
 
 向卡车司机多人游戏社区问好！
 
@@ -30,7 +30,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，我们期待共同庆
 
 ## 2026年5月1日，星期五 - TruckersMP12 音乐节
 
-![](https://static.truckersmp.com/truckersmp12/Banner-Festival-Day.avif)
+![](https://yean.img.goodnightan.com/news/bf4e1e33ff1d83c087b625ec5968ab1202702059448c94b291e4962ee23b7e3c.avif)
 
 与往年一样，我们再次携手 [TruckersFM](https://truckers.fm/)，为您带来一场 **长达五小时的音乐节**。
 
@@ -98,7 +98,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，我们期待共同庆
 
 **最佳隐藏宝藏地点** 你是否知道一些在旅途中发现的真正惊艳的隐藏宝藏地点？在社交媒体上分享这些地点，标记我们并使用 **\#TMP12COMP** 标签即可参赛。**奖品：** 获得点赞数最多的帖子将 赢取一张价值15欧元的Steam礼品卡。
 
-![](https://static.truckersmp.com/truckersmp12/Map_1.avif)
+![](https://yean.img.goodnightan.com/news/eadebce72116f9efe581344be6dc33c80a3a697378ac7138c1205889099fef7a.avif)
 
 ## 障碍赛道
 
@@ -108,7 +108,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，我们期待共同庆
 
 ## 2026年5月2日星期六 - ATS车队
 
-![](https://static.truckersmp.com/truckersmp12/Banner-ATS-Convoy.avif)
+![](https://yean.img.goodnightan.com/news/2d30741c4aa544172f2f205789e4c64a47071688d1252269819ceb4943488140.avif)
 
 在庆祝活动的第二天，我们将前往美国公路，参加一场ATS车队活动。以下是详细信息：
 
@@ -120,13 +120,13 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，我们期待共同庆
 - **[活动链接](https://truckersmp.com/events/35119-truckersmp12-anniversary-ats-convoy)**
 - **[备用时区](https://notime.zone/OrIpkECpgjffK)**
 
-![](https://static.truckersmp.com/truckersmp12/ATS_1.avif)
+![](https://yean.img.goodnightan.com/news/a4046532515bcce94e9b91d7f820755f43b106297b89acd7e66fa649bd594837.avif)
 
 ---
 
 ## 2026 年 5 月 3 日星期日 - ETS2 车队
 
-![](https://static.truckersmp.com/truckersmp12/Banner-ETS-Convoy.avif)
+![](https://yean.img.goodnightan.com/news/d37321835a859d81ba3046421332ce03ebc2c8ccd9da523eff98a3213f91bad4.avif)
 
 在庆祝活动的第三天，我们将前往欧洲公路，参与 ETS2 车队活动。详情如下：
 
@@ -138,13 +138,13 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，我们期待共同庆
 - **[活动链接](https://truckersmp.com/events/35121-truckersmp12-anniversary-ets-convoy)**
 - **[替代时区](https://notime.zone/OrIoC0C0J8P0S)**
 
-![](https://static.truckersmp.com/truckersmp12/ETS2_1.avif)
+![](https://yean.img.goodnightan.com/news/592f834dd45d1d9bf84daa5633300720d864241283f1427d52e43dd3b40056d0.avif)
 
 ---
 
 ## 5月4日（星期一）至5月24日（星期日）- TMP12 自由漫游服务器
 
-![](https://static.truckersmp.com/truckersmp12/Banner-Freeroam-Server.avif)
+![](https://yean.img.goodnightan.com/news/75066f4354eebb947d92c6caf11b5f5149c26566e838948bcbcf13f03d0f4822.avif)
 
 没有这个服务器的开放，TruckersMP 的周年纪念就不完整！
 

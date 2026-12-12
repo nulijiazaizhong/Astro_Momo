@@ -3,7 +3,7 @@ title: "支持者车队 - 2026年2月8日星期日"
 pubDate: "2026-01-20T17:08:45.000Z"
 draft: false
 description: "各位卡车司机，大家好！你们准备好参加我们下一场支持者车队活动了吗？快来加入我们专为支持者举办的车队活动，一起驱车穿越俄勒冈州美丽的风景吧。千万不要错过——这将是一次精彩的旅程！快来加入我们……"
-image: "https://static.truckersmp.com/images/supporters-convoy-sunday-8th-february-2026.1769094756.jpg"
+image: "https://yean.img.goodnightan.com/news/f541779e887eeeb2989c426c6937bdbaf9b8671b7cbae6777dd7cd79cc56cab4.jpg"
 slugId: "supporters-convoy-sunday-8th-february-2026-4615dd9a452a"
 category: "TruckersMP"
 ---
@@ -14,7 +14,7 @@ category: "TruckersMP"
  欢迎加入我们专为支持者举办的车队活动，一同穿越俄勒冈州的美景之中。\
  千万不要错过——这将是一次精彩的旅程！
 
-![Banner](https://static.truckersmp.com/images/2026/01/supporters/Blog-Post-Header.avif)
+![Banner](https://yean.img.goodnightan.com/news/c8a47bdb59db9fc0b3bce0e89f73cbe8b4bf8ee1522f22d8c5cac8b2fae46125.avif)
 
 请于 **2026年2月8日星期日** **UTC时间18:00** **([其他时区](https://notime.zone/OiSvZWI38BWt0))** 加入我们。
 
@@ -39,7 +39,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://static.truckersmp.com/images/2026/01/supporters/TruckersMP-Route.avif)
+![路线](https://yean.img.goodnightan.com/news/4780443507c7aad074a13d30ad7fa479834effee6da02728f2ee2a7bfb003ced.avif)
 
 **出发地：**梅德福德（城市）
 

@@ -3,14 +3,14 @@ title: "SCS在路上：2026年波兹南游戏竞技场Vlog"
 pubDate: "2026-11-15T16:00:00.000Z"
 draft: false
 description: "在2026年波兹南游戏竞技场度过的这几天真是太棒了！在波兹南度过了一个忙碌而精彩的周末后，我们很高兴能回顾又一场充满精彩体验、难忘瞬间，以及最重要的是……的绝佳游戏盛会。"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKVcUI3nl5rjulaRq-vrxXNaUJZyJhCd4xfA3ZFqfRJzamPQF_epK-loxINCNabK3QUvCcgaoYg-amRP3TMuhfg_fZBNfFVTvW3qkwj9v-gY5jVSCsSF2-jY4Tx36IKtISdgiGM7oDZq-yrjylVUC5dDzzS4RAfiBOQ_G56QwK1v0-3OVxSv74JTuzeXET/s72-w640-h360-c/SOTR_ThumbnailFHD.jpg"
+image: "https://yean.img.goodnightan.com/news/86e9fea4973ff61a14da02f63f50deae62de5f7bae0fc0bd5d555238cedfb547.jpg"
 slugId: "scs-on-the-road-poznan-game-arena-2026-vlog-1af5701b47d9"
 category: "SCS Software"
 ---
 
 在2026年波兹南游戏竞技场度过的这几天真是太棒了！在波兹南度过了一个忙碌又激动人心的周末后，我们很高兴能回顾这场又一场精彩的游戏盛会。活动中不仅有丰富的体验和难忘的瞬间，更重要的是，我们有幸与这么多#史上最佳社群的成员们线下相聚。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKVcUI3nl5rjulaRq-vrxXNaUJZyJhCd4xfA3ZFqfRJzamPQF_epK-loxINCNabK3QUvCcgaoYg-amRP3TMuhfg_fZBNfFVTvW3qkwj9v-gY5jVSCsSF2-jY4Tx36IKtISdgiGM7oDZq-yrjylVUC5dDzzS4RAfiBOQ_G56QwK1v0-3OVxSv74JTuzeXET/w640-h360/SOTR_ThumbnailFHD.jpg)
+![](https://yean.img.goodnightan.com/news/aeed0b666357b3ce0a50feb25bca9bb95d81305f81c6eacedefb67ee93fcb410.jpg)
 
 在整个活动期间，我们的展位都热闹非凡，参观者们纷纷坐上驾驶位，体验《欧洲卡车模拟2》和《美国卡车模拟》的最新内容。 模拟器。从探索冰岛 DLC 和不列颠哥伦比亚 DLC 的风景，到体验即将推出的教练 DLC，总有一款适合每个人。我们的 4D 动感模拟器也证明了自己的人气，为驾驶体验带来了额外的沉浸感！
 

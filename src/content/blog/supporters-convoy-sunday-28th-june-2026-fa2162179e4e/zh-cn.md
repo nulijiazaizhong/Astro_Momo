@@ -3,7 +3,7 @@ title: "支持者车队 - 2026年6月28日星期日"
 pubDate: "2026-06-14T06:24:25.000Z"
 draft: false
 description: "各位卡车司机，大家好！你们准备好参加我们下一届支持者车队活动了吗？快来加入我们专为支持者举办的独家车队活动吧！我们将一同驱车穿越乡间，前往位于伯尔尼附近的专属 TruckersMP 营地。千万不要错过——快开上你的车，然后……"
-image: "https://static.truckersmp.com/images/supporters-convoy-sunday-28th-june-2026.1781418265.png"
+image: "https://yean.img.goodnightan.com/news/7b501e5d21490c534413359f1e5a27c4ede10be7b10a2fbdecf96b85cb495814.png"
 slugId: "supporters-convoy-sunday-28th-june-2026-fa2162179e4e"
 category: "TruckersMP"
 ---
@@ -13,7 +13,7 @@ category: "TruckersMP"
 你们准备好参加我们下一场支持者车队活动了吗？\
 快来加入我们的专属支持者车队吧！我们将一起驱车穿越乡间，前往位于伯尔尼附近的 TruckersMP 营地。千万不要错过——快开上你的车和房车，这将是一次精彩的旅程！
 
-![Banner](https://static.truckersmp.com/images/supporter0626/banner.avif)
+![Banner](https://yean.img.goodnightan.com/news/ae8303fe44192fceb5158e0d31014f9e2bd54b5ee8bb2a6a268a6632abba75fb.avif)
 
 请于 **2026年6月28日星期日** **UTC 时间17:00** **([其他时区](https://notime.zone/OtQXKbaNwVprp))** 加入我们。
 
@@ -38,7 +38,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://static.truckersmp.com/images/supporter0626/route2806.avif)
+![路线](https://yean.img.goodnightan.com/news/32bf58c042471e2d977551a5c5acd784fb2bdd92682fb7ee8dc398c70d7d8e51.avif)
 
 **出发地：** 卢森堡（城市）
 

@@ -3,12 +3,12 @@ title: "TruckersMP 11周年庆典"
 pubDate: "2025-04-27T19:40:47.000Z"
 draft: false
 description: "各位卡车司机MP社区的朋友们，大家好！又是一年，又逢一周年！TruckersMP即将迎来它的十一岁生日，我们准备了丰富多彩的活动，来庆祝这十一年来令人难以置信的旅程！TruckersMP首次向公众开放是在……"
-image: "https://static.truckersmp.com/images/truckersmp-11-year-anniversary.1745782847.png"
+image: "https://yean.img.goodnightan.com/news/f2810ca704e8bf1692862c42d24574fa8eb5199eeb4705df17531541231b41ff.png"
 slugId: "truckersmp-11-year-anniversary-d1aad50a5359"
 category: "TruckersMP"
 ---
 
-![HEADER](https://imgur.com/nORbByg.png)
+![HEADER](https://yean.img.goodnightan.com/news/f3ee1a6e3e38ce7425817ba4e497ed58b34d1549ce9d56073d84210b16970450.png)
 
 TruckersMP 社区的朋友们，大家好！
 
@@ -34,7 +34,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，这意味着我们现
 
 ## 2025年5月2日，星期五
 
-![FESTIVAL](https://imgur.com/Ap5LLtI.png)
+![FESTIVAL](https://yean.img.goodnightan.com/news/ea2be56dbbbb88e2beb0155c83424404219e778d1622374f5594da10a2291300.png)
 
 音乐节将再次回归，为周末拉开序幕。
 
@@ -68,7 +68,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，这意味着我们现
 
 是时候踏上美国公路，庆祝《TruckersMP》成立11周年了，所以请务必让您的卡车一尘不染、整装待发。以下是所有详细信息：
 
-![ATS-POSTER](https://i.imgur.com/HY06n6F.png)
+![ATS-POSTER](https://yean.img.goodnightan.com/news/cf1613f1816d8dd75bfc513e1644c01bbbf326a71d4da7e07725b0eea794c9f9.png)
 
 **出发地点：** 拉斯维加斯
 
@@ -90,7 +90,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，这意味着我们现
 
 庆祝活动已经进入第三天——我们将踏上欧洲公路，进行一场 ETS2 车队活动。以下是全部详情：
 
-![ETS2-POSTER](https://i.imgur.com/FJoUEdt.png)
+![ETS2-POSTER](https://yean.img.goodnightan.com/news/22b224bfe4e0e08ae5be8f727cde5711d7ff43c8fa0a0f684030ad705e5476d2.png)
 
 **出发地点：** TruckersMP 总部
 
@@ -110,7 +110,7 @@ TruckersMP 于 2014 年 5 月 1 日首次向公众开放，这意味着我们现
 
 ## TMP11 自由漫游
 
-![FREEROAM-POSTER](https://imgur.com/caL1ll8.png)**
+![FREEROAM-POSTER](https://yean.img.goodnightan.com/news/7fec3ceaff362e2afb049465d33507158a01b8dc29686789fea77c69123dc7ef.png)**
 
 没有这个服务器的开放，就不算 TruckersMP 的周年庆！
 

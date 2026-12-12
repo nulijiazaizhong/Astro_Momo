@@ -3,7 +3,7 @@ title: "2026年复活节活动"
 pubDate: "2026-03-29T10:10:13.000Z"
 draft: false
 description: "各位卡车司机，大家好！准备好换挡出发吧，因为我们有一些“蛋”无伦比的好消息要告诉大家！TruckersMP 年度复活节活动再度回归，这次不仅有送货活动，还有寻彩蛋活动！《Eggspress 快递》活动将于……"
-image: "https://static.truckersmp.com/images/easter-event-2026.1774779012.png"
+image: "https://yean.img.goodnightan.com/news/26aee9051e20bfff340e4ab2b9450aaddd9092611e098c9ad24a71b9829c5dbe.png"
 slugId: "easter-event-2026-23dfc1cb30c3"
 category: "TruckersMP"
 ---
@@ -16,7 +16,7 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 ### **Eggspress 配送**
 
-![](https://static.truckersmp.com/easter26/easter26.jpg)
+![](https://yean.img.goodnightan.com/news/7d7c57c1e3a9d5be8cca1448433fa10cbb06d1e7deff5aa20d56e0dea237baa5.jpg)
 
 激动人心的消息来了！我们一直在紧锣密鼓地建造全新的巧克力工厂，它就在…… 马格德堡！
 
@@ -26,19 +26,19 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 虽然我们建议您直接从工厂取货以获得完整的事件体验，但您也可以使用我们的任务调度员来生成所需的特定货物。您可以在我们的知识库文章中找到分步指南，了解如何使用该工具 [此处](https://truckersmp.com/knowledge-base/article/1410)。
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Eggspress_Delivery_Map.avif)
+![](https://yean.img.goodnightan.com/news/1180fde69040c4ef5217e374be397932dfed258d6e05d0eba3377329f96483ab.avif)
 
 ---
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Delivery_Trailer_1.avif)
+![](https://yean.img.goodnightan.com/news/2cec8cef3cae09d54c760f954c43e4c1763403a7d8b25f393d54bac9269d54c8.avif)
 
 ---
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Delivery_Trailer_2.avif)
+![](https://yean.img.goodnightan.com/news/b1a6815f6de909c82c57e78a5bbad53c2e5dba0fbba4e3347e4c08f9b0519753.avif)
 
 作为参与“蛋蛋快递”活动的奖励，您将在个人资料中获得一项特殊成就，并可在您的卡车内获得一个兔子配饰，如果 社区目标已达成。如需了解更多关于社区目标的信息，请访问我们的[主页](https://truckersmp.com/)。
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Achivement_Image.avif)
+![](https://yean.img.goodnightan.com/news/1b476e76f7b9622a11d6115ceec250e10d76ad73df9d650e293419b0b23c3193.avif)
 
 - 要获得此奖项，您必须在欧洲范围内运送至少 **5 批货物**。
 - 每次任务必须行驶 **100 公里/62 英里** 才算数。
@@ -52,7 +52,7 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 ### **复活节彩蛋寻宝**
 
-![](https://static.truckersmp.com/easter26/Easter_Egg_Hunt_Banner_V5.avif)
+![](https://yean.img.goodnightan.com/news/69814462ec0b0607a8a4cd62a47a3d43d0a3a6591346be1f7990b31cd283ea42.avif)
 
 我们绝不能让那些兔子搅了派对！去年你拯救了全场，而今年的赌注更高。几只狡猾的兔子偷走了合作伙伴的复活节彩蛋，并把它们藏在了自认为我们永远也找不到的地方…… 找到它们。如果我们不尽快把它们找回来，我们的庆祝活动就泡汤了！
 
@@ -76,7 +76,7 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 它们不会出现在玩家面板或 TruckersMP 地图上，因此您只能通过保持警惕并留意 GPS 来找到它们！
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Hunt_Area_of_Play.avif)
+![](https://yean.img.goodnightan.com/news/e20b975f1a470924f94c055eff80c0d23ded00d08fd4d7ab0eb597d89519592c.avif)
 
 ---
 
@@ -108,7 +108,7 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 此外，所有成功找到全部 6 个彩蛋外加 1 个伙伴拖车，并在时间耗尽前提交有效参赛作品的参与者，都将获得一项特殊的个人资料成就！
 
-![](https://static.truckersmp.com/easter26/Easter_2026_Award_Image.avif)
+![](https://yean.img.goodnightan.com/news/1c35d96e39f337928857291dd544be4d1230d359e112c3ddd80d859ea93ec5b3.avif)
 
 个人资料成就非常稀有，是展示您的技能和参与度的绝佳方式。您绝对不想错过这次机会。 一！
 

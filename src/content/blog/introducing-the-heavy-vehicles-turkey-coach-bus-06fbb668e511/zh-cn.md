@@ -3,7 +3,7 @@ title: "隆重推出土耳其重型客车！"
 pubDate: "2026-07-10T10:10:26.000Z"
 draft: false
 description: "各位卡车司机和巴士司机，大家好！我们很高兴能正式发布适用于 TruckersMP 的“土耳其重型车辆”长途巴士。这款全新的长途巴士是与“土耳其重型车辆”合作开发的，将为玩家带来完整的乘客运输体验……"
-image: "https://static.truckersmp.com/images/introducing-the-heavy-vehicles-turkey-coach-bus.1783678225.jpg"
+image: "https://yean.img.goodnightan.com/news/e20e58af0489f2f7136f297e5772c2f6b64674ffea990f12c82a706a7eb50afe.jpg"
 slugId: "introducing-the-heavy-vehicles-turkey-coach-bus-06fbb668e511"
 category: "TruckersMP"
 ---
@@ -38,7 +38,7 @@ category: "TruckersMP"
 
 大巴车会通过 TruckersMP 启动器自动下载，确保所有玩家无需安装额外模组即可使用。
 
-![最终大巴内饰](https://i.ibb.co/cSPzVW8z/TMP-Bus-interior.png)
+![最终大巴内饰](https://yean.img.goodnightan.com/news/33109638124336a53c81d9a9d6228c504f5c9b8b943d83b53eaa832322fdb7d9.png)
 
 ---
 
@@ -51,7 +51,7 @@ category: "TruckersMP"
 3. 在……中选择一条路线 **TruckersMP 巴士调度员**  
 4. 驾驶车辆前往发车站点，开始搭载乘客！
 
-![调度面板](https://i.ibb.co/93V3xt9W/DISPATCH-PANEL-1.png)
+![调度面板](https://yean.img.goodnightan.com/news/7f1d83d7e44406fe950ab18f6f83cb16fe3489b237f0540cd1a6c8465d7774bd.png)
 
 ---
 

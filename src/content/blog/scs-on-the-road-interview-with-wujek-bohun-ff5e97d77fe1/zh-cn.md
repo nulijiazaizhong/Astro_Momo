@@ -3,14 +3,14 @@ title: "SCS在路上：专访Wujek Bohun"
 pubDate: "2026-11-07T16:00:00.000Z"
 draft: false
 description: "我们又带来了新一期的《SCS On The Road》系列节目！这一次，我们邀请到了波兰的 YouTuber 和内容创作者 Wujek Bohun。最近我们有幸邀请他来到公司办公室参观交流！你可能已经看过他自己……"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2nIzq-57rWcF817SZtaNprAXfd5-I7OBJykv8ikfYFNTaPra9X5IzjIeWCg-pTwjanTnMnohKxoGcl0jxzOHhOY8WqUssIfqQJdd5xf96B3U6iWe0__mOCLZJlqRW21XGO3bQvl8eYki3O6EDFxBQM_hbZN_a3WQ6gjTcBC7y8cIbM7GriYmukiC-kPs/s72-w640-h360-c/SOTR_ThumbnailFHD.jpg"
+image: "https://yean.img.goodnightan.com/news/c3fccdde37a818105e2c129947e2ebb1fb1532787184fd277e295fab6d77fe61.jpg"
 slugId: "scs-on-the-road-interview-with-wujek-bohun-ff5e97d77fe1"
 category: "SCS Software"
 ---
 
 我们又带来了新一期的《SCS On The Road》系列节目！这一次，我们有幸邀请到波兰的[YouTuber和内容创作者Wujek Bohun](https://www.youtube.com/@WujekBohun/)。最近，我们很高兴能邀请他到我们的办公室参观并交流！你可能已经在他[YouTube频道](https://www.youtube.com/@WujekBohun/)上看过他此次来访时发布的视频了，但今天，我们非常激动地能在他的工作室与他进行访谈！
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2nIzq-57rWcF817SZtaNprAXfd5-I7OBJykv8ikfYFNTaPra9X5IzjIeWCg-pTwjanTnMnohKxoGcl0jxzOHhOY8WqUssIfqQJdd5xf96B3U6iWe0__mOCLZJlqRW21XGO3bQvl8eYki3O6EDFxBQM_hbZN_a3WQ6gjTcBC7y8cIbM7GriYmukiC-kPs/w640-h360/SOTR_ThumbnailFHD.jpg)
+![](https://yean.img.goodnightan.com/news/f529f3d72ccb6952405e45d10f26d15659c65d3ea30dc877e316b1b5bd74daee.jpg)
 
 \
 在本期节目中，我们与Wujek坐下来，进一步了解他作为……的历程 这位内容创作者最初是如何开始制作 YouTube 视频的，以及在此过程中塑造他职业生涯的经历。我们还一起重温了旧时光，他分享了自己最早关于电子游戏的记忆，以及他对游戏的热爱是如何随着岁月不断发展的。

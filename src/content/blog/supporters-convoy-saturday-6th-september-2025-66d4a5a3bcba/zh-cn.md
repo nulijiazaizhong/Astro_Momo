@@ -3,7 +3,7 @@ title: "支持者车队 - 2025年9月6日星期六"
 pubDate: "2025-08-28T21:34:38.000Z"
 draft: false
 description: "各位卡车司机，大家好！你们准备好参加我们下一期的支持者车队活动了吗？快来加入我们吧——这一次，我们将重返《欧洲卡车模拟2》，在风景如画的意大利公路上开启一场仅限支持者的专属旅程。千万不要错过——…"
-image: "https://static.truckersmp.com/images/supporters-convoy-saturday-6th-september-2025.1756416878.jpg"
+image: "https://yean.img.goodnightan.com/news/f34cbf6c43090f856e58c34b281f7c4a54e1349704b5e1767de916ba2564eb91.jpg"
 slugId: "supporters-convoy-saturday-6th-september-2025-66d4a5a3bcba"
 category: "TruckersMP"
 ---
@@ -14,7 +14,7 @@ category: "TruckersMP"
 
 快来加入我们下一届支持者车队吧！这一次，我们将重返《欧洲卡车模拟2》，在风景如画的意大利公路上开启一场仅限支持者的专属旅程。千万不要错过——这将是一次精彩的体验！
 
-![Banner](https://i.imgur.com/RVFckhv.png)
+![Banner](https://yean.img.goodnightan.com/news/de5a54560aca7b1ffe8bfd5d1f150f30b8e7400ee4f726b5aa46b0eee110796e.png)
 
 请于**2025年9月6日星期六** **UTC时间18:00** **([其他时区](https://notime.zone/OYzY5NlSbkcKw))**加入我们。
 
@@ -38,7 +38,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://i.imgur.com/p1cTh7L.png)
+![路线](https://yean.img.goodnightan.com/news/7b788601549c69d1ff9be5df327c10e6f5172a961e22712be92efad79532a5c7.png)
 
 **出发地：** 热那亚
 

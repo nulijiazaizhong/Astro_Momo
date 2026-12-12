@@ -3,14 +3,14 @@ title: "冰岛：游戏玩法预览"
 pubDate: "2026-10-14T15:00:00.000Z"
 draft: false
 description: "今天，我们激动地为大家带来《欧洲卡车模拟2》即将推出的冰岛DLC的首支游戏视频！快来加入我们，一同探索公路上等待着您的壮丽风景吧。请坐好，与我们一起驾车穿越冰岛的……"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBp3185KwKya6lOi1OVjjhFClx0vw525aZk47yRK0z3jqwlAfY1RchCGvJpWHE_YYREwb-OSR_AuFn7Ndd4CKcoefNniG_yF59POoUVUS5mFkgEEJFW_O9JH4hTFjhf4b0JSIC2zC7Kfwf9XeBGIZ8kX_aC_ho6AUNhgkdkoUMilTKOQajJReS_3Irtas/s72-w640-h360-c/Socmedia_1920x1080_ETS2_Island_Gameplay_Preview.jpg"
+image: "https://yean.img.goodnightan.com/news/8c0b13edcf03f548734855801bb7ab01dc92c181bfd7a979b44c889bf3cfc047.jpg"
 slugId: "iceland-gameplay-preview-0fa51b30e22c"
 category: "SCS Software"
 ---
 
 今天，我们很高兴能分享即将推出的 [冰岛 DLC](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2__Iceland/) 的首支游戏视频，该 DLC 适用于 [欧洲卡车模拟 2](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)！快来加入我们，一同探索公路上等待着您的壮丽景色吧。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBp3185KwKya6lOi1OVjjhFClx0vw525aZk47yRK0z3jqwlAfY1RchCGvJpWHE_YYREwb-OSR_AuFn7Ndd4CKcoefNniG_yF59POoUVUS5mFkgEEJFW_O9JH4hTFjhf4b0JSIC2zC7Kfwf9XeBGIZ8kX_aC_ho6AUNhgkdkoUMilTKOQajJReS_3Irtas/w640-h360/Socmedia_1920x1080_ETS2_Island_Gameplay_Preview.jpg)
+![](https://yean.img.goodnightan.com/news/c6ad1b7a21adf69d1387b518ef8f771929cbe78bf4f819b2935406a75e7efb46.jpg)
 
 请坐下来，与我们一同驾车穿越冰岛的美丽风光。我们从小镇塞义斯菲约尔杜尔出发，穿过乡间和迷人的城镇，最终抵达令人叹为观止的戈达瀑布，它也被称为“瀑布之……” 冰岛，冰岛最具标志性的自然奇观之一。观看下方视频，亲身体验这段旅程吧！
 

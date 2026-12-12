@@ -3,7 +3,7 @@ title: "支持者车队 - 2026年10月3日星期六"
 pubDate: "2026-09-21T06:49:02.000Z"
 draft: false
 description: "卡车司机们，大家好！你们准备好参加我们下一届支持者车队活动了吗？快来加入我们的专属支持者车队，一起穿越德国、法国和比利时美丽的乡村风光吧。请于2026年10月3日（星期六）17:00加入我们……"
-image: "https://static.truckersmp.com/images/supporters-convoy-saturday-3rd-october-2026.1789973342.jpg"
+image: "https://yean.img.goodnightan.com/news/23c5de794e6e230c683713d5fbfd2ca623e3db557c95a47383c8a7e8b2e5ab45.jpg"
 slugId: "supporters-convoy-saturday-3rd-october-2026-c519358a74a7"
 category: "TruckersMP"
 ---
@@ -11,7 +11,7 @@ category: "TruckersMP"
 卡车司机们，大家好！
 
 您准备好参加我们下一届支持者车队活动了吗？\
-加入我们专为支持者举办的独家车队活动，一起驾车穿越德国、法国和比利时的优美乡村。![Banner](https://cdn.truckersmp.com/assets/8864dada-e7c5-4b13-8d3f-8c0f2dc0b630.avif)
+加入我们专为支持者举办的独家车队活动，一起驾车穿越德国、法国和比利时的优美乡村。![Banner](https://yean.img.goodnightan.com/news/3d268a773b7e4e8328d2a7c8e931dcda00dca62e7064b02f298ed25acc92f7e6.avif)
 
 请于**2026年10月3日星期六** **17:00 UTC** **[其他时区](https://notime.zone/P-tLcOMoYAJV0)** 加入我们。
 
@@ -36,7 +36,7 @@ category: "TruckersMP"
 
 ---
 
-![路线](https://cdn.truckersmp.com/assets/8e2b876b-4e51-487a-93ec-41f67bb41d19.avif)
+![路线](https://yean.img.goodnightan.com/news/67c1649d6f7b75aaa089f51732dafe3211941e47061dd6cd6706608becb04268.avif)
 
 **出发地：**曼海姆市\
 **目的地：**列日市\
