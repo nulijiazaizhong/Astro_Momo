@@ -126,10 +126,10 @@ TruckersMP 年度复活节活动再度回归，这次不仅有配送活动，还
 
 这些提示将在活动当天出现，为你指明方向！
 
-![](https://i.postimg.cc/NFkjKS7C/TMP-Hint1-Good.png)\
+![](https://yean.img.goodnightan.com/news/b8f1561d6b8005db3b696592b664d9189a2d6cb8d9d0e2f1870335b74eec6d2f.png)\
  ![](https://i.postimg.cc/nzZznnqP/TMP-Hint2-Good.png)\
  ![](https://i.postimg.cc/Dw0JJfJw/TMP-Hint3-Good.png)\
- ![](https://i.postimg.cc/bJ10dYDq/TMP-Hint4-Good.png)\
+ ![](https://yean.img.goodnightan.com/news/c5684aefa4fc7f02151e827d64f202fb1abb6d0d57d5fa4ce9e29422619c05c6.png)\
  ![](https://i.postimg.cc/tJNMnQv0/TMP-Hint5-Good.png)\
  ![](https://i.postimg.cc/vmMFBhZC/TMP-Hint6-Good.png)
 
