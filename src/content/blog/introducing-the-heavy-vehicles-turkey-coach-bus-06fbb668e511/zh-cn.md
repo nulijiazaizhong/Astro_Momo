@@ -16,7 +16,7 @@ category: "TruckersMP"
 
 该长途巴士采用高品质模型打造，内饰细节丰富，可提供沉浸式体验，专为以下场景设计： 长途客运。
 
-![最终巴士图片](https://i.ibb.co/95pHkYS/TMP-Bus-4.png)
+![最终巴士图片](https://yean.img.goodnightan.com/news/f1cdbe6438e95a2ad269b03d1e819f21a940daef4af0e05e7890cb5294b40232.png)
 
 ---
 
