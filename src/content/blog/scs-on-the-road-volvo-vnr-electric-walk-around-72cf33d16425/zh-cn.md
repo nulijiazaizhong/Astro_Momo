@@ -10,7 +10,7 @@ category: "SCS Software"
 
 我们又带来了一期全新的《SCS On The Road》节目！在本期视频中，我们重返合作伙伴沃尔沃北美卡车公司位于美国北卡罗来纳州格林斯伯勒的总部，近距离了解一款颇为特别的卡车——沃尔沃 VNR 300 电动卡车！
 
-[![](https://yean.img.goodnightan.com/news/7074f5d498475235f0d0482c57ac195e13cccec3630b6b7366e63cc9867fc0fe.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXyyIyi-0tZubXlykzkBQfubTSObgLY7IQxeFYWcoefw_UAn0V4JQFiCP1Q5NS3yCa7CxVuQ1xMvAXx2W1XLqm0NNbJS1jt2xOfKmPG9wkVG5KFuOPH1R5fiRL38oFU2xNVYLeKAggwYdVe2opjy7GCpbfzW74mMonWJ0uYNvvV5NX9vvNY5hBBsdDdqQ/s1920/SOTR_VOLVO_VNR_THUMBNAIL.jpg)
+[![](https://yean.img.goodnightan.com/news/fa3364006f87124bf7707b8a134b247d838f651471fcd0655d277cc49ed94cb1.jpg)](https://yean.img.goodnightan.com/news/5e2f61ed1ef3b075beb2a98099644d24560a553c79a9e7af689c5b02e3521226.jpg)
 
 \
 距离我们团队前往弗吉尼亚州都柏林录制全新沃尔沃 VNL 的声音素材和参考资料大约一年后，我们很荣幸能再次与沃尔沃团队会面。在本期节目中， 在本集中，我们的首席合作官奥斯卡·李（Oscar Lee）与前沃尔沃卡车客户中心总监罗布·辛普森（Rob Simpson）展开对话，后者将带领我们进行一次独家实车参观。\

@@ -10,27 +10,27 @@ category: "SCS Software"
 
 随着我们继续探索即将推出的 [不列颠哥伦比亚省 DLC](https://store.steampowered.com/app/4057480/American_Truck_Simulator_British_Columbia/) 为 [美国卡车模拟](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 带来的壮丽景观，今天我们将带您前往该省最引人注目的自然地标之一：地狱之门！
 
-[![](https://yean.img.goodnightan.com/news/10681642fe00ea2318af4d9994682ea8e9c54fc3d6d40ff34e6675c333694d27.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixdbbMfvLK6WG2SGdRel7VbvzR5FEhrwPB1GK8DGTVf92oh5rqlDqHJGCs4unftjJHonvo3tm7eksjsOqj9zOHkLBYugYD0N2MjrYOP83gHtxOqkgqfKAV6fq45_KxpGuDjPXjIpanI7ABFsGlOF0wiBHoY71Yb0EwAylf1kJFSstiw7cNzqiI3Pe_IOaa/s1920/01.jpg)
+[![](https://yean.img.goodnightan.com/news/52af69718483e62601c0e42e225fb385ab5c367af2c80daba5c9125b9601b934.jpg)](https://yean.img.goodnightan.com/news/e071717210aa8b6cf3b5c5909177efa440a0e0d951005a493b9da9c651b91f08.jpg)
 
 地狱之门坐落于雄伟的弗雷泽河畔，以其壮观而狭窄的峡谷而闻名。湍急的水流在陡峭岩壁之间的狭窄通道中奔涌而过，景象极为震撼。这里确实是一处令人叹为观止的景观，也赢得了 它在不列颠哥伦比亚省最知名的自然景点中占据一席之地。
 
-[![](https://yean.img.goodnightan.com/news/86cf733c3ff3ecb0cb80d879f50ae3633c137c325d385e4e598ddf6a51a564dd.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOnGC_UighoWvxRdE84JCLuchDeij12jeHRQU3dA0_zNHdDUZ6lwaVgoE5IUI8dBMMpgrF-2hNmfejXPrviqogrsjQ7bVfr6jkCrzIx8Qu0tVP4f8JlyehfjYVUJnqLy6oYKVQ9AM8lZRC7HF_jZ7GVaoqQHP_Z5w9HmsNIOuVLZtyNfOxIDWFU9G_5biQ/s1920/02.jpg)
+[![](https://yean.img.goodnightan.com/news/75680fd944d6d3697aa5684bb371c89bca4dc8634f85d08900221b458d496312.jpg)](https://yean.img.goodnightan.com/news/10804407f23a4b4bea0ebc4ba31674526010ef981ed3cb93bf5939d2cd8d20ce.jpg)
 
-[![](https://yean.img.goodnightan.com/news/ff5bac7f65878e08f5ca2476c4f4e330c6b04584b225f1626988144d6e4a96e7.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-mE9WEyBTkwpgbsyLhIaCYUmQEBN5s8SD02RVrW_GdG8u6m5Iad3hFFWhgoeSBru-71q6-mvTxEm39qw_I1DCQrWZME_ioGWCVF2JYFD7TbaGGIWUQ1DHGMC8rRIWw6oBBoygD36jm4kfRpJZRcYTMAzOtZaY96hfeTbYiCY9GyYbHvFOjBTZcM15Ns8J/s1920/03.jpg)
+[![](https://yean.img.goodnightan.com/news/be79930d546731f4f4c3e3e5caddd0d199d09d0bae44a168ea3fbf6cff7a261f.jpg)](https://yean.img.goodnightan.com/news/1dfb8ad0930f385f904db503b4c6fc8f645260cf477b45dc63e5a8659f3845a9.jpg)
 
-[![](https://yean.img.goodnightan.com/news/de277c6644e94ee37b1439f7ce66eaaf33547a817333a60174038708907ca522.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifF4dpbRAK8tWHUmoLw-0vOMlu5XqNIBJ15IYvFRCve1RWQ-mwdcTuehvsF8-gjedC72WnEaYvQFKIzldC9ludp22rGeu6eNNDH7JXqSMZVl0rmV3vrPYgeeDyNWpZffasnXHnkuuRtwiuVOzhp_M39nhzc0zFaF0JnZIE7AuMuQI5_iTD8EEUFTAfvcCz/s1920/04.jpg)
+[![](https://yean.img.goodnightan.com/news/355c6db172fd08b98b2ad5520a14aeeee8fdbca213f682abb530fe547f7b6a72.jpg)](https://yean.img.goodnightan.com/news/9f6555da8f1c11124986eb521a0917887496263a4922f2b03501f52d56945db0.jpg)
 
 这里的一大亮点是地狱之门吊桥，它为游客提供了独特的视角，可以俯瞰脚下奔流不息的激流。附近还有地狱之门空中缆车，它将乘客运送过峡谷，并沿途呈现周边壮丽的景观。这两处地标都已融入我们对这一……的再现之中。 标志性地点。
 
-[![](https://yean.img.goodnightan.com/news/846b8c324aed6b5562cf2b6e5bc2f047132ffa7addb416045f588cbfc4019449.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM6Qiw19aoevRSQtb3aAz-oFqG_0KbiyqCR5QjMkm0Vm2sZR91IPiiKWfRxUReJqEKYICD5B9Kvgk3kbRaD9nR_r90-3nnJ3r-fcxbeUHUy36hsMhxOEmCvv2_EwCWBGbWYDLoVDc6AsU0SIOteGCcXhzyH8k-GuAUePV3Hp6vjFIkjRCmWfg8pHgtjKsC/s1920/05.jpg)
+[![](https://yean.img.goodnightan.com/news/93f6a467d7fbecc5037dee8e2aba43fae8b669d69794d62cf25cf014fcdfe273.jpg)](https://yean.img.goodnightan.com/news/1881f0bceebf5e5cf2165bfa4b4d50836461a15da14325f651a2c6a8c30f6002.jpg)
 
-[![](https://yean.img.goodnightan.com/news/aedd1c4e48ba8177db5cd0ee78ca78ccbcdd89b4b27d3685d796376c98bea7df.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr1aTXWXsiKi0G0ho9MElZ20M_OmpdHUx8omdvaYP8CttboeiQlRlu-zBW5Vha5VlbkU2W-kTdURbbcFYSQIu9hosRekOq2TzuEMRfdQWn80z6HkU_4wcttoshuTFLfllry05z8F-q1ap8oh4xWt8LkpF23Y4JG8Poz48SWxDHbdhs-dSf_x133e_kxjO3/s1920/06.jpg)
+[![](https://yean.img.goodnightan.com/news/322dc82cb0225d97ed53e1135eaa276a33fd78a5abbaad75f84fc8b346d7a25e.jpg)](https://yean.img.goodnightan.com/news/5dae24f364613071c03cf62c8402727649b203239bfb46aa4f01cee395c81924.jpg)
 
 当然，如果没有横加公路，地狱之门就不算完整。这条公路穿过不列颠哥伦比亚省风景如画的这一带。沿着这条重要路线行驶的司机将有机会体验该地区崎岖的自然环境，并沿途欣赏令人惊叹的美景。我们还设置了一个专门的观景点，让玩家有机会停下来欣赏全景，感受这片土地的壮丽与秀美。 非凡之地。
 
-[![](https://yean.img.goodnightan.com/news/b1c83dea767cec36bf622ac6b3044a4ef7df350624f7daac5d767bba52c6989b.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzNAV5qJ1gL2iz2JdOFoLEvnenazsK23-jKYHlkCD4fo14NDWaDQtBLZ1Ww9HRh4xo0uraMHQY8-CQPBZXmQcXsjG5nZyRiRss-dvoG2gt0EC6icG-TfQezG76LmyxTnM23UVxcOrOTbxQoiD6X2HLHzHUXrCDmfA4yzoiDJ-A9GJxCTO4jM5aUo-kM67C/s1920/07.jpg)
+[![](https://yean.img.goodnightan.com/news/3f62e0aae3c3dd692fe6cecb55b34f3a4a6df5471f060892c4e9a3b33e08281d.jpg)](https://yean.img.goodnightan.com/news/115a1c8cfd113d7b2aef6fa3e687a82e723d397a6a985afc3aac16ad5b1f8399.jpg)
 
-[![](https://yean.img.goodnightan.com/news/45812970817efbb478eacfc6caab2512a4e284623df40dcc04bee17e002876a1.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPuIDBaPy7ykP_qyvY8qUwc4bPxNH_Tjvvh0F4k6wehSq6S6fjb0m2I-L5YW0G_u8uURPru_lzJkeetIOyXZrtUmcAbtxnNwg53Qk1qspNs4EQT5PO8ZyelOlUHImW4uN1u-4HNtg2V_TdaagTsnoSTMl2WNGFxASDMIFeF7oP8LOE4haQO7ANyl8sTIL4/s1920/08.jpg)
+[![](https://yean.img.goodnightan.com/news/1af8f82f531b8cd6c7d24005a744b5bd83fd19559ec4be134489e53293a5ddfc.jpg)](https://yean.img.goodnightan.com/news/ffd3285f3f93c1151db0d5395b500ad4ef4310e2e6d0eff8d1dca5808e01576d.jpg)
 
 当您踏上不列颠哥伦比亚省的道路时，我们希望您能享受探索地狱之门的过程。如果您正为能在加拿大驾车而兴奋不已，请记得[将不列颠哥伦比亚省添加到您的 Steam 愿望单](https://store.steampowered.com/app/4057480/American_Truck_Simulator__British_Columbia/#game_area_purchase)。
 

@@ -3,38 +3,38 @@ title: "1.62 更新：改进的材料系统"
 pubDate: "2026-10-09T15:00:00.000Z"
 draft: false
 description: "改进后的材料系统正在逐步应用于我们的卡车产品线！随着《欧洲卡车模拟2》和《美国卡车模拟》即将推出的1.62版本更新，另外两款卡车也将受益于此次升级，为……带来进一步的视觉优化。"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF4xy_06mqTN9WM_7XaJ9eFQnXnHFINP35uK6WXlTLk4J0yJSMshyphenhyphenng3fQBh7ShUvCOYXm9YqtmUqG6ulwDMz8YGtU2uYtgUQCAaRFxdZyN5Qpn5ryI4MDvdbjb9o9S_fZwrsx9euxgqieoOdXMwLZFnfEuAwPEWDl3rCGold_y1I6Q4caGRDOO978ofw/s72-w640-h360-c/01.jpg"
+image: "https://yean.img.goodnightan.com/news/16cc6eede4ebb1107bc3e342def5ce049adaf08f2ee12b7fcca587780f0b7dd2.jpg"
 slugId: "1-62-update-improved-material-system-d8f30858f354"
 category: "SCS Software"
 ---
 
 改进材质系统正在逐步应用于我们的卡车产品线！随着即将推出的 [《欧洲卡车模拟2》](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/) 和 [《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 的 1.62 版本更新，另外两款卡车也将受益于此次升级，其内饰将得到进一步的视觉优化。
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF4xy_06mqTN9WM_7XaJ9eFQnXnHFINP35uK6WXlTLk4J0yJSMshyphenhyphenng3fQBh7ShUvCOYXm9YqtmUqG6ulwDMz8YGtU2uYtgUQCAaRFxdZyN5Qpn5ryI4MDvdbjb9o9S_fZwrsx9euxgqieoOdXMwLZFnfEuAwPEWDl3rCGold_y1I6Q4caGRDOO978ofw/w640-h360/01.jpg)
+[![](https://yean.img.goodnightan.com/news/c315820b3f94183fe19554f8fc17c4353f760b41210e70ccf474e708364c1c82.jpg)](https://yean.img.goodnightan.com/news/16cc6eede4ebb1107bc3e342def5ce049adaf08f2ee12b7fcca587780f0b7dd2.jpg)
 
 我们希望您一直喜欢改进材质系统以及它为卡车内饰带来的焕然一新面貌！它已经 很高兴看到大家对这些视觉升级的反应，我们要感谢大家到目前为止与我们分享的所有评论、反馈和截图。\
 
 在即将推出的 1.62 更新中，我们的车辆团队已将这一视觉改进扩展到《欧洲卡车模拟 2》中的依维柯 S-Way 驾驶室，以及《美国卡车模拟》中的全新沃尔沃 VNL。 模拟器！\
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgk8_cQ_SA7JrCMC0vQENGlcgjotknxQSwb9xzi_wnbdmuSvrCip-opaBQWxCGJu2VX63euvnUFsKoARPEd7iDprMNpR7_iwDw86hzFIrgkUWHiXfLWVjXNKnTL5TNsh4y4YmjsLCCj4THCe1wkSiOxkE5UDmsV-BuPIwI5lVo_yt5ULs66PTp3J34aRTE/s320/08.jpg)
+[![](https://yean.img.goodnightan.com/news/9c3ca6af69dac6fb0bd974fbb930ec431f3d16c37ec21d2bc77a68b10401cdfb.jpg)](https://yean.img.goodnightan.com/news/f8cb5b410095a4dde03a5e158f2e74e0e52a44ca7073a3479a2bb103ca0d9c29.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzAz2_LLqUs6MugOVdDYy3e40lUQfL0Sgwi0RnSxppg8OZinX3FE5pPOJP7Tzuv347Qae4tTrwnwkmTma5r-JaB52MqujIJLJZskp1cBiPyv3tIxq28v9dtM8Jt00asB0S-jm6K-vsQTwB_rvGatAZWGn13v130Crd1bLiZ2kOqJymKrfTsb4ZjG7zJks/s320/07.jpg)
+[![](https://yean.img.goodnightan.com/news/5ec567333b6a73f4d56dec1e6e310cfa8b6a947e080be2ca9293a6f13ae2e46a.jpg)](https://yean.img.goodnightan.com/news/659103fc035689c5aa4ba82c1c74e9a0cfc43b8f89b73d2893543503cf45fff3.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiYSSDaqUKmLDZuy3XXd7wAbQPqkweqnjVom1lJHN8nhhPB2ukg7GthFMmevKi-UbDNsD6Y8xdgMjiWjWrt47mwzGwwpH98P7Ckgy2QaqIDIds5ZV9NGcUX20yLjIZ_gvtzqfkgkdHTh2OFBrGSW2USnjV98sS6E1Ay9S0JsDM1wouZmDOPPd9SZO1p-s/s320/03.jpg)
+[![](https://yean.img.goodnightan.com/news/3e09fb1b72dbbaf75163f0ad1cbe9fbf4f4cbebe46827b878517107248f4c759.jpg)](https://yean.img.goodnightan.com/news/9a4fb81128062c567ba62b050ec42a35d2ab32c33e48ae42e1fa148d00471d9b.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_tku-vIhctVoa-q71P1x8oLwtXkAmHsCGgKT7ZuRiKU9S-UqsbQnVZpOgcS3Aajj1ztLw5_3gfbpYWWt1uep5kb0HCoVRprckxXwYlieS0iftYDqeTYoffqTCZ_fof1KPXGB5Pdokt6qjSeygRZdROb6VlagpmKahPS6u7Ui1tYRgcbgdc7zWIi4X_HA/s320/02.jpg)
+[![](https://yean.img.goodnightan.com/news/c26a0387ac0ee555432adddd8c136946ad2b2be179d9aa968314657c90ad4079.jpg)](https://yean.img.goodnightan.com/news/5808c7b12ceb55f4237ec5e7569600d70f9952acece309c498f523d4cbcefae8.jpg)
 
 改进后的材料系统显著提升了车辆内饰的照明效果和视觉质量，尤其关注不同内饰材料对光线的反应。这使得座舱环境更加细致、清晰且赏心悦目。它还使得……之间的差异更加明显。 皮革、织物、塑料和金属等材料即使在低光照条件下也显得更加清晰。\
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJSvEDJvO4wLAUNTLWCpDquPgoY7OpLaeLAY8YCGlXYdvE1nFYwS-FYYCpVHIyAIF9q-HHhQKIBPXxR4ZZPcBkWWqw3I3NqgAGLaayJ4W36UgonScJKfRW1gGWS9RVocfda_UpHSOAqbztuVQP1D4w4BkOw4Oo9NpwjzLbMD0MjygpZ3N16Fz333JngPo/s320/10.jpg)
+[![](https://yean.img.goodnightan.com/news/c49cb9a7233494ffd04edd01308fdf220a7988abe1406c504986c6264f71adc1.jpg)](https://yean.img.goodnightan.com/news/948cf8fed85bcf7cdf51ad2f8bb62d1f448da16fb6c01a4a539d95ebff624249.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIiOqYls2dp2zpeIFF-OJuoEN3HIhMqXfgWM1sfDt3e3ZI_2GeFfWdDyCAIg5V2-5l_Ep6ZYKmoCIJGO1jtdgPNUlBmDUMzeVHUZdENXYhnJcszaHP3vO3_rVwtWB_xixsLhKkjzBoBtDsaV19CXJlGwcHlC3R1Xnb6YRkRQ314AVaoC9Q_O5SwwwLpyU/s320/09.jpg)
+[![](https://yean.img.goodnightan.com/news/c080961b2ae9ba30869a00374956b2ffd1a42bef7b438dc744da2f8ac9c2d2d6.jpg)](https://yean.img.goodnightan.com/news/533dca60e5f00c82c2bab31e224901b6df2cb255b69bb959e7c44fc80da7b7f4.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWF-td32KIGxX6wmfc8_orDs9v-ILkiZIGcrUGju-v9ewVeaq9VdSdJT0d9d2SDEs3At0F-WPKjtxOoXK4hqTUsAAVRwvR0jMHYX6UvSrFJfat1QQLlVMAVaDPpRZIjM6N6-9ly61CqFz-GY2m3nF-232lqdpqnov8plWIPUT4z7oHptwF5OY6TVuCSpY/s320/06.jpg)
+[![](https://yean.img.goodnightan.com/news/ce8efb3b926f4dbed856ade949c82cf742ec5a0f7b3abfbf578ba001423c6581.jpg)](https://yean.img.goodnightan.com/news/e6f539f40efdb41d721c06b4f576803c741c5ac120087034b524c6788185937c.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYQAfCeth9gjBPuC_JMB195PId0Un3hCyV8Nh3VMtbkXYHwf4br9gJBXpDQs5RqX6zCVe4cDKiQTBKcFj7xgOg1P8N9646BWtP4cIYQ60soY8U-rV9vZcyq6LLLjqVfuQu76tmKnl1h5tOAPJMgYzG-5zjqyshZFCmI1eqpqJ_07yvWlvOjZaei_8wUsI/s320/05.jpg)
+[![](https://yean.img.goodnightan.com/news/8e7923a202c9a30eda80d7bb347b11f1a6ba286731d014b8ecd444382681c164.jpg)](https://yean.img.goodnightan.com/news/fc2ef1970e332ac8702a4605aab3733b171d713e26a187318fedca1406c35076.jpg)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAbgXAmZBBqmFrdAP_sRW5HmTqkXVtew40spIlU5xbq0XUW4QQGFycX2fh4v0X005S00Xg02iqoObDpCZydq2hcyCQMGIAwT4RSkHEZV0LUtkPoNIkH7EW84byZ6XdrU8Fmnqy-iCj1oOMg_jcFBTlQ8DZ2tsabteZm8xHMy-J9E7Rek8Wk6jQ6kwOZk/s320/04.jpg)
+[![](https://yean.img.goodnightan.com/news/643846dfcdf4a3ce4b55e15c9392d677db33a609ceb673035b8d6a3510f84d69.jpg)](https://yean.img.goodnightan.com/news/0e0630123693c3aa4f79e573fe00cffe13d4cc2e9db90f94096dcf55aa93f301.jpg)
 
 正如我们所承诺的，我们正在逐步将该功能引入更多卡车，让您可以在更广泛的车型中享受精美的驾驶室内饰。如果您希望 如需进一步了解在新款车辆上实施此功能的具体流程，请务必查看我们的 [“引擎揭秘”博客](https://blog.scssoft.com/2026/07/under-hood-improved-material-system.html)，我们在其中采访了负责改进材料系统的同事。\
 
