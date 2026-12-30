@@ -204,7 +204,7 @@ const t = i18nit(currentLang);
   // 基准比例：打开 / 切图 / 双击复位 /「默认比例」按钮都回到它
   const baseScale = () => (isMobileViewport() ? 1 : DESKTOP_BASE_SCALE)
 
-  interface LbItem { src: string; alt: string; caption: string }
+  interface LbItem { src: string; full?: string; alt: string; caption: string }
 
   // 正文里可放大的图片（链接内图片除外）：按页面缓存一次，换页时失效
   let imagesCache: HTMLImageElement[] | null = null
@@ -226,6 +226,7 @@ const t = i18nit(currentLang);
     const figure = img.closest('figure')
     return {
       src: img.currentSrc || img.getAttribute('src') || '',
+      full: img.dataset.full,
       alt: img.getAttribute('alt') || '',
       // 拼图（image-collage）不输出 figcaption，图注改从图片自己的 title 上取
       caption:
@@ -431,6 +432,14 @@ const t = i18nit(currentLang);
       img.style.opacity = '0'
       img.src = item.src
       img.alt = item.alt
+      if (item.full && item.full !== item.src) {
+        const seq = transitionSeq
+        const full = new Image()
+        full.onload = () => {
+          if (open && seq === transitionSeq) img.src = full.src
+        }
+        full.src = item.full
+      }
       counter.textContent = `${index + 1} / ${items.length}`
       caption.textContent = item.caption || item.alt || ''
       render(false)

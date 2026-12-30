@@ -1,13 +1,15 @@
 import { parseFragment } from 'parse5';
+import { isScsImage } from './scs-image.mjs';
 
 const skippedTags = new Set(['script', 'style', 'object', 'embed', 'form', 'input', 'button', 'svg', 'math', 'noscript', 'template']);
 
-export function htmlToMarkdown(html) {
+export function htmlToMarkdown(html, source) {
     if (!html || !html.trim()) return '';
-    return normalizeMarkdown(parseFragment(html).childNodes.map(renderNode).join(''));
+    return normalizeMarkdown(renderChildren(parseFragment(html), source));
 }
 
-function renderNode(node) {
+function renderNode(node, source) {
+    const children = () => renderChildren(node, source);
     if (node.nodeName === '#text') return escapeMarkdown(node.value.replace(/\s+/gu, ' '));
     if (!node.tagName || skippedTags.has(node.tagName)) return '';
 
@@ -15,29 +17,29 @@ function renderNode(node) {
         case 'p':
         case 'div':
         case 'figure':
-            return block(renderChildren(node));
+            return block(children());
         case 'h1':
         case 'h2':
         case 'h3':
         case 'h4':
         case 'h5':
         case 'h6':
-            return block(`${'#'.repeat(Number(node.tagName[1]))} ${renderChildren(node).trim()}`);
+            return block(`${'#'.repeat(Number(node.tagName[1]))} ${children().trim()}`);
         case 'br':
             return '\\\n';
         case 'hr':
             return block('---');
         case 'strong':
         case 'b':
-            return `**${renderChildren(node)}**`;
+            return `**${children()}**`;
         case 'em':
         case 'i':
-            return `*${renderChildren(node)}*`;
+            return `*${children()}*`;
         case 'u':
         case 's':
-            return renderChildren(node);
+            return children();
         case 'a':
-            return renderLink(node);
+            return renderLink(node, source);
         case 'img':
             return renderImage(node);
         case 'iframe': {
@@ -52,21 +54,21 @@ function renderNode(node) {
         case 'pre':
             return block(codeBlock(textContent(node)));
         case 'blockquote':
-            return block(renderChildren(node).trim().split('\n').map((line) => `> ${line}`).join('\n'));
+            return block(children().trim().split('\n').map((line) => `> ${line}`).join('\n'));
         case 'ul':
         case 'ol':
-            return block(renderList(node).trim());
+            return block(renderList(node, source).trim());
         case 'table':
-            return block(renderTable(node));
+            return block(renderTable(node, source));
         case 'figcaption':
-            return block(`*${renderChildren(node).trim()}*`);
+            return block(`*${children().trim()}*`);
         default:
-            return renderChildren(node);
+            return children();
     }
 }
 
-function renderChildren(node) {
-    return (node.childNodes || []).map(renderNode).join('');
+function renderChildren(node, source) {
+    return (node.childNodes || []).map((child) => renderNode(child, source)).join('');
 }
 
 function block(value) {
@@ -74,15 +76,18 @@ function block(value) {
     return trimmed ? `\n\n${trimmed}\n\n` : '';
 }
 
-function renderLink(node) {
+function renderLink(node, source) {
     const content = (node.childNodes || []).filter((child) => child.nodeName !== '#text' || child.value.trim());
-    if (content.length === 1 && content[0].tagName === 'img') return renderNode(content[0]);
     const href = safeURL(attribute(node, 'href'));
+    if (content.length === 1 && content[0].tagName === 'img') {
+        const image = renderImage(content[0]);
+        return image && source === 'scs' && isScsImage(href) ? `[${image}](${destination(href, '')})` : image;
+    }
     if (standalone(node)) {
         const directive = newsCardDirective(href);
         if (directive) return directive;
     }
-    const label = renderChildren(node).trim();
+    const label = renderChildren(node, source).trim();
     if (!href || !label) return label;
     return `[${label}](${destination(href, attribute(node, 'title'))})`;
 }
@@ -131,14 +136,14 @@ function codeFence(value, minimum) {
     return fence;
 }
 
-function renderList(node) {
+function renderList(node, source) {
     let output = '';
     let index = 0;
     for (const child of node.childNodes || []) {
         if (child.tagName !== 'li') continue;
         index++;
         const prefix = node.tagName === 'ol' ? `${index}. ` : '- ';
-        const lines = renderChildren(child).trim().split('\n');
+        const lines = renderChildren(child, source).trim().split('\n');
         output += prefix + lines[0];
         for (const line of lines.slice(1)) output += `\n${line ? ' '.repeat(prefix.length) + line : ''}`;
         output += '\n';
@@ -146,13 +151,13 @@ function renderList(node) {
     return output;
 }
 
-function renderTable(node) {
+function renderTable(node, source) {
     const rows = [];
     const collect = (current) => {
         if (current.tagName === 'tr') {
             const row = (current.childNodes || [])
                 .filter((cell) => cell.tagName === 'th' || cell.tagName === 'td')
-                .map((cell) => renderChildren(cell).trim());
+                .map((cell) => renderChildren(cell, source).trim());
             if (row.length) rows.push(row);
             return;
         }

@@ -2,6 +2,10 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { htmlToMarkdown } from './html-to-markdown.mjs';
+import { isScsImage } from './scs-image.mjs';
+
+// 只识别本站生成的图片语法，兼容少数旧译文中的转义右括号。
+const newsImage = /(?<open>\[)?(?<label>!\[(?:\\.|[^\]\\\r\n])*\]\()(?<preview>https?:\/\/[^\s()]+)(?<end>(?: "(?:\\.|[^"\\\r\n])*")?\))(?:\\?\]\((?<full>https?:\/\/[^\s()]+)\))?/g;
 
 const TRANSLATION_REVISION = 'zh-cn-v1';
 // 大量连续语法占位符的长分段会触发上游 502。
@@ -14,9 +18,13 @@ const apiBase = baseUrl.endsWith('/api/v1') ? baseUrl : `${baseUrl}/api/v1`;
 const headers = { Accept: 'application/json' };
 if (process.env.TMP_API_KEY) headers['X-API-Key'] = process.env.TMP_API_KEY;
 
-const payload = await getAPI('/news/list');
-if (payload.code !== 200 || !Array.isArray(payload.data)) {
-    throw new Error(`资讯接口响应无效：${payload.msg || '缺少 data 数组'}`);
+const items = [];
+for (const source of ['scs', 'truckersmp']) {
+    const payload = await getAPI(`/news/list?source=${source}&limit=100`);
+    if (payload.code !== 200 || !Array.isArray(payload.data)) {
+        throw new Error(`资讯接口响应无效：${payload.msg || '缺少 data 数组'}`);
+    }
+    items.push(...payload.data.slice(0, 100));
 }
 
 const blogDir = path.resolve('src/content/blog');
@@ -30,7 +38,6 @@ try {
 }
 let changed = 0;
 let translated = 0;
-const items = payload.data.slice(0, 100);
 for (const [index, item] of items.entries()) {
     validateNews(item);
     const sourceHash = hashNews(item);
@@ -42,26 +49,76 @@ for (const [index, item] of items.entries()) {
     } catch (error) {
         if (error.code !== 'ENOENT') throw error;
     }
-    if (previous && state[item.id] === sourceHash) continue;
+    const cached = state[item.id];
+    const scs = item.id.startsWith('scs:') && item.sourceName === 'SCS Software';
+    if (previous && (scs ? cached?.sourceHash : cached) === sourceHash) continue;
 
-    console.log(`正在翻译 ${index + 1}/${items.length}：${item.title}`);
-    const localized = {
-        ...item,
-        title: await translateText(item.title),
-        description: await translateText(item.description),
-        content: await translateMarkdown(htmlToMarkdown(item.content)),
-    };
-    const markdown = renderMarkdown(localized);
+    const content = htmlToMarkdown(item.content, scs ? 'scs' : 'truckersmp');
+    const textHash = scs && hashNews({ ...item, content: content.replace(newsImage, '$<label>$<end>'), image: '' });
+    let markdown;
+    const legacy = scs && validHash(cached);
+    const known = scs && validHash(cached?.sourceHash) && validHash(cached?.textHash);
+    if (previous && scs && (!known || cached.textHash === textHash)) {
+        if (legacy || known) markdown = refreshImages(previous, item, content, legacy && cached !== sourceHash);
+        if (!markdown) {
+            console.warn(`图片无法安全匹配，保留原文章和同步状态：${item.slug}`);
+            continue;
+        }
+    } else {
+        console.log(`正在翻译 ${index + 1}/${items.length}：${item.title}`);
+        markdown = renderMarkdown({
+            ...item,
+            title: await translateText(item.title),
+            description: await translateText(item.description),
+            content: await translateMarkdown(content, scs),
+        });
+        translated++;
+    }
     await mkdir(articleDir, { recursive: true });
     if (previous !== markdown) {
         await writeFile(filePath, markdown, 'utf8');
         changed++;
     }
-    state[item.id] = sourceHash;
+    state[item.id] = scs ? { sourceHash, textHash } : sourceHash;
     await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
-    translated++;
 }
-console.log(`资讯同步完成：接口返回 ${payload.data.length} 篇，翻译 ${translated} 篇，新增或更新 ${changed} 篇`);
+console.log(`资讯同步完成：接口返回 ${items.length} 篇，翻译 ${translated} 篇，新增或更新 ${changed} 篇`);
+
+function articleImages(markdown) {
+    if (/`|^~~~|\\!\[|<img\b/m.test(markdown)) return;
+    const images = Array.from(markdown.matchAll(newsImage), (match) => match.groups);
+    if (images.length !== markdown.split('![').length - 1) return;
+    for (const { open, preview, full } of images) {
+        if (!!open !== !!full || !isScsImage(preview) || (full && !isScsImage(full))) return;
+    }
+    return images;
+}
+
+function validHash(value) {
+    return typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
+}
+
+function refreshImages(previous, item, content, requireOriginal) {
+    const header = previous.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n/)?.[0];
+    const fields = header?.split(/\r?\n/);
+    if (!fields?.includes(`slugId: ${JSON.stringify(item.slug)}`) || !fields.includes('category: "SCS Software"')) return;
+    if (!previous.trimEnd().endsWith(`[查看 SCS Software 原文](${item.link})`)) return;
+    const body = previous.slice(header.length);
+    const old = articleImages(body);
+    const images = articleImages(content);
+    if (!old || !images || old.length !== images.length) return;
+    if (requireOriginal && !images.some((image) => image.full)) return;
+    let index = 0;
+    const updated = body.replace(newsImage, () => {
+        const { label, end, full: original } = old[index];
+        const { preview, full } = images[index++];
+        const image = `${label}${preview}${end}`;
+        return full || original ? `[${image}](${full || original})` : image;
+    });
+    const cover = item.image && isScsImage(item.image)
+        ? header.replace(/^image: ".*"$/m, () => `image: ${JSON.stringify(item.image)}`) : header;
+    return cover + updated;
+}
 
 async function getAPI(pathname, text) {
     const query = text === undefined ? '' : `?text=${encodeURIComponent(text)}`;
@@ -99,19 +156,24 @@ async function translateText(text) {
     return leading + payload.data.trim() + trailing;
 }
 
-async function translateMarkdown(markdown) {
+async function translateMarkdown(markdown, scs) {
     if (!markdown || !markdown.trim()) return '';
     const tokens = [];
     const protect = (token) => `[[[${tokens.push(token) - 1}]]]`;
-    const template = markdown
+    const codeProtected = markdown
         .replace(/(`{3,})[\s\S]*?\1/g, protect)
-        .replace(/`[^`\r\n]+`/g, protect)
+        .replace(/`[^`\r\n]+`/g, protect);
+    const template = (scs ? codeProtected.replace(newsImage, protect) : codeProtected)
         .replace(/::(?:youtube\{id="[A-Za-z0-9_-]{11}"\}|steam\{appid="\d+"\})/g, protect)
         .replace(/(?<=\]\()\s*(?:<[^>\r\n]+>|https?:\/\/[^\s)]+)(?:\s+"[^"\r\n]*")?\s*(?=\))/g, protect)
         .replace(/<[^>]+>/g, protect);
     const output = [];
     for (const { text, separator } of splitTranslationChunks(template, TRANSLATION_CHUNK_BYTES)) {
         const chunk = text;
+        if (scs && !chunk.replace(/\[\[\[\d+\]\]\]/g, '').trim()) {
+            output.push(chunk.replace(/\[\[\[(\d+)\]\]\]/g, (_, id) => tokens[id]) + separator);
+            continue;
+        }
         let localized = await translateText(chunk);
         const markers = chunk.match(/\[\[\[\d+\]\]\]/g) || [];
         const markersValid = markers.every((marker) => localized.split(marker).length === 2);
