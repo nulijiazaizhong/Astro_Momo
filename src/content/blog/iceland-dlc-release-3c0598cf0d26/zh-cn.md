@@ -18,7 +18,7 @@ category: "SCS Software"
 
 我们非常欢迎您来到冰岛！从雷克雅未克繁华的街道到偏远的 在这座迷人岛屿的各个角落，沿途都有许多值得一看和体验的地方。无论您是沿着著名的环岛公路前行，经过高耸的瀑布，还是穿行于火山地貌的蜿蜒道路上，每一次旅程都会带来全新的发现。
 
-[![](https://yean.img.goodnightan.com/news/dec402003f8765a2e15c267e8a1adf3fa916d461ffdc046af7130abf4fe4c946.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1jE9Nh0p8qxqc7jIIKEhnf-jwaJAOb25Ii5ss9PVBflDDh_naObMXyS6bDpZOaINHiPu47oSs9OijPUI-JPbf2pktJq_r9a1k0c46Y4RCtkqYKx0ql2vY12bdx4tIybqNt6zrls2cAid9nBGnrIyBmceSpng5k1mbEuJZJ5y0zipfm5uMQ4f97xCThRLj/s3429/Iceland_blog_map_small.jpg)
+[![](https://yean.img.goodnightan.com/news/f62aefe730c64b68d7e9311ec48f725d7d521f28921186babd72d5163e490921.jpg)](https://yean.img.goodnightan.com/news/3225f0ab632917265b6db4ead0e1a5ce1db592bf5674b68423c569cb0d5a2905.jpg)
 
 那么，准备好探索这片冰与火之地吧！但在这张全新的地图扩展中，您究竟能期待些什么呢？
 
@@ -32,25 +32,25 @@ category: "SCS Software"
 - 体验地图扩展，每走一公里都让您更接近这片“冰与火之国”的原始之美。
 - 享受准确反映冰岛真实世界的光照时长。 时间。
 
-[![](https://yean.img.goodnightan.com/news/1ad410ed4dd488ba5ea09f3ccb6812f182e7943884c8c79a92e6f6766f7f7ad8.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAPDNWV3I4-xWOAwk_jgI7Mo-6NgEm_K3mEpuhEL5H9KGA-IElerNvG-W2UJK15wjHlrNeYfb1clfySDxT_BX0n3HFiQ86mSeR4MqXbSgwmeCWBfGLGAUJfGzgjdJeFlu_IzuEVX3CbCEYaN21uSz2SOQVyhEHGnehDLRtWepfU25Vcfo52bpllo8zhm1J/s1920/001.jpg)
+[![](https://yean.img.goodnightan.com/news/fa6deb34d87fe0faf758e31d748343762784e123eb815f82f522b9a6a97cb2c1.jpg)](https://yean.img.goodnightan.com/news/ebff6cad6afec187ef28c6e7f09e16d2d802b9560d8ce74aecf5342b38cc3d2d.jpg)
 
-[![](https://yean.img.goodnightan.com/news/64a22b9edf7ddecf9182eb233bee083547319a42bcc9ed6cdd36ce60518ffea8.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqXdW12W8knts245-_SEZy1xVz3dn1TyaV7V6zbl_d4RfqrEGNpxQaV8EVxMm_t9xu7fQHZrjwxpXau0Y8gOoYG8R9oqqGi7S-_H8FVj29Xn8ke138RHSSzgRys3BYZ1ejmnOkJqXVfHz_QczkxbIArBGhbO-CQc4FMDMAQpUHWrBfS9gq0M6OuE1YZ33X/s1920/002.jpg)
+[![](https://yean.img.goodnightan.com/news/e27c2f3bfb769d2e9c36e72817630513c546be6cc916f7da8fd0fea1762e1d79.jpg)](https://yean.img.goodnightan.com/news/8c2736ed8489c4f2746067396b43f98cf093af1b0ccd99e72a9687c1f26746cf.jpg)
 
-[![](https://yean.img.goodnightan.com/news/4951b09a65323f75ced5189dc30f53e093a4ebebf3358edc65911e0f15c17ad7.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHcKvdpJh_7Qpr3v4XufoBwDvGcgIEDLOMwoB-Qu7ywov1COpC9JKqMN7vXfjgcoB7AE_V5yXadHayV9ofCIcLlEA0zWv3Nj8WgljmZZPNezqAHfMYTrD3ReIiVqI9D2Jyr76uP1aAaHfiJKm44lFWiQ0msqFQnaeZNboVKnC1jy6bN7EjNXo3hCr3Z5PF/s1920/003.jpg)
+[![](https://yean.img.goodnightan.com/news/93d3497947a2ab606618023918918411cd519ad4fc037ee2f567cdb981eadfa3.jpg)](https://yean.img.goodnightan.com/news/a432a35ad477f0b8bfeb70087c93daac5f37e633a30de158d48407978106d2d4.jpg)
 
-[![](https://yean.img.goodnightan.com/news/ed0839c70b147a6a2d58cd82fd1d0faed2575b78f6b527a00ddc001d6df0c49e.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjU2vtgMKKpA84ha9ss9BvjBblz0gCmkJcKpbuoOsB02MoCeTGdDhjvzFR8DstALEbv3nFyD3rYW7VK6nrs5uupXE7C_WdCcAzlGgKujORNLIl0ltMoBCpWG_aivkkR1di3Q6fHFKq0IsLUSDTrte0XuVZgvWtgXBjkXF3JnuVzrmGOi34peGtT0TFDvcGR/s1920/004.jpg)
+[![](https://yean.img.goodnightan.com/news/3546b89f95709a6f1f9cdd483c5be81ec75ee96520ac694cdc60245817da7902.jpg)](https://yean.img.goodnightan.com/news/f9228c08f05cebf4a4c975c1df0f211b1d20d0dbd842c9d092e3a1252251b241.jpg)
 
-[![](https://yean.img.goodnightan.com/news/a8fc705e704a2cf759e8ccf3a483a49ca861e2558fdca2b6f440530f945b7a6b.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs1e16It_IxRqvwHQBbwkqeJqioYNsX_P-Mh2EnwF0cBTSqtpt8Dsgi0LxwBkxDjKzNs_xtmRK-Vs007m8p4EchLgjEMcD-4OIQm2jEO2sYA9mB4Xx2ZjQz9skXLUitYnBDaS7akGxL5iOQci2EFH_SJE4Tac5NBo3w5L0xqLzy17jFRmqPrwl9KE4NNOY/s1920/005.jpg)
+[![](https://yean.img.goodnightan.com/news/ee3e1ed8ece36541b5b3c3d9fec34092ae7dca4f70185bc56faf11c1320f9fe9.jpg)](https://yean.img.goodnightan.com/news/8fe9b3c05ca821ea9800005727f505c5ea97a4c2354b2a80c179ae3a4ff43d46.jpg)
 
-[![](https://yean.img.goodnightan.com/news/309bab0654d7c45add64b4de2c0046f45bbb3a06f41d4e5798c978c1a7ee2a68.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgk3neIlK1xxmBbvQPlHv5ieW0iSozY0che7xL-yznCf4SNlh7EGM05YF1-eyGpm9pp4g8_BMwwYqncue3BkVkaEr0inknNoUeoiltbOG32RwCY8p8QRyVbFpaGtQVVo7pTzs1g6UCHbx_6ut3Ppq9l_jKbka7pX4uGaQg21HnH69qCHzppdf2GBsjAUU5D/s1920/006.jpg)
+[![](https://yean.img.goodnightan.com/news/8d084212d957f091f5681735ca2489f238c00633a9d6143010ddc4781dacb353.jpg)](https://yean.img.goodnightan.com/news/aabea394a62033251d3a6575accf7bac603bdf6e10c649b880837b679d0cc80b.jpg)
 
-[![](https://yean.img.goodnightan.com/news/b27c81c21d6f99e96412076ba8871978717a81d20baec45fdef24aa678468dc4.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8P6nrdgPaOu4xTqnmAuOTdR36HWH8oTCLdPG27lycVe4-EozzeGOo-q-92htW6k-48oDKdZH53P1syUATkjKUUReILDxliCJsGt9FznoDt750qTXCuAmNbep0c_BCDCP4fGULJUurExBgIq5lrGV2NMH_sLlQAIyTZfYbElLEaDjYeaIX0j11e4OHh4L1/s1920/007.jpg)
+[![](https://yean.img.goodnightan.com/news/271d8b2878031f3c41019630b5eb4e88260f602a92869962b2ee78c1ab585cd4.jpg)](https://yean.img.goodnightan.com/news/67ab8ab3476b0db6470a8dc94d5c088a3e96223b55199b7ef6bf2c780098f800.jpg)
 
-[![](https://yean.img.goodnightan.com/news/922085946c5cff85fd544e9bd2794ae20068478545c73d3f81298096bc60fc09.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiODF9EthRwUbDlSu6xu6w4gcthTTUglTM18RgOXbu9XsNy_L3G9_K7o7T9zlE84fYLVg4fICFmqqxQeKoqYYzaYZJb4wgcRbX-05Hk-4E_MKmLOht_46WzBxdYL54PnejQvFbnzuVMYLpqns2GIRLJgFLjuTK0gCjCx0CsOCcnbiyALLTida7q6vRXv4b9/s1920/008.jpg)
+[![](https://yean.img.goodnightan.com/news/e15769c138d0a1f30db389b13fc8b0fe8f64fb06b76dd7f54a9e5d3aa7b1c2bb.jpg)](https://yean.img.goodnightan.com/news/8b2bdf5c20605cc8fb058daac4dde976ba13c98c4e910ce9be2a46457a69c07c.jpg)
 
-[![](https://yean.img.goodnightan.com/news/435f46e3c89bfc669c537fdde906074bcfb3cf1c3193b4fbf009c95bc8f0e2d5.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI_7jDr1HXKI9tP9s_6f-WH3h_IeYxWAOzHMDojE_TwYWWjZEhtlVnGVTwRehS50QlZgDze6ntuQs5LkmCIwbrOdyN8KV7Pb3DMQ6AdWrjn8geYkEj1TWLRcuqZxsdi1oZwU10brDx8CF7_BY-7Qf5vmjhRqhV7xRFo0S86qYHHOnJ57D0-9brjbPfDWSN/s1920/009.jpg)
+[![](https://yean.img.goodnightan.com/news/500a1ba07e203dcdb2487897c46c1be764099739abc1c6b10f743bcb0118d87a.jpg)](https://yean.img.goodnightan.com/news/c245cfd7a3d27dc10634698701da7e42863112bbe239d2f7e81af279354301c5.jpg)
 
-[![](https://yean.img.goodnightan.com/news/b0f122bb833e6700216af29493004877da61fcaa5df825a864f21a52aa37ae01.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC1yUr8osrMq7fzJj2f-bhaJbrEJ1UlTCAsd5XNk8Op77AP0vTd7OmS1mVW9zN_O5uHqapZu3gtC55ZsPevYTzP425WkLmemQgWp2tBZ1XagsOshKajoeCPYG33LHhf4Tgm_N_vqEAiLSJuWzB2IWfEK9OA06z4NLgBbe0irGJHSHiBSr6TVEC7CeZw-sa/s1920/010.jpg)
+[![](https://yean.img.goodnightan.com/news/58d76877b60d1a17a47279440ac643a390980da9a5aa14cc4c7c15bba9124a34.jpg)](https://yean.img.goodnightan.com/news/e2ea79dc661b737289782518fd0d1dd5b07cde382b0aa1f547e002f7af625137.jpg)
 
 从壮丽的海岸线到冰岛内陆令人叹为观止的风景，此次扩展内容将为您带来《欧洲卡车模拟2》中前所未有的独特旅程。请放慢脚步，欣赏沿途风光，探索我们的团队在这片非凡岛屿上精心呈现的众多细节。
 
@@ -66,15 +66,15 @@ category: "SCS Software"
 
 **个人目标**：完成前往或来自冰岛全部14个城市的送货任务的玩家，将获得一项个人“**世界卡车成就**”，以及一个“**冰与火**”ETS2卡车**涂装**Steam库存物品。
 
-[![](https://yean.img.goodnightan.com/news/26b0789bd5b914c7beb53b7e4f26fa0eace10fdf58655c18ff3a668224baf90a.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN7wfo9Qt1Oqt5ntpIMeFnYDqnSi4EGIaMFN9p-mQCCqxX69o7O6VQryvyBDjlDMJxgQCcMaXm2MNVFgHNziFrWmVv7m9zMECpz8H0B-WJE5bdydkbnBjIJMr7Yb7bi_ioMygXP4eL8R_UMzC2rynBK4xL_pjz0Jss1W41dBUUqGzvS1BhVUDML_0-K9UG/s1920/04.jpg)
+[![](https://yean.img.goodnightan.com/news/558314a6dcb9ce563c944f3f3d34410eaecbb69e1606559bfa9d090aa425bbcd.jpg)](https://yean.img.goodnightan.com/news/55500a477f74318b38584a0baa495745d6d0697d2b914b974a431e46a8feb8a1.jpg)
 
 **社区目标**：当社区达成“在前往或来自冰岛任意城市的送货任务中行驶175,000,000公里”的目标后，同时已完成个人目标的玩家将获得一个Tröll悬挂摆件Steam库存物品。 item.
 
-[![](https://yean.img.goodnightan.com/news/6714919acd2f15c2d8a2c489d36ec32085f787c60478f0bc706b7da56d95799d.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBGDjpX3IoVIEt8oHqKUZHlT1_BvpeKA7e-OmoPo1ZniEBaEit3yVQkTGgylbYfgNe5HY-cJ0TOVsoy7u1GNt38Hm72yHsQoVTfUDxWqfUmtLQ8ENGBUISTnlJQ8H7PbmvhhrIUo1qkdV-65bBd8MTJj9a9c-F2hFUhaWrTinqYwpsX7mVfNHRzxs7Aywn/s1920/06.jpg)
+[![](https://yean.img.goodnightan.com/news/5ca8670f466f1648f0cb6892891f531d174849766eee8bdc01aac5564ed80dba.jpg)](https://yean.img.goodnightan.com/news/2e4a14ab1e06ecc1552527e1275e03af4b4d3e79f8776fd13a8e51213f8ead20.jpg)
 
 而这还不是全部！那些使用**外部合同或外部市场**，**往返**帕特雷克斯菲厄屈（Patreksfjörður）并完成一项任务的玩家，将获得一个特别的**大西洋海鹦**船舱物品作为奖励。这个迷人的小纪念品以冰岛最受欢迎、最具辨识度的海鸟之一为灵感，将成为您穿越“冰与火之地”旅程的美好纪念！
 
-[![](https://yean.img.goodnightan.com/news/7d6c2f0bd5a1957ffe5f0d516de6e60e643f5ba36a9d589727372526e7e898b2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiub9Lvqf6MRhb8eLzweUeTyCFOKrfpc60GGqqTHH7h3jtezwODUnrTgQCAJH7X_NGKw9iWrWCTx6SGrXs8tIJ-j44KbDce3ZjaxAygZ0ZsjdnaMyfwo3Wt6T6xEH9VB7oFSnfkQMlznk2TuLvC9HCCAy9r2kIPRoht7y87ljT7XY6S2X5DS2u3kM8rPM1/s1920/02.jpg)
+[![](https://yean.img.goodnightan.com/news/a8a06df290e553edea0f1d1774113d294c9ee6088f0bc41141ebc06affda0d46.jpg)](https://yean.img.goodnightan.com/news/ee4a1d7d0745ea6a7b778f40e29082c048b60b7b6be76ed29747da66964f460a.jpg)
 
 您可以在我们的专属页面 [Cruising Iceland] 中找到所有规则及更多详情。 DLC 活动博客](https://blog.scssoft.com/2026/11/cruising-iceland-world-of-trucks-event.html)！
 

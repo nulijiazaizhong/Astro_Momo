@@ -10,7 +10,7 @@ category: "SCS Software"
 
 今天，我们将在最新一集的《SCS On The Road》中带您一探幕后！在本集中，我们将带您重温前往冰岛的考察之旅。在那里，我们还与沃尔沃卡车的朋友们携手合作，拍摄了一部特别的联合宣传视频预告片，展示了[《欧洲卡车模拟2》冰岛DLC。](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2_Iceland/)
 
-[![](https://yean.img.goodnightan.com/news/e408ebb8fd91ed51b3b8d7c3a6ed98d1195cc091b906fb8e5f4d3dd7c4ed3fd7.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI6vB69st7D3doi89plrZ6uduBAbZyn6-_axaR2ITElxUH5XaubJ7ULCPhyphenhyphenQbDiXLbOlJyyzo8O-SzxgkbZuhCkzpC482QlLebHZoA3Bz6DX4OmkRkbwsY2oTPJbfucPjbJFNJW4lomRbGijA5yMsD0WuLoJ6jSE-1DY6CXWqZeTngaFOZwDP9JLUUYBg/s1920/SOTR_Volvo_Iceland_DLC_BTS_THUMBNAIL.jpg)
+[![](https://yean.img.goodnightan.com/news/18071b1b9d48a982d4ee455489515ce5dd5f14b3fa8027966ac419fdd949f0f4.jpg)](https://yean.img.goodnightan.com/news/15f98b43bf2b8825f84aeac57a438f39432a5b5331fc0f308df3f1e62ba51867.jpg)
 
 \
 快来和Nemiro及制作团队一起，深入这部精彩影片的拍摄幕后。此次拍摄带领我们前往冰岛各地的多个地点，与令人印象深刻的 沃尔沃 FH16 Aero 780。不过，这次拍摄也并非一帆风顺！冰岛变幻莫测的天气带来了极具挑战性的工作条件，强风和暴雨考验着摄制组的设备。这无疑是一个令人难忘的项目！您可以在下方观看完整剧集。\

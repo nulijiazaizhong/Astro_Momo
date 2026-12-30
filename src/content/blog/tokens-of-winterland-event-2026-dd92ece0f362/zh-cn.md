@@ -14,7 +14,7 @@ category: "SCS Software"
 
 因此，我们诚邀我们的 \#**最棒社区** 明天——**12月15日星期二**——重返冬季仙境，参加我们最新的 [World of Trucks](https://worldoftrucks.com/en/) 活动——“冬季仙境的礼物”，该活动将在 [Euro Truck Simulator 2](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/) 和 [American Truck Simulator](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 中推出！请坐上驾驶座，在沿途运送节日用品和礼物的过程中，帮助传承冬季仙境的传统吧！ 这片生机勃勃、呼吸着的土地上，道路覆满霜花。
 
-[![](https://yean.img.goodnightan.com/news/5501b98e353696509c3dc04d22719a28f83b0dd5feb442d83dba3ad4d3ec2c1d.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim_kJ5nWm3PKDjj3m0ko84-70tjvPvYYMHjKKeeGsMu3Oqq5jZWoP3uB352prtHFH6Jd4QxpmdOGPwe3fO3uA0qtU1OUFn7R42NEY_5b_fXlzdLNOhWcg75WERKyKgSFlhYuGdl7Xi8ZGtgjCFRNDlJFeVN3U9zGJBrMOr6Kj_kXlcDSCrnA3eFWhnlYE/s1600/blog_banner_WoTr_Tokens_of_Winterland_Online_Event.jpg)
+[![](https://yean.img.goodnightan.com/news/82f849993e43262a70cf5f561b5ce2aa7ccbc80b45b72392ece779a4a5f16662.jpg)](https://yean.img.goodnightan.com/news/460e4acff9495faa2efbc12e12ca3d688ebbb0b0260b3a3f18b2f6823a035738.jpg)
 
 你将与遍布各个货运区域的司机们携手合作，总共收集 **1,000 片雪花**，共分 **5 个等级，每级 200 片**。每当社区完成一个等级，就会解锁一件全新的驾驶室物品——这是某个车站在圣诞节传承下来的一份小小纪念，可以在接下来的整个季节里陪伴你驰骋。
 
@@ -22,13 +22,13 @@ category: "SCS Software"
 
 届时道路上的车流量也会更大，节日装饰和节庆涂装将遍布整个冬季之地。 整个十二月期间。
 
-[![](https://yean.img.goodnightan.com/news/e3a066290960ccc5b645753f057a6265d9ce1a2d04b37d72145b5e43bb0cb0e4.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjav_mcOe5WF_Lf7bAozU7VIuefdOKwy0pZKs3fGh7_1F5n6sK4CgANtuIT3VBdqSV9OotuYitsPXHWHQYE6sDPESly3xDEYRTDSTdo9On_TTv2kfDsTDiA25utYwOmz_1gDCObwoElR08tcf9tqrbyc9Z_sspeVQ19_GvzFprEzjdlm4HHXyiXQOLBUrs/s1600/02_01.jpg)
+[![](https://yean.img.goodnightan.com/news/ae5e88838c96e558ad36c5a433c6d549bb990222c5dd0c9db558c83ab797c933.jpg)](https://yean.img.goodnightan.com/news/35281319dc464187fcd79db1b6ece6340f9f2e4852ead09b5a7e92097887e91d.jpg)
 
-[![](https://yean.img.goodnightan.com/news/952b186f450b629adce7cd0b73d8628be0a08d13056cfe9fe1f5325f87ba66f5.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUA86BgbxHPTCCEwdCks1vNeDagEReg5LXZpmmaEw7UhKDeDmXYpK-T666XgZ2vt1rJtQnrNx4tqTxPlfK3lve-_xirxWGrN5ejnbgFayqKHfDw-eavT5OASYSCriBaq7CsrAZfHzofOlgEmJ6UXWZ-GHZdpg_8aF4IFeQx5S3r8kc6CGKRdiWeQlKmY4/s1920/03.jpg)[![](https://yean.img.goodnightan.com/news/c2c30350080dbb9d2dd07765699fb199b089a0c0915fc0dd0a2a506083e142b7.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhh3gyWXlcr7CDVjIbyOOukJDC6VzmMsGQefF273pC_aDgXdZVIi7yO4wauhvym4asOjdy7zR0s88o-A7FRHo19m4EOZ6Pd8gLTmGjJSKrdQ7aAbRA70jo8SUCis3D9oKdrBrXc5w_fSn6ArT_UgrXYzsHKnsUQInDE-1VdisQn5tEzOK50vY5lMm1V_zM/s1600/02.jpg)
+[![](https://yean.img.goodnightan.com/news/f8461d481c6330cb59e26314298a9749b7a9dcfe6ab581a05689a49106b148ab.jpg)](https://yean.img.goodnightan.com/news/c5feaa44957ac08eacc36cbd745a6d9234720713cc87f3fde6c0b7226877aef2.jpg)[![](https://yean.img.goodnightan.com/news/9a9371eb27b9224ad217376ba87f51735cb894006d17f46c4ef4f232a2fb872d.jpg)](https://yean.img.goodnightan.com/news/0eff18c1f15fd7bc7c08700c52b8a4554e0a3682f3768cca8e4d148abff2eafb.jpg)
 
 你可以在你的 [World of Trucks](https://worldoftrucks.com/en/) 个人资料上，或通过游戏内的外部合同界面，直接关注你自己的进度以及整个社区的进度。
 
-[![](https://yean.img.goodnightan.com/news/e4913b8f473d6967001e5f680f8d8a5ac7ac5ccc3c5e1dfad52fe6a12ce9c699.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgweunYBaAKhpi5YWKxJn29LVd3cs5gSC1ca5dqZAkL_2MG1aPfDEwsSp7H5NGWfbYb4ARwz7EfIVQHdCIWYwoV5RzbYoeHX7q0kLQCg8gI8ERn7bm-agxTlM6CovT2MgGW-xQYuPDpj90CTVtxKNA5mlSr5tmTa301r2WAnnIeAeZnMNxNJX_D29SOw6s/s1600/04.jpg)
+[![](https://yean.img.goodnightan.com/news/99ada55962051294844546973ba83c456fe39e548ad9577350cdeca0c3f39137.jpg)](https://yean.img.goodnightan.com/news/6a78542cbd6f2935ea691e7514215e6129dd57069aa238c6285aed6da4b64be2.jpg)
 
 **圣诞冰雪世界路线指南**
 
@@ -38,7 +38,7 @@ category: "SCS Software"
 
 如果你正在为节日进行装饰，别忘了你的桌面也可以参与其中——今年的“雪之梦”主题已准备就绪，随时可以让你背景的道路也充满节日气氛。
 
-[![](https://yean.img.goodnightan.com/news/00938b3a3e064114e0894a6cc9cd6b39d5f3c4dcfe2f9c786e58bbbeaf16768c.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR76LTRgG7pJbAtidFySKJgSfMMs-03tgwGWFOhLY9tPB1i2e2WrwV9JLyLhuIFkOIJPRrCeBxi4lah34mWlADOHKOlnIR9Qji0MB9nG9A8r65v1IJzuJEVpsYKeOJ8t1naF-PWtM0cCDdiHGCHaH2BOIAccI2_cbMg36CFT223rxdAPrGwlgnmbPrqxs/s1600/03.jpg)
+[![](https://yean.img.goodnightan.com/news/6b52aa5c6e87980f8d731222763f7d309f2f752eb30d07452c34c51d35f95fc7.jpg)](https://yean.img.goodnightan.com/news/cee5ced80ff5b3529fc134a7837f1b915ab1e83650fda6b4c7243fea6594db3c.jpg)
 
 **冬日之境活动规则：**
 
@@ -66,22 +66,22 @@ category: "SCS Software"
 - 一种全新的冬日之地 **涂装**——“**主权之浪**”。
 - 对于尚未拥有该奖励的玩家，还将获得一项额外奖励： 包含 6 套节日装饰性**外部驾驶室照明**阵列的合集，专为每款游戏中的卡车设计。该合集兼容所有品牌的高端卡车。
 
-[![](https://yean.img.goodnightan.com/news/a0510a4d719c96c9c2477a1145489c8e7e0c9d0de15e662b0a49e9bc1b6228eb.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ6OpHRaT8Dt6C0szpZ-6Lq5hl_mIaO0kC3SrhOORQ85w5OkKkZ3NOR2zCJXhsDqB4nDZWS6wkFEfiNAlbf4LdoB7o9mqiaA1viPmDcOKD1ViZOmKquVwTdzcZJTeJ4aSC_OxBiuuu0mcsSZaORSMgoCDzWY_7gwgcFrTldJj39Zt_WWGghd4N8bYAn_Y/s1600/01.jpg)[![](https://yean.img.goodnightan.com/news/6341786bd97d4c8e7065696da3cb0479c9253b02f59c41d10dc00569a20e58a3.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDKtfftAT3VWisCmwsZJ2x9o-bpK61PekBUIvx59i-IqrFNOGpTTIRtC_dZaC2QG3u1kRqd0IkLkI-Tzr6u2CMPnoh4U1r9ltwUTxu794vPu0NbaWDvF_DFzN2A2oP48gDejrZ80Cinpuqn6deKkiOOLbnsWNlDUAMgkzj2ZBmBlwHxi6lLfSlRmvI9VY/s1600/01.jpg)
+[![](https://yean.img.goodnightan.com/news/1e7513fe2f85d97080f6126e016cd9aee9bd1d26d63de4379804ada67348d2a7.jpg)](https://yean.img.goodnightan.com/news/877b3b66ff0dd95cdee811f7a4f5952cd13db6bb93d74efcf265a970ca3e8eda.jpg)[![](https://yean.img.goodnightan.com/news/756b0ebd498ffc2eefed682ccd7e42c1b92cc57a4464426d9529b2d988f7fbdf.jpg)](https://yean.img.goodnightan.com/news/35ad01fca5fb8154313cfd682333f5e07e806ff2b38c9431c4e31daeb9eed514.jpg)
 
 - **社区**：共有 **5 个等级**可供解锁。每个等级都将为两款游戏带来特殊的**驾驶室物品**奖励，这些奖励以圣诞冬季乐园中的 5 个独特车场为灵感，现在就出发吧！
 
-[![](https://yean.img.goodnightan.com/news/7e7e437229126c976d027f371bd593d86bc62f0013d92aeeb7df4bc76c3e7182.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5iJCvxP7cacVPr-ObJDibeVsFlgh_FdWFwSGBaKqHSH0pLanDYOe2xVWyqV3bmPjF-JG-Dx4jMYgBzjNk4efADqFPY9B4j8L-cJZ-vXlUxQnEvabdYT_j1Vr70Z6yF0gQCUwnoRjbyAXz6sIhGZ21G20dYnvBq823Ov9qTUWCN1MpmtEsqD2pD-4Qbh4/s1600/09.jpg)[![](https://yean.img.goodnightan.com/news/723ed59c2623e99cc42f4951220f77cd5d9c6e1f1f5c6e0f99ec67a08148c02d.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy4q0YBGrKqFg_JsehS-oDUwehGrur4bBrRwem60o8mGkqJHq94mDQOecwZOZMDBXxvAdZnrR6tfsmczYcJtuchJPnspyJpFKGhv7E5xXIaXW829mRpJSrUYlpuNWOQh_ydN3-45Dadreb1ulurgvFSY87wHnYSskBoxDOtMS0wIWbJDN1kzMdpJhVQp8/s1600/03.jpg)
+[![](https://yean.img.goodnightan.com/news/4ec16c145b815062b9c40c1e6bc4edc6a2d792de38fd6bbd2d9b7f297273d058.jpg)](https://yean.img.goodnightan.com/news/5ad4b1bc8a9df3f3c166b97ac752ebef1ce76acb23437789fa5dde2f855b3422.jpg)[![](https://yean.img.goodnightan.com/news/a9664d24e5580ddb56b8b5b0043c731406f257f0d4ee3deaa5022568b13f2a19.jpg)](https://yean.img.goodnightan.com/news/ddd80f84c57cd6345e13a60896e432da63f6db4fab968c642cbfd352da64f224.jpg)
 
 **\
 活动将于周日结束， 2027年1月17日世界标准时间23:59。**
 
 我们还将与“卡车世界”团队的一位成员共同举办一场特别直播。届时，我们将深入探讨今年的圣诞节活动是如何构思与创作的，以及其设计灵感来自何处，同时还会完成几单节日主题的配送任务，以帮助达成社区目标。欢迎于12月17日（星期四）欧洲中部时间18:00起，通过[Twitch](https://www.twitch.tv/scssoftware/)、[YouTube](https://www.youtube.com/@SCSSoftware)或[Facebook](https://www.facebook.com/scssoft)加入我们，与我们一同探索“冬日之境”代币！
 
-[![](https://yean.img.goodnightan.com/news/6c41d87c5466e64166e2483136c0bfc4cbd52db74372ba75b2faff349e7fc037.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWgcEy61fByInTiwsznEwZdJfl6xm3ksqSP2crGkKT-qJRnLWpPoJUc8EFAmGtXP4bXoH2IRzOg0J3p45ZXcquF0wx9SkQrmVicLhpOFqXAY3mgl5cf6QRm8xHseA2aPbUjIt0IUpYPvga0W6AEcGDXP5VoaWJbb_ypIzq2uNqASvWgthA_h3S8hOnc6ks/s1920/PROMO_SOCIALS1920X1080_SOCKY.jpg)
+[![](https://yean.img.goodnightan.com/news/683bf536571c4633ff3e1ed6000888403a06def920c9563631e21d94d0218560.jpg)](https://yean.img.goodnightan.com/news/f665213c96705a9d4d141fd7feb944f9adc9e1f1f8dea57976c51567285ec0bb.jpg)
 
 此外，请预留时间 **12月16日**，**欧洲中部时间18:00起**，欢迎收看年度特别直播，届时我们的首席执行官**Pavel Šebor**将与您见面！和往常一样，直播中将带来大量有趣的更新内容，或许还会透露一些即将推出的内容预告。本次直播将在我们的[Twitch](https://www.twitch.tv/scssoftware)、[YouTube](https://www.youtube.com/@SCSSoftware)和[Facebook](https://www.facebook.com/scssoft)平台进行，千万不要错过！
 
-[![](https://yean.img.goodnightan.com/news/3aa9d9fb2058373fd9fd15be1389a9ecaa7c1f25ea8acf5d69c7f17154cd8715.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjysUcES970jIMg2X7JXwt_8i7RTBrvTZ2QhcQGu69SCgwtBUxsRk3yZHapcDtwMeL6aUjhntkrtn_zqdXaoVaSBNL0lLnwoxU1Kmi-Kz_3gH3xWkVNGVx8p1b1iUyfdeD9Sbs1sJAU6DEAnyG4i_ls0xBSOtDZnyQSeI0qJbDjSDlW70rlQL2KUv0ozkOo/s1920/PROMO_SOCIALS1920X1080_SOCKY.jpg)
+[![](https://yean.img.goodnightan.com/news/89c940f39425f9454c4ced80da1849d34896296c5e98505a2f0b319517a312f0.jpg)](https://yean.img.goodnightan.com/news/729bfe30a735758fdb26d1e62162cbd1a2e2c7737f869c7523bb2134891c8e4a.jpg)
 
 我们很想看看今年的圣诞派送会将带您去往何方。从您初雪纷飞的冬日仙境，到您将礼物送出的那一刻…… 在您的出租车中为最喜爱的代币腾出显眼位置，使用 \#**TokensOfWinterland **标签，通过我们的 Facebook [ATS](https://www.facebook.com/americantrucksimulator.scs/) / [ETS2](https://www.facebook.com/eurotrucksimulator2/)、[X（前身为 Twitter）](https://x.com/scssoftware) 和 [Instagram](https://www.instagram.com/scs.software/) 个人资料与我们分享您的截图和视频，我们将分享我们最喜欢的那些。
 
