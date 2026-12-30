@@ -3,7 +3,7 @@ title: "安纳托利亚之魂：与多米尼克一起建造生物群落"
 pubDate: "2026-11-28T16:00:00.000Z"
 draft: false
 description: "从云雾缭绕的青山到地中海沿岸，土耳其拥有令人惊叹的多样自然景观。要将这种多样性生动地呈现在我们为《欧洲卡车模拟2》即将推出的“安纳托利亚之魂”DLC中，需要进行大量的研究……"
-image: "https://yean.img.goodnightan.com/news/da856943fb38ca372a93d95928ec8b5b1d5b434720749ac65e763482a90545de.jpg"
+image: "https://yean.img.goodnightan.com/news/d50169ee728b03b1e9a1efdce64460d55a92d08fe1d311f80533ecba93e247d6.jpg"
 slugId: "soul-of-anatolia-building-biomes-with-dominik-465522255ccb"
 category: "SCS Software"
 ---

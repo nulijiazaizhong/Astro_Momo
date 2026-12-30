@@ -3,7 +3,7 @@ title: "美国卡车模拟：1.62 更新发布"
 pubDate: "2026-11-03T08:39:20.188Z"
 draft: false
 description: "我们非常高兴地宣布，《美国卡车模拟》1.62 更新现已发布，并可在 Steam 上获取！在详细介绍新功能之前，我们要向所有参与公开测试的玩家致以最诚挚的感谢，并且……"
-image: "https://yean.img.goodnightan.com/news/4487ca5fe782355a840fe3b2315fba58fa36ac46ee9bdefcf6120e3a1a3dae57.jpg"
+image: "https://yean.img.goodnightan.com/news/9ff08408cdf1cd91974ac59904f9262dd8531d6dfb271f4a94f37eca3b531c71.jpg"
 slugId: "american-truck-simulator-1-62-update-release-fbc93b52b734"
 category: "SCS Software"
 ---

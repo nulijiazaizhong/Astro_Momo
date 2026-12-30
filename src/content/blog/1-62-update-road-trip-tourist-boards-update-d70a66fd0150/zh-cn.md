@@ -3,7 +3,7 @@ title: "1.62 更新：公路旅行 - 旅游局更新"
 pubDate: "2026-10-19T15:00:00.000Z"
 draft: false
 description: "我们很高兴看到已经有这么多玩家开着《美国卡车模拟》中随“公路旅行：福特DLC”一同推出的全新福特车型驰骋在公路上——该DLC已于上个月发布。如果您一直在享受该DLC附带的“阿特拉斯”功能，那么我们……"
-image: "https://yean.img.goodnightan.com/news/e4f0de381a22dcd77a452d608181991b09906a91237410caf7c195dfae64c938.jpg"
+image: "https://yean.img.goodnightan.com/news/bccaf4f44c7b65a45c75a1060e15d6e135d4042984d841f88dc06275f86f6121.jpg"
 slugId: "1-62-update-road-trip-tourist-boards-update-d70a66fd0150"
 category: "SCS Software"
 ---

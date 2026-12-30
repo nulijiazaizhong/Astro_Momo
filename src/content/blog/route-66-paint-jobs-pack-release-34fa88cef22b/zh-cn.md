@@ -3,7 +3,7 @@ title: "66号公路涂装包发布"
 pubDate: "2026-11-11T18:05:00.000Z"
 draft: false
 description: "我们激动地宣布，我们刚刚为《美国卡车模拟》发布了“66号公路涂装包”DLC以及“66号公路捆绑包”，以此庆祝这条传奇公路诞生100周年，同时为公益事业贡献力量！在其……"
-image: "https://yean.img.goodnightan.com/news/73438ad7eab186485ec2bb2c38653a95c1a75138e094c0d472b009f4877b9ded.jpg"
+image: "https://yean.img.goodnightan.com/news/1df1f970cb14054f5077ae1dcf21c253cdb399e020751e9e7a86b2434e6f7755.jpg"
 slugId: "route-66-paint-jobs-pack-release-34fa88cef22b"
 category: "SCS Software"
 ---

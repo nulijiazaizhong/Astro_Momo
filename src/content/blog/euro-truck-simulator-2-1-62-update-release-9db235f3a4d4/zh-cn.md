@@ -3,7 +3,7 @@ title: "欧洲卡车模拟2：1.62 更新发布"
 pubDate: "2026-11-05T08:12:02.030Z"
 draft: false
 description: "我们激动地宣布，Euro Truck Simulator 2 的 1.62 更新现已正式发布，并已在 Steam 上架！在公布新闻之前，我们想感谢所有参与公开测试并报告任何问题或……"
-image: "https://yean.img.goodnightan.com/news/96df082b12bb7a1b327240bba6588b8047024bbf5a2d5a0d6c9c6e1f4d93df2d.jpg"
+image: "https://yean.img.goodnightan.com/news/4070d84b9b6ba67a4c6cb0a83ecd33b55b337c5501895f385cb815af293488d5.jpg"
 slugId: "euro-truck-simulator-2-1-62-update-release-9db235f3a4d4"
 category: "SCS Software"
 ---

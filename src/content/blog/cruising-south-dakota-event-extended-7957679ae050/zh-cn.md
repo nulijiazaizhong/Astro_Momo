@@ -3,7 +3,7 @@ title: "南达科他州巡游活动延期"
 pubDate: "2026-11-17T16:00:00.000Z"
 draft: false
 description: "我们有个好消息要告诉大家！所有正在参与《美国卡车模拟》#CruisingSouthDakota 世界卡车活动的玩家请注意！为了让我们的#BestCommunityEver 社区有更多时间上路，并为社区目标做出贡献，我们决定延长……"
-image: "https://yean.img.goodnightan.com/news/b906541200d53dbbfdc8929cc9c373df07cabca6cccb8bf2c27c926060a2c362.jpg"
+image: "https://yean.img.goodnightan.com/news/7ad08395d3d5b708123f3a23057c47cc865d9d5b76ba4b3f752012c9392d03ac.jpg"
 slugId: "cruising-south-dakota-event-extended-7957679ae050"
 category: "SCS Software"
 ---

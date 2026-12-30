@@ -3,7 +3,7 @@ title: "公路旅行：RAM与Dodge + 经典涂装包发布"
 pubDate: "2026-12-15T18:10:00.000Z"
 draft: false
 description: "准备好坐进传奇车型的驾驶座，以酷炫风格驰骋于《美国卡车模拟》的道路上吧。我们非常激动地宣布，“公路旅行：RAM & Dodge”DLC 现已发布，可在 Steam 上购买！此外，我们还为……准备了一份额外的惊喜。"
-image: "https://yean.img.goodnightan.com/news/9a1130124c0cf8fd4a0561827b11c3c0a3b500307f306a979b361406c50367bc.jpg"
+image: "https://yean.img.goodnightan.com/news/68e9a072c3218ea81e8da21df1e81746ac85556cb4543801cf574a4a0c4f6db0.jpg"
 slugId: "road-trip-ram-dodge-legacy-paint-jobs-pack-release-9202c69f791b"
 category: "SCS Software"
 ---

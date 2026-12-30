@@ -3,7 +3,7 @@ title: "由 Xzone 提供技术支持的新周边商店"
 pubDate: "2026-12-19T16:00:00.000Z"
 draft: false
 description: "我们有一些激动人心的消息要带给所有《欧洲卡车模拟2》和《美国卡车模拟》的粉丝们！我们很高兴地宣布，我们与朋友和合作伙伴Xzone建立了官方合作关系，他们将为您带来一个专门销售官方卡车模拟游戏相关产品的在线商店……"
-image: "https://yean.img.goodnightan.com/news/0b6d1e20c45512d1c831d1dc839b557685eb7d1998f4a62933492bc6024bb0a3.jpg"
+image: "https://yean.img.goodnightan.com/news/cca37e91f03175844d7c605aabb641ad441beae11c09110faa2c82e941df1ce0.jpg"
 slugId: "new-merch-store-powered-by-xzone-5ad53f8494fc"
 category: "SCS Software"
 ---

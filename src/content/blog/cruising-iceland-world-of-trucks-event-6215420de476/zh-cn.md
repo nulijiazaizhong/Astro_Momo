@@ -3,7 +3,7 @@ title: "冰岛卡车世界巡游活动"
 pubDate: "2026-11-08T16:00:00.000Z"
 draft: false
 description: "随着我们的冰岛DLC发布，我们诚邀各位于11月10日星期二参加我们最新的《卡车世界》活动——“畅游冰岛”！驰骋于这片冰与火之地，饱览地球上最壮丽的景色：火山……"
-image: "https://yean.img.goodnightan.com/news/1da048dbc735f6eb5baf4725db09a5e89a9df8043879366b2ea926e20cde2346.jpg"
+image: "https://yean.img.goodnightan.com/news/49e8d4bdbbe226e0dde9b0808c42283856831f5cb424602a5c92a1b805caebba.jpg"
 slugId: "cruising-iceland-world-of-trucks-event-6215420de476"
 category: "SCS Software"
 ---

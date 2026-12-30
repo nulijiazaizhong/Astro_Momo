@@ -3,7 +3,7 @@ title: "不列颠哥伦比亚省：采石场"
 pubDate: "2026-12-03T16:00:00.000Z"
 draft: false
 description: "欢迎回到我们《美国卡车模拟》即将推出的不列颠哥伦比亚省DLC的又一期预览！这一次，我们将更详细地看看玩家们在探索这个美丽的加拿大省份时会遇到的一些采石场和采矿点……"
-image: "https://yean.img.goodnightan.com/news/43dec22f8bfb7d77d5dc3da72879ac249372d549df11c33cde584158ddcf2b10.jpg"
+image: "https://yean.img.goodnightan.com/news/66aa6560c0e0ee46c02eb773abcea295eb8d7508a9de153ae82e0ecb8f9b55e3.jpg"
 slugId: "british-columbia-quarries-70ea1b8b9115"
 category: "SCS Software"
 ---

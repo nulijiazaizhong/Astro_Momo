@@ -3,7 +3,7 @@ title: "公路旅行：福特社区聚焦"
 pubDate: "2026-10-27T16:00:00.000Z"
 draft: false
 description: "自从《美国卡车模拟》推出了“公路旅行：福特”DLC以来，我们很高兴看到有这么多玩家把重型卡车换成四轮汽车，以一种全新的方式出发探索美国！从风景优美的公路旅行和观光停留，到……"
-image: "https://yean.img.goodnightan.com/news/800314ea4d2292dbcd71a3d7b05120f8585f486ee1fb07c93e03cf73a7b0c839.jpg"
+image: "https://yean.img.goodnightan.com/news/9f17d5ecf8417c9cb588ad10522ddde90b78c4a7de5d31aa0f1424feb9e1210a.jpg"
 slugId: "road-trip-ford-community-spotlight-8ad0e62154ed"
 category: "SCS Software"
 ---

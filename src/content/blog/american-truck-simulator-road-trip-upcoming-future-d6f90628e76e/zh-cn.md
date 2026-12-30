@@ -3,7 +3,7 @@ title: "美国卡车模拟 - 公路旅行：即将到来的未来"
 pubDate: "2026-12-21T16:00:00.000Z"
 draft: false
 description: "今年，我们在九月份发布了《公路旅行：福特》DLC，为《美国卡车模拟》引入了“公路旅行”玩法，并于上周通过《公路旅行：RAM与道奇》DLC进一步扩展了这一内容。但接下来是什么呢？今天，我们想给大家稍微透露一点……"
-image: "https://yean.img.goodnightan.com/news/9853e0e71aa8f94b97294ca43c362f2030c94757285d0d2aa89dc7882f18c03d.jpg"
+image: "https://yean.img.goodnightan.com/news/cea2949210683f9b801fca48212717dc1f2373b4563693bd48c46e2926c7e9be.jpg"
 slugId: "american-truck-simulator-road-trip-upcoming-future-d6f90628e76e"
 category: "SCS Software"
 ---

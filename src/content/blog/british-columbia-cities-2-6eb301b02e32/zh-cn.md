@@ -3,7 +3,7 @@ title: "不列颠哥伦比亚省城市 #2"
 pubDate: "2026-10-13T15:00:00.000Z"
 draft: false
 description: "我们很高兴与您分享更多您可以通过《美国卡车模拟》不列颠哥伦比亚 DLC 在即将到来的旅行中探索的城市。错过了这篇博客的第一部分？您可以在此处查看！我们的团队一直在努力工作……"
-image: "https://yean.img.goodnightan.com/news/f87ca332d62b1ccb8c268629d7d9cdc52e45465c81da0c0aa056dbdc0fcc08fb.jpg"
+image: "https://yean.img.goodnightan.com/news/7cc57b7d036802cc1047b908e2625fb0909b655146659f32588ac0f4e6a359f4.jpg"
 slugId: "british-columbia-cities-2-6eb301b02e32"
 category: "SCS Software"
 ---

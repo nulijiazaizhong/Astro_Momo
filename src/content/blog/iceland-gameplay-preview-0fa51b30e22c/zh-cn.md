@@ -3,7 +3,7 @@ title: "冰岛：游戏玩法预览"
 pubDate: "2026-10-14T15:00:00.000Z"
 draft: false
 description: "今天，我们激动地为大家带来《欧洲卡车模拟2》即将推出的冰岛DLC的首支游戏视频！快来加入我们，一同探索公路上等待着您的壮丽风景吧。请坐好，与我们一起驾车穿越冰岛的……"
-image: "https://yean.img.goodnightan.com/news/8c0b13edcf03f548734855801bb7ab01dc92c181bfd7a979b44c889bf3cfc047.jpg"
+image: "https://yean.img.goodnightan.com/news/114f612c33ff8abb9b19fb22093ee3512997adf43f501457d14c83e6210b5a45.jpg"
 slugId: "iceland-gameplay-preview-0fa51b30e22c"
 category: "SCS Software"
 ---

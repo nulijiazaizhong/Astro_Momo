@@ -3,7 +3,7 @@ title: "教练：斯堪尼亚旅行版游戏玩法预览"
 pubDate: "2026-10-10T15:00:00.000Z"
 draft: false
 description: "是时候上路了！今天，我们很高兴能分享《欧洲卡车模拟2》即将推出的“教练”DLC的一段游戏试玩，带大家体验斯堪尼亚旅游巴士，穿越挪威北部令人惊叹的风景。在这段试玩中……"
-image: "https://yean.img.goodnightan.com/news/10da71890c3df08d7dbaee11f8eb92826985c29d1e4cc06474a4d7e8656c4e8a.jpg"
+image: "https://yean.img.goodnightan.com/news/54ce4bb3b091e2f3bd6cb58c2733c9b77bd170af135fee09c0ef35f43b141550.jpg"
 slugId: "coaches-scania-touring-gameplay-preview-11af831b0ed6"
 category: "SCS Software"
 ---

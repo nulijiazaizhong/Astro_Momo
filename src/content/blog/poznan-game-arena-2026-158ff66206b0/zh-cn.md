@@ -3,7 +3,7 @@ title: "波兹南游戏竞技场 2026"
 pubDate: "2026-10-11T15:00:00.000Z"
 draft: false
 description: "我们激动地宣布，SCS Software 将参加将于 10 月 23 日至 25 日在波兰波兹南举行的 Poznań Game Arena 2026 游戏展！如果您将参加今年的活动，请务必前往 5 号展厅 56 号展位与我们见面，届时我们将在……"
-image: "https://yean.img.goodnightan.com/news/067ef48019eb913c4b398bf6f7b581bf4b529d599815719c942da6803cec0484.jpg"
+image: "https://yean.img.goodnightan.com/news/240f816bd7a05b8eb035489a8a7f95b692abf8781a3f024e83c44aa0909bcf61.jpg"
 slugId: "poznan-game-arena-2026-158ff66206b0"
 category: "SCS Software"
 ---

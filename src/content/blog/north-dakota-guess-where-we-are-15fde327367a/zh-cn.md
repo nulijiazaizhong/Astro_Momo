@@ -3,7 +3,7 @@ title: "北达科他州：猜猜我们在哪里"
 pubDate: "2026-12-27T16:00:00.000Z"
 draft: false
 description: "准备好迎接另一项挑战了吗？是时候检验一下你对美国地理的了解啦！这一次，我们将带你踏上一段前往“和平花园之州”——北达科他州的旅程，这是《美国卡车模拟》即将推出的地图扩展之一。该州以其……"
-image: "https://yean.img.goodnightan.com/news/e8b2f42bb750870483e230e11cc3dab1ea1c76fbc08dcbbfb311071ce72fc510.jpg"
+image: "https://yean.img.goodnightan.com/news/8c4c153d99e22d5da442d64b672bb257d214353df9c6e9da243d029d6d102eae.jpg"
 slugId: "north-dakota-guess-where-we-are-15fde327367a"
 category: "SCS Software"
 ---

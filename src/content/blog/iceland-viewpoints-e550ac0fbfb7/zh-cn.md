@@ -3,7 +3,7 @@ title: "冰岛：观景点"
 pubDate: "2026-10-26T16:00:00.000Z"
 draft: false
 description: "今天，我们将更详细地介绍《欧洲卡车模拟2》即将推出的冰岛DLC中可供参观的一些观景点。在那里，您可以暂时离开公路，欣赏周围的风景！我们游戏中的观景点旨在突出那些引人注目的……"
-image: "https://yean.img.goodnightan.com/news/435fe59fadecd1b69b9a76cb2a97c19f73fa2cddf5d6909f39c1e2848eb88c20.jpg"
+image: "https://yean.img.goodnightan.com/news/3d5f70c265bf95be2e447d6e47042e3b87228ea80c2df33dde5dfe4671e6dad8.jpg"
 slugId: "iceland-viewpoints-e550ac0fbfb7"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "冰岛上映日期及视频预告片公布"
 pubDate: "2026-10-24T15:00:00.000Z"
 draft: false
 description: "各位卡车司机，漫长的等待即将结束！准备好踏上一段难忘的旅程，穿越这片由火焰、冰雪和自然力量塑造的土地吧。我们激动地正式宣布《欧洲卡车模拟2》冰岛DLC的发布日期，它将为您带来……"
-image: "https://yean.img.goodnightan.com/news/9514118c2add91a63abec2025776ce3dbeb8ccebe9bd13d19670125c9ab68dee.jpg"
+image: "https://yean.img.goodnightan.com/news/411597d010adb17f93604a28d81e8a41efc8d2d59fb3405858efd0b92290bc29.jpg"
 slugId: "iceland-release-date-video-trailer-reveal-e6f209b78788"
 category: "SCS Software"
 ---

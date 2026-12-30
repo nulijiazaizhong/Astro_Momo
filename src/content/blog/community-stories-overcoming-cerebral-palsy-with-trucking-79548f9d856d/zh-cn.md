@@ -3,7 +3,7 @@ title: "社区故事：通过卡车运输事业战胜脑瘫"
 pubDate: "2026-11-24T16:00:00.000Z"
 draft: false
 description: "今天，我们很高兴为您带来社区故事系列的又一篇博客。这一次，来自密西西比州的 Matt 联系了我们，分享了一个感人至深的故事，讲述了他对卡车运输以及我们游戏的一世热情。我们实在无法抗拒这个机会……"
-image: "https://yean.img.goodnightan.com/news/de128cb2fe875ce0d72e9f17b9a98c842b9ad5c3bd767754a6dab43394324cfa.jpg"
+image: "https://yean.img.goodnightan.com/news/2ca9830cd7acefc0dfebb8c13989f0add9f63f9c937b5bf5838eb5c1df24933e.jpg"
 slugId: "community-stories-overcoming-cerebral-palsy-with-trucking-79548f9d856d"
 category: "SCS Software"
 ---

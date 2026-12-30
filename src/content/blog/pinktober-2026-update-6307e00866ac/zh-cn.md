@@ -3,7 +3,7 @@ title: "2026年“粉红十月”更新"
 pubDate: "2026-11-06T16:00:00.000Z"
 draft: false
 description: "十月已经结束，我们激动地与大家分享今年的成果！在整个月份里，我们的#最佳社群再次齐聚一堂，共同支持一项重要的事业，帮助我们将对卡车的共同热情转化为……"
-image: "https://yean.img.goodnightan.com/news/55822ef3c05320155ef3498c13b54d5c88a56b299ffd0ea53f0996a07fbfc2c8.jpg"
+image: "https://yean.img.goodnightan.com/news/8589852b9d52bc39c5c2d77c8456f257dbb5b119a38e41a50f67789c033348f1.jpg"
 slugId: "pinktober-2026-update-6307e00866ac"
 category: "SCS Software"
 ---

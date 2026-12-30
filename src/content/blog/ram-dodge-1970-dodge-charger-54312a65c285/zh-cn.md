@@ -3,7 +3,7 @@ title: "RAM & 道奇：1970 款道奇 Charger"
 pubDate: "2026-10-30T16:00:00.000Z"
 draft: false
 description: "很少有车型能像道奇 Charger 那样，如此完美地诠释经典美式肌肉车的精髓。凭借其大胆的车身比例、独具一格的设计以及令人过目不忘的气场，它已成为美国汽车史上最知名的车型之一。随着……"
-image: "https://yean.img.goodnightan.com/news/d440905bd97c4f85f6e84939a1258faf2e069b30a88aa95eb03a594024e9085e.jpg"
+image: "https://yean.img.goodnightan.com/news/5f2715e13b84795c6c803db76317d6a604d117f6ba2176456c57169566b244ad.jpg"
 slugId: "ram-dodge-1970-dodge-charger-54312a65c285"
 category: "SCS Software"
 ---

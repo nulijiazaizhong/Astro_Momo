@@ -3,7 +3,7 @@ title: "内华达州改造项目：自然"
 pubDate: "2026-12-17T16:00:00.000Z"
 draft: false
 description: "内华达州的魅力远不止一望无际的沙漠！作为我们即将推出的“内华达州重制项目”的一部分，我们的团队一直在努力重现该州丰富多样的自然景观，并期待将这些内容带给《美国卡车模拟》的所有玩家……"
-image: "https://yean.img.goodnightan.com/news/380fdc711336ef4b291ee055e4c32ae5d6f62d44472faaa0adf5bf13d8231401.jpg"
+image: "https://yean.img.goodnightan.com/news/7a821133f241af5604c7135fb082edccda516dafa92bdd3ea322215a78ae3da3.jpg"
 slugId: "nevada-rework-project-nature-7bd906b8bd88"
 category: "SCS Software"
 ---

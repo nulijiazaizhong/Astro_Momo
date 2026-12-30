@@ -3,7 +3,7 @@ title: "北达科他州：认识团队"
 pubDate: "2026-12-02T16:00:00.000Z"
 draft: false
 description: "随着《美国卡车模拟》北达科他州DLC的开发工作持续推进，我们想向大家介绍正在为我们#BestCommunityEver#制作地图的团队！和往常一样，他们都准备了一段简短寄语，让大家一睹他们目前的工作内容……"
-image: "https://yean.img.goodnightan.com/news/84b0d6724a048019be55fe2df38b215d6d01c3c53d799874f9cfd6340c0d136d.jpg"
+image: "https://yean.img.goodnightan.com/news/1bc9b5b6f608627ecea08f27b154ca75550020d4e3603b2d75b12389c1921f6f.jpg"
 slugId: "north-dakota-meet-the-team-d6581d87a817"
 category: "SCS Software"
 ---

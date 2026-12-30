@@ -3,7 +3,7 @@ title: "返回布雷肯里奇结论"
 pubDate: "2026-11-02T16:00:00.000Z"
 draft: false
 description: "诡异的迷雾已经散去，蜡烛也已燃至尽头，通往布雷肯里奇的传送门再次关闭！我们的“重返布雷肯里奇：卡车世界”活动已正式落下帷幕，这真是一场惊心动魄的奇妙冒险！我们想……"
-image: "https://yean.img.goodnightan.com/news/4b380bd96290380d87b33e5477002b2ce7b12401b680d5a0baee5d23892c0660.jpg"
+image: "https://yean.img.goodnightan.com/news/d1c0b4e3c1f6c3ece9ea95ab1c919de4649abd7400870249b86e24749746a6a3.jpg"
 slugId: "return-to-brackenreach-conclusion-7f19ad438f46"
 category: "SCS Software"
 ---

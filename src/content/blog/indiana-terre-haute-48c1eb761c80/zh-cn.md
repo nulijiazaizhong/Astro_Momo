@@ -3,7 +3,7 @@ title: "印第安纳州：特雷霍特"
 pubDate: "2026-12-11T16:00:00.000Z"
 draft: false
 description: "我们将继续探索《美国卡车模拟》即将推出的印第安纳州DLC，这次目的地是特雷霍特！这座城市位于印第安纳州西部，坐落在瓦巴什河畔，融合了历史建筑、教育……"
-image: "https://yean.img.goodnightan.com/news/eddd3d2218eb04e215d0d4596d88a757615ef7c6193e7af73d2cf467cc5226dc.jpg"
+image: "https://yean.img.goodnightan.com/news/a0d16c31d14ecc7c591ee34668ecaae24440cf24a3450edea1d6aae3f9358bb6.jpg"
 slugId: "indiana-terre-haute-48c1eb761c80"
 category: "SCS Software"
 ---

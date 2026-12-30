@@ -3,7 +3,7 @@ title: "教练发布"
 pubDate: "2026-11-12T09:00:00.000Z"
 draft: false
 description: "车门已开，引擎已启动，是时候欢迎乘客登车了！我们激动地宣布，备受期待的《欧洲卡车模拟2》“豪华大巴”DLC 今日正式上线，为您带来全新的体验……"
-image: "https://yean.img.goodnightan.com/news/292d6a0dad0e9969d1282b872335a03052cd893f22f8ae46462bf165d9b6f9d2.jpg"
+image: "https://yean.img.goodnightan.com/news/a1eb098e4203a931fc2c7340b6bb94615137c5235f1c1e4bddffab53caa233f9.jpg"
 slugId: "coaches-release-ae871b49e373"
 category: "SCS Software"
 ---

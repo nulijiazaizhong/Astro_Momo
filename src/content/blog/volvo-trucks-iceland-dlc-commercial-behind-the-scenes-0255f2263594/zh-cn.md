@@ -3,7 +3,7 @@ title: "沃尔沃卡车冰岛DLC广告幕后花絮"
 pubDate: "2026-12-04T16:00:00.000Z"
 draft: false
 description: "今天，在最新一集的《SCS On The Road》中，我们将带大家一探幕后！在本集中，我们将带大家重温我们的冰岛研究之旅。在那里，我们还与沃尔沃卡车的朋友们联手拍摄了一部特别的合作视频预告片……"
-image: "https://yean.img.goodnightan.com/news/109c5d1b625fa798ec4c8af1f3c94ea2a7961b66692b96ddf1a85b10f38f9a97.jpg"
+image: "https://yean.img.goodnightan.com/news/15f98b43bf2b8825f84aeac57a438f39432a5b5331fc0f308df3f1e62ba51867.jpg"
 slugId: "volvo-trucks-iceland-dlc-commercial-behind-the-scenes-0255f2263594"
 category: "SCS Software"
 ---

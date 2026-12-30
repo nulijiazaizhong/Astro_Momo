@@ -3,7 +3,7 @@ title: "冰岛：社区聚焦"
 pubDate: "2026-11-26T16:00:00.000Z"
 draft: false
 description: "自从《欧洲卡车模拟2》的冰岛DLC发布以来，我们很高兴看到大家分享了大量来自这片“冰与火之地”的截图、视频、评测和冒险经历！能够见证我们#最棒社区……真是太棒了！"
-image: "https://yean.img.goodnightan.com/news/2d53f1ff84f62c6ffaf217da27575531cebcc4de562fb113d9cd465d1c544e37.jpg"
+image: "https://yean.img.goodnightan.com/news/b9bfbc69a33c498e02a065bbcb5d93fea3706f630eaa29234767ab0dcd865098.jpg"
 slugId: "iceland-community-spotlight-bf431badfab0"
 category: "SCS Software"
 ---

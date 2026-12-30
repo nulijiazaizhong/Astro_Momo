@@ -3,7 +3,7 @@ title: "公路旅行：RAM与Dodge发布日期+视频预告片揭晓"
 pubDate: "2026-12-10T16:00:00.000Z"
 draft: false
 description: "准备好驾驶 RAM 和 Dodge 的新款卡车，体验《美国卡车模拟》中的公路之旅吧！在即将到来的“公路旅行：RAM & Dodge 扩展包”中，为您的下一次旅程增添一些经典与现代的美系肌肉车。该扩展包将于 2026 年 12 月 15 日发布！我们对此感到非常兴奋……"
-image: "https://yean.img.goodnightan.com/news/3022245d1377cf97e7042d20a8c324bb9ab65547980a4f11d5f314e4ffadc094.jpg"
+image: "https://yean.img.goodnightan.com/news/417fe99f9e69069a42449ffab31956e885a500366c2222113d33d9f50172a69c.jpg"
 slugId: "road-trip-ram-dodge-release-date-video-trailer-reveal-c16b56f34fc2"
 category: "SCS Software"
 ---

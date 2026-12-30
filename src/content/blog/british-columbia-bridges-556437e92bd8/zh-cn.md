@@ -3,7 +3,7 @@ title: "不列颠哥伦比亚省：桥梁"
 pubDate: "2026-11-13T16:00:00.000Z"
 draft: false
 description: "我们很高兴为您带来《美国卡车模拟》即将推出的不列颠哥伦比亚省DLC的又一篇预览。今天，我们将重点介绍为本次DLC精心准备的那些美丽桥梁！不列颠哥伦比亚省拥有众多令人惊叹的桥梁……"
-image: "https://yean.img.goodnightan.com/news/c81338196832ab5529c57473d1724c49db0572fb2c945a1227fec4a2292b2364.jpg"
+image: "https://yean.img.goodnightan.com/news/9b104ee3c85be197cef94b6bd0ef318fd4b529523e69e8402927ab73e81e032f.jpg"
 slugId: "british-columbia-bridges-556437e92bd8"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "印第安纳州：认识团队"
 pubDate: "2026-11-20T16:00:00.000Z"
 draft: false
 description: "今天，我们希望我们的#最佳社区 ever 能够认识正在为《美国卡车模拟》开发即将推出的印第安纳州 DLC 的团队！他们都为你准备了一段简短的问候，分享一些关于他们的背景以及目前正在从事的工作……"
-image: "https://yean.img.goodnightan.com/news/0f5af988cd4f6eeb7abd6eef56d49bf3ff2d94050e62861b9d9df6906f7c4445.jpg"
+image: "https://yean.img.goodnightan.com/news/c62efc175b663d2d2637889c0a35201a5da3492fe07b37d6f894c7493d87f913.jpg"
 slugId: "indiana-meet-the-team-7fb846aec220"
 category: "SCS Software"
 ---

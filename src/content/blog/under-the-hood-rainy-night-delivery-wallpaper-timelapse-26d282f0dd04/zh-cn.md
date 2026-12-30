@@ -3,7 +3,7 @@ title: "幕后揭秘：雨夜配送壁纸延时摄影"
 pubDate: "2026-12-08T16:00:00.000Z"
 draft: false
 description: "今天，我们再次为您带来一则幕后小故事！在这篇较短的“幕后揭秘”博客中，我们将深入探讨一款特别壁纸的创作过程。这款壁纸的灵感源自《美国卡车模拟》，其中出现了一个我们……的熟悉地点。"
-image: "https://yean.img.goodnightan.com/news/af4dbab43cd46b2dfceea53f2513d295375840230380ef7947364696ce5fb220.jpg"
+image: "https://yean.img.goodnightan.com/news/c009c762e3ce7cbf0e6b0ed1145b96303ec8b450433deebae9d121a844b659b4.jpg"
 slugId: "under-the-hood-rainy-night-delivery-wallpaper-timelapse-26d282f0dd04"
 category: "SCS Software"
 ---

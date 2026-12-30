@@ -3,7 +3,7 @@ title: "不列颠哥伦比亚省：地狱之门"
 pubDate: "2026-12-29T16:00:00.000Z"
 draft: false
 description: "在我们继续探索《美国卡车模拟》即将推出的不列颠哥伦比亚省DLC中令人叹为观止的风景时，今天我们将带您前往该省最引人注目的自然地标之一：地狱之门！它坐落于壮丽的弗雷泽河畔……"
-image: "https://yean.img.goodnightan.com/news/fdaa964b92c99c5895aee7a817d81d7890511d500fb90388d539afd03160985c.jpg"
+image: "https://yean.img.goodnightan.com/news/e071717210aa8b6cf3b5c5909177efa440a0e0d951005a493b9da9c651b91f08.jpg"
 slugId: "british-columbia-hell-s-gate-5dfeb27b3e50"
 category: "SCS Software"
 ---

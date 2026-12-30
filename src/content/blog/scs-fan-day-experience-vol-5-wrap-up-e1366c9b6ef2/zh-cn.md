@@ -3,7 +3,7 @@ title: "SCS 粉丝日体验第 5 期：总结"
 pubDate: "2026-10-17T15:00:00.000Z"
 draft: false
 description: "又一届 SCS 粉丝日活动圆满落幕，这真是一段美妙的时光！我们很高兴能在这个特别活动的第五届活动中，从世界各地迎来 15 位粉丝到访我们位于布拉格的办公室，将我们的……成员齐聚一堂。"
-image: "https://yean.img.goodnightan.com/news/51ca1b18aaa1361e37ae8e8ffb88f751810e69ae3d34603a6c38871ba2e3e0a0.jpg"
+image: "https://yean.img.goodnightan.com/news/93af5c3adbb22bce64759437217e7302bb0baf41aabcfede3c0f3e2b8384a6b9.jpg"
 slugId: "scs-fan-day-experience-vol-5-wrap-up-e1366c9b6ef2"
 category: "SCS Software"
 ---

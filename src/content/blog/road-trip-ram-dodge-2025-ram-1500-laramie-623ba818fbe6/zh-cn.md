@@ -3,7 +3,7 @@ title: "公路旅行：RAM & 道奇 - 2025款 RAM 1500 Laramie"
 pubDate: "2026-11-09T16:00:00.000Z"
 draft: false
 description: "今天，我们为大家带来一个超重磅的预览内容，隆重介绍即将在《美国卡车模拟》中登场的2025款RAM 1500 Laramie。随着“公路旅行：RAM与Dodge”DLC的即将发布，这款车型也将同步加入游戏！2025款RAM 1500 Laramie是一款全尺寸美式皮卡，它……"
-image: "https://yean.img.goodnightan.com/news/b701c3355adcfff68436d56e933059c004be23e2dba902a76877296819a23078.jpg"
+image: "https://yean.img.goodnightan.com/news/6d37277610b4d140a52d3da3ab07b3af011b66b5c1dd9d95356c6b765a9e33ab.jpg"
 slugId: "road-trip-ram-dodge-2025-ram-1500-laramie-623ba818fbe6"
 category: "SCS Software"
 ---

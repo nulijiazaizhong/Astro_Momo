@@ -3,7 +3,7 @@ title: "公路旅行：RAM 与道奇 - 道奇蝰蛇"
 pubDate: "2026-11-21T16:00:00.000Z"
 draft: false
 description: "今天，我们想为大家带来《美国卡车模拟》即将推出的“公路旅行：RAM与Dodge DLC”的又一期详细预览，这次我们将展示传奇车型道奇蝰蛇！蝰蛇于1989年北美车展首次以概念车的身份亮相……"
-image: "https://yean.img.goodnightan.com/news/21384d5b846aa1b64aa56cac8f5aed3cb6a5544a8db2d7d32f04d30789fa423a.jpg"
+image: "https://yean.img.goodnightan.com/news/237ff49281979038b70e2002e1e28ed155a0de777fd3ff7c76f5bac313a14353.jpg"
 slugId: "road-trip-ram-dodge-dodge-viper-a25a527a8739"
 category: "SCS Software"
 ---

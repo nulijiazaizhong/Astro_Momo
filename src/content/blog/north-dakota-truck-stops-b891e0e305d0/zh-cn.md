@@ -3,7 +3,7 @@ title: "北达科他州：卡车停靠站"
 pubDate: "2026-11-25T16:00:00.000Z"
 draft: false
 description: "今天，我们将再次带大家看看《美国卡车模拟》即将推出的北达科他州 DLC！随着开发的推进，我们想让大家更近距离地了解一下我们正在为“和平之州”打造的多个卡车停靠站。这些只是其中的一部分……"
-image: "https://yean.img.goodnightan.com/news/36c8f1ac844e92ce3869fb60853612ed9b45ce64c54c5a734517ca37b28b77aa.jpg"
+image: "https://yean.img.goodnightan.com/news/a80fe20455fee6bc1e6acae3a812c1630718ef90fd5d078fc1e5c5b46ec55245.jpg"
 slugId: "north-dakota-truck-stops-b891e0e305d0"
 category: "SCS Software"
 ---

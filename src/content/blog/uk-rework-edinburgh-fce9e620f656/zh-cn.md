@@ -3,7 +3,7 @@ title: "英国修订：爱丁堡"
 pubDate: "2026-10-21T15:00:00.000Z"
 draft: false
 description: "把 Irn Bru 冰镇好，再拿一包 Tunnock’s，准备好踏上一次穿越边境的小旅程吧！今天，我们激动地要为大家带来《欧洲卡车模拟 2》英国重制项目的首次正式亮相，带大家一睹爱丁堡的风采。那么，废话不多说……"
-image: "https://yean.img.goodnightan.com/news/2bdfa74d72e9bc29e1f4889da174be5ca191e2fbd89f5f016027da7fb4c7a679.jpg"
+image: "https://yean.img.goodnightan.com/news/e85fe308a39c63e599839286b6f29fe9e6f5f86eb3c64fb540edb14cc1bcaa58.jpg"
 slugId: "uk-rework-edinburgh-fce9e620f656"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "英国项目重制：用于构建世界的新资产"
 pubDate: "2026-11-14T16:00:00.000Z"
 draft: false
 description: "是什么让一座小镇或城市带有鲜明的英国特色？是那一排排熟悉的砖砌房屋，是街角的传统酒吧，还是林立繁忙商业街上的迷人店铺？对于我们在《欧洲卡车模拟2》中的“英国改造”项目而言，捕捉这些……"
-image: "https://yean.img.goodnightan.com/news/4dde196e3cb9fbc627e010d5f920a22296b3782b04172664e0305ba9a3b47810.jpg"
+image: "https://yean.img.goodnightan.com/news/d403041fdfe47aae510f77827e429926f19ebcd976b55f56ccf06b4e08d5ceaf.jpg"
 slugId: "project-uk-rework-new-assets-to-build-the-world-with-e971be02e651"
 category: "SCS Software"
 ---

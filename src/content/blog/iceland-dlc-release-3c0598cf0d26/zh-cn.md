@@ -3,7 +3,7 @@ title: "冰岛DLC发布"
 pubDate: "2026-11-10T09:00:00.000Z"
 draft: false
 description: "《欧洲卡车模拟2》的冰岛DLC终于来了，邀您探索这片由火焰、冰雪以及全球最非凡的自然景观共同塑造的土地！如此多的美景正等待着您的发现，是时候踏上旅途，亲身体验……"
-image: "https://yean.img.goodnightan.com/news/9514118c2add91a63abec2025776ce3dbeb8ccebe9bd13d19670125c9ab68dee.jpg"
+image: "https://yean.img.goodnightan.com/news/ebff6cad6afec187ef28c6e7f09e16d2d802b9560d8ce74aecf5342b38cc3d2d.jpg"
 slugId: "iceland-dlc-release-3c0598cf0d26"
 category: "SCS Software"
 ---

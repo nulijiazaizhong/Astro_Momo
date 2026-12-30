@@ -3,7 +3,7 @@ title: "SCS在路上：专访Wujek Bohun"
 pubDate: "2026-11-07T16:00:00.000Z"
 draft: false
 description: "我们又带来了新一期的《SCS On The Road》系列节目！这一次，我们邀请到了波兰的 YouTuber 和内容创作者 Wujek Bohun。最近我们有幸邀请他来到公司办公室参观交流！你可能已经看过他自己……"
-image: "https://yean.img.goodnightan.com/news/c3fccdde37a818105e2c129947e2ebb1fb1532787184fd277e295fab6d77fe61.jpg"
+image: "https://yean.img.goodnightan.com/news/e0a1aca276fb3d3fbecd15e426fa57f9347b1fb448d4207789735bce8ecaa373.jpg"
 slugId: "scs-on-the-road-interview-with-wujek-bohun-ff5e97d77fe1"
 category: "SCS Software"
 ---

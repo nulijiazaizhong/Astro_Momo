@@ -3,7 +3,7 @@ title: "社区聚焦：教练"
 pubDate: "2026-12-01T16:00:00.000Z"
 draft: false
 description: "自从《欧洲卡车模拟2》的“教练”DLC发布以来，看到这么多玩家把货物换成乘客，开启全新旅程，真是令人难以置信！从你们首次的乘客运输服务和观光游览……"
-image: "https://yean.img.goodnightan.com/news/00601d357d1ad88e3360f0dfac05b9f9cf22c0685fa780d2d912315924578b22.jpg"
+image: "https://yean.img.goodnightan.com/news/6ee4d3ccc3fcdabe9b7f6654f3f695d5065e2dc20e0d2d3f50a3b763bfec1520.jpg"
 slugId: "community-spotlight-coaches-ea69ec48801e"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "幕后揭秘：冰岛壁纸延时摄影"
 pubDate: "2026-11-16T16:00:00.000Z"
 draft: false
 description: "今天，我们想为大家带来一些与众不同的内容！在这篇较短的《幕后揭秘》博客中，我们将一同探索那些以我们游戏为灵感创作的精美壁纸背后的创意过程——这些作品出自我们才华横溢的2D概念艺术家之手。首先……"
-image: "https://yean.img.goodnightan.com/news/a07a00ad38eeff2f7145b89cb38ef675bc48b4ec0767dab53f658fc535dabf99.jpg"
+image: "https://yean.img.goodnightan.com/news/03030a40be04eae2cecf08e7e284ba6c10d53e9fbefa93b3f7e5f451e1048766.jpg"
 slugId: "under-the-hood-iceland-wallpaper-timelapse-540ccab8cd7e"
 category: "SCS Software"
 ---

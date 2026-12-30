@@ -3,7 +3,7 @@ title: "北达科他州：定居点"
 pubDate: "2026-12-18T16:00:00.000Z"
 draft: false
 description: "今天，我们很高兴能首次展示一些较小的城镇和乡村社区——我们称之为“定居点”——这些内容将出现在我们即将推出的《美国卡车模拟》北达科他州DLC中。尽管这些地点并非路线上的明确目的地……"
-image: "https://yean.img.goodnightan.com/news/f6d48ca5b794cfd6c6e40df129ab415bd85975a5271523997be1ae3ff1c4bdc2.jpg"
+image: "https://yean.img.goodnightan.com/news/3efdebf5d4200d3afa57e7d238f98d77f50ac15ba876a9587cc1c2f801cb305d.jpg"
 slugId: "north-dakota-settlements-4e270d69f7ca"
 category: "SCS Software"
 ---

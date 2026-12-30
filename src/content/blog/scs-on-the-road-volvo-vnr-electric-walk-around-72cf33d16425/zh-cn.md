@@ -3,7 +3,7 @@ title: "SCS 在路上：沃尔沃 VNR 电动卡车环车讲解"
 pubDate: "2026-12-26T16:00:00.000Z"
 draft: false
 description: "我们又带来了一期全新的《SCS On The Road》！在本期视频中，我们重返合作伙伴沃尔沃北美卡车公司位于美国北卡罗来纳州格林斯伯勒的总部，近距离一探究竟一款颇为特别的卡车——沃尔沃 VNR 300 电动卡车！…"
-image: "https://yean.img.goodnightan.com/news/41520ae12423eba8ebbacb5d9d31fe175d254804c66d2ce81e9362a89b818fc7.jpg"
+image: "https://yean.img.goodnightan.com/news/5e2f61ed1ef3b075beb2a98099644d24560a553c79a9e7af689c5b02e3521226.jpg"
 slugId: "scs-on-the-road-volvo-vnr-electric-walk-around-72cf33d16425"
 category: "SCS Software"
 ---

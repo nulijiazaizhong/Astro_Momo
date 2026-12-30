@@ -3,7 +3,7 @@ title: "2026年冬季乐园活动代币"
 pubDate: "2026-12-14T16:00:00.000Z"
 draft: false
 description: "今年十二月，圣诞冬日乐园再次敞开大门，披上我们钟爱的魔法、欢笑与节日喜气。最初源于辛勤付出与专注投入的一切，在爱意的滋养下，历经一个又一个季节，逐渐演变成赋予……人民以归属感的传统。"
-image: "https://yean.img.goodnightan.com/news/ea39eecfa68fd651a246c4671b2ada5d083a2a19b6edbee3716381cea1d2473d.jpg"
+image: "https://yean.img.goodnightan.com/news/9fcac4f416b60c204b76c7bcb944513105080e6575add81122056a8068151fff.jpg"
 slugId: "tokens-of-winterland-event-2026-dd92ece0f362"
 category: "SCS Software"
 ---

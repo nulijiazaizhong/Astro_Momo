@@ -3,7 +3,7 @@ title: "教练发布日期及视频预告片揭晓"
 pubDate: "2026-11-01T16:10:00.000Z"
 draft: false
 description: "各位乘客，请入座，您的旅程即将开始！我们激动地宣布，备受期待的《欧洲卡车模拟2》“长途客车”DLC 即将启程，今天，我们很高兴地揭晓其正式发布日期！…"
-image: "https://yean.img.goodnightan.com/news/34745d403c9327f7e978630e97c14563a8855bb8aa82cceeca8cda4706ef1e96.jpg"
+image: "https://yean.img.goodnightan.com/news/586f7423eac25832e12879cd3f9c5506259df38b78986ef06dd07834e99c04b6.jpg"
 slugId: "coaches-release-date-video-trailer-reveal-1be844b384a0"
 category: "SCS Software"
 ---

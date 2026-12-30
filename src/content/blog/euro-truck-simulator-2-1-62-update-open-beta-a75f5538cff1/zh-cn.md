@@ -3,7 +3,7 @@ title: "欧洲卡车模拟2：1.62更新开放测试版"
 pubDate: "2026-10-22T06:57:24.242Z"
 draft: false
 description: "我们很高兴地宣布，《欧洲卡车模拟2》1.62 公开测试版现已开放给玩家体验。如果您决定加入测试，我们非常感谢您能在我们……的相应版块中报告遇到的任何错误或问题。"
-image: "https://yean.img.goodnightan.com/news/d6090518036d4e4599fb058fdee267140aed91d9611fa620d3f6ac34e085954f.jpg"
+image: "https://yean.img.goodnightan.com/news/d142e2e7a267e06ee19e12c77c43af31aa42d3738228707f0a4c39efec8cd173.jpg"
 slugId: "euro-truck-simulator-2-1-62-update-open-beta-a75f5538cff1"
 category: "SCS Software"
 ---

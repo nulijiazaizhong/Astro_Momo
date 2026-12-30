@@ -3,7 +3,7 @@ title: "返回布雷肯里奇事件"
 pubDate: "2026-10-15T07:39:49.811Z"
 draft: false
 description: "今夜，秋日的帷幕渐薄，  \n一道传送门翻涌旋转，  \n从其中，你听见  \n来自布雷肯里奇之地的女巫们清晰如水晶的呼唤。  \n她们再次向你招手，邀你相助，  \n并在她们的海岸上欢迎你。  \n她们以火、土与气说道：“三件礼物……”"
-image: "https://yean.img.goodnightan.com/news/0b4c7b1f2cffaf866804b1d57c8abcf293a68c1ed8115b1778c72d5b8cf3ea08.jpg"
+image: "https://yean.img.goodnightan.com/news/f6e053a03a25ba7b301e13d10326c7c31967454ec5d7bc847f12f5421fa3537b.jpg"
 slugId: "return-to-brackenreach-event-9572cc8e7ab8"
 category: "SCS Software"
 ---

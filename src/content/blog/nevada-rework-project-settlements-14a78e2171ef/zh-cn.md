@@ -3,7 +3,7 @@ title: "内华达州改造项目：和解协议"
 pubDate: "2026-11-19T16:00:00.000Z"
 draft: false
 description: "内华达州重制项目仍在持续推进，今天我们很高兴能带大家一同参观《美国卡车模拟》这款游戏中该项目所呈现的部分城镇！这座“银州”拥有各式各样的社区，每个社区都有其……"
-image: "https://yean.img.goodnightan.com/news/ca261c2861fe0bea6e51f9ad2f53e0efbd35a1945a72e4a272bbf247104f8016.jpg"
+image: "https://yean.img.goodnightan.com/news/e5e1987efc9f1d08136aaff1b3fe59036a1b79ee4bf9a0b16ea3b7974572cb6c.jpg"
 slugId: "nevada-rework-project-settlements-14a78e2171ef"
 category: "SCS Software"
 ---

@@ -3,7 +3,7 @@ title: "爱尔兰岛：戈尔韦"
 pubDate: "2026-11-18T16:00:00.000Z"
 draft: false
 description: "欢迎来到戈尔韦！今天，我们激动地带您踏上一段前往爱尔兰美丽西海岸的旅程，我们将在此展示充满活力且历史悠久的戈尔韦市——它即将登陆我们即将推出的《欧洲卡车模拟2》“爱尔兰岛”DLC！戈尔韦还以……而闻名"
-image: "https://yean.img.goodnightan.com/news/86f58ae333ddc06f3cb964462c1471b4b6e51aa3fb7e3d85600b2a10dc872f41.jpg"
+image: "https://yean.img.goodnightan.com/news/10be4236df0f3ebf26d4d11fe34d2b73f0dae13e820e6cf01e7eeb74528dfdd5.jpg"
 slugId: "isle-of-ireland-galway-4b34b6b1ae38"
 category: "SCS Software"
 ---

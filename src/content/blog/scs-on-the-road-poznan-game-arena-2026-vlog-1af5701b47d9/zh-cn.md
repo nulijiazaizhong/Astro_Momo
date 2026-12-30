@@ -3,7 +3,7 @@ title: "SCS在路上：2026年波兹南游戏竞技场Vlog"
 pubDate: "2026-11-15T16:00:00.000Z"
 draft: false
 description: "在2026年波兹南游戏竞技场度过的这几天真是太棒了！在波兹南度过了一个忙碌而精彩的周末后，我们很高兴能回顾又一场充满精彩体验、难忘瞬间，以及最重要的是……的绝佳游戏盛会。"
-image: "https://yean.img.goodnightan.com/news/86e9fea4973ff61a14da02f63f50deae62de5f7bae0fc0bd5d555238cedfb547.jpg"
+image: "https://yean.img.goodnightan.com/news/67270cbb69c9bb93a37285e5d8d18c734a587b4b5133e14dc91bf0d876e734e4.jpg"
 slugId: "scs-on-the-road-poznan-game-arena-2026-vlog-1af5701b47d9"
 category: "SCS Software"
 ---

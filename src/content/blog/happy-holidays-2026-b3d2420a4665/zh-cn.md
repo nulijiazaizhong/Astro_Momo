@@ -3,7 +3,7 @@ title: "2026年节日快乐！"
 pubDate: "2026-12-23T16:00:00.000Z"
 draft: false
 description: "亲爱的#史上最佳社区，感觉今年过得飞快，转眼间就快结束了。现在是时候放慢脚步，享受节日季了。我们想向所有正在庆祝的人送上祝福，无论您身在何处，也无论您选择如何度过这个……"
-image: "https://yean.img.goodnightan.com/news/18bd0da902f9534f992dda26ec48c0f09408dff618a00fd97540e38261b99add.jpg"
+image: "https://yean.img.goodnightan.com/news/75b7c6ac36f5a1f8152c452af6a733d42ccd84e9c65a15d6e1c8f0eae0885c16.jpg"
 slugId: "happy-holidays-2026-b3d2420a4665"
 category: "SCS Software"
 ---

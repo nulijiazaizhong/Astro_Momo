@@ -3,7 +3,7 @@ title: "美国卡车模拟：1.62 更新开放测试版"
 pubDate: "2026-10-20T07:44:39.120Z"
 draft: false
 description: "我们很高兴地宣布，《美国卡车模拟》1.62 更新的公开测试版现已开放试玩和测试！如果您愿意参与，我们将非常感谢您协助在相应的……中报告您可能遇到的任何问题。"
-image: "https://yean.img.goodnightan.com/news/4487ca5fe782355a840fe3b2315fba58fa36ac46ee9bdefcf6120e3a1a3dae57.jpg"
+image: "https://yean.img.goodnightan.com/news/c2687f183fb23129a15a64499a054eb6fdc0fc9e9508d8f4ba549c4eddfbcb4c.jpg"
 slugId: "american-truck-simulator-1-62-update-open-beta-fa00d2ed6be9"
 category: "SCS Software"
 ---
