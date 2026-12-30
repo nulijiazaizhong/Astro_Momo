@@ -10,7 +10,7 @@ category: "SCS Software"
 
 是时候上路了！今天，我们很高兴能分享即将推出的 [Coaches DLC](https://store.steampowered.com/app/3809270/Euro_Truck_Simulator_2__Coaches/)（适用于 [Euro Truck Simulator 2](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)）的一段游戏试玩内容，带大家体验斯堪尼亚旅游巴士，穿越挪威北部令人惊叹的风景。
 
-![](https://yean.img.goodnightan.com/news/8e90784fd18723899fded3699ca37bcb6f56a848e4935067c7008c7ec1bf8991.jpg)
+[![](https://yean.img.goodnightan.com/news/8e90784fd18723899fded3699ca37bcb6f56a848e4935067c7008c7ec1bf8991.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhv0nbsDlMFA8RShf_fP23hOTcRdU3X3pBB27qHE0z7wmp5jYVuPGKcoy5avp9Un2PaqyvbtzlaaETChy67kVHOsb3j1IY5yerYgFvdoTD95QGNqh_k_u3PBJoA7QbZ8qFQQmsRnWKWG48NGbvbMuyrotHCTHt-njPHS7gORjMZlTtG5U3pgqCCq6FqpFuZ/s1920/Socmedia_1920x1080_ETS2_Coaches-Scania_Touring_Gameplay_Preview.jpg)
 
 在这段游戏视频中，我们将从纳尔维克驾驶至安德尼斯，让您更近距离地了解驾驶长途巴士的真实感受。然而，一次成功的旅程并不仅仅是抵达目的地那么简单…… 目的地。当乘客上车后，您的驾驶方式将产生切实影响！
 

@@ -10,7 +10,7 @@ category: "SCS Software"
 
 我们有一些激动人心的消息要告诉所有 [Euro Truck Simulator 2](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/) 和 [American Truck Simulator](https://store.steampowered.com/app/270880/American_Truck_Simulator/) 的粉丝！我们很高兴地宣布，我们与朋友和合作伙伴 [Xzone](https://www.trucksimulatorstore.com/) 建立了官方合作关系，他们将为您带来一个专门销售官方卡车模拟游戏周边商品的在线商店！
 
-![](https://yean.img.goodnightan.com/news/3255b01290abd9122bbe8620ba19e550b1b6ba62fc804542b7bf4ee8406c4660.jpg)
+[![](https://yean.img.goodnightan.com/news/3255b01290abd9122bbe8620ba19e550b1b6ba62fc804542b7bf4ee8406c4660.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrOUGHQsZRNLTnC3tWLgepG-GqVfloF1h_I9q93ME7idyUuFQLj1UWoq-sdJM6CiABVXzdmmX8B_ozo_Jyauii5kYxscCqDK7pfQCnZ8grXrpo0V2UXbwpmRUMaRpWvndZlmTC7f_Ib8HiLcze9VzLETXGycAkSqTs0cShn5CDz6X2blheWAQ3aVTy_1VY/s1920/Socmedia_1920x1080_SCS_New_Merch_Store_Powered_by_Xzone.jpg)
 
 无论您是我们的游戏的长期粉丝，还是只想寻找一些特别的东西来表达您对公路生活的热爱，这家商店都是您探索的理想之地。从独家 从ETS2和ATS的世界中汲取灵感，我们推出了众多收藏品和周边商品，总有一款适合我们卡车社区中的每一位成员。
 

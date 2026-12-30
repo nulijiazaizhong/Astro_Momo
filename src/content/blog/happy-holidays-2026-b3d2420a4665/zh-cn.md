@@ -12,7 +12,7 @@ category: "SCS Software"
 
 感觉这一年转瞬即逝，我们很快就要迎来年末了。现在是时候放慢脚步，享受节日季了。我们想向所有正在庆祝的人们致以节日的祝福——无论您身在何处，也无论您选择如何度过这段时光，都祝您节日快乐，新年万事如意！
 
-![](https://yean.img.goodnightan.com/news/15b7a2a5494fba094901d3157e44032f2f2f9daf0484f6c66650f1dccd148107.jpg)
+[![](https://yean.img.goodnightan.com/news/15b7a2a5494fba094901d3157e44032f2f2f9daf0484f6c66650f1dccd148107.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijTzPfFjyhyfiCSb6F1UZ4p4uGJqeo5FDEsrWcXDfeEvrSfJioG6VmiGL5ub08a8vu41cGwT-TkfXtKzPQ38lx7C0WxsnBS5axh2FUB-R7RiPHukQax8EOVyNBT6rIrJRDY98I-b_NweVE2hpyOCQCBCbchGKdTSdAHnAwr6Gjz2vTjLBchHWf3kCOT0nh/s1920/Socmedia_1920x1080px_Happy_Holidays_2026.jpg)
 
 和许多朋友一样，我们SCS Software团队的大多数成员也将暂时休息一段时间，与亲朋好友共度佳节。届时各项工作可能会稍微清闲一些 在此期间，我们的频道会暂时停更，但我们会在新年重新回归！
 
@@ -28,7 +28,7 @@ ATS的世界再次拓展，随着 伊利诺伊州https://store.steampowered.com/
 
 如果没有我们优秀团队和合作伙伴的辛勤付出，当然还有你们——我们\#史上最佳社区——坚定不移的支持，这一切都不可能实现。
 
-![](https://yean.img.goodnightan.com/news/952b186f450b629adce7cd0b73d8628be0a08d13056cfe9fe1f5325f87ba66f5.jpg)
+[![](https://yean.img.goodnightan.com/news/952b186f450b629adce7cd0b73d8628be0a08d13056cfe9fe1f5325f87ba66f5.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuhB6S2Bmh7wYkUFCPUNEiXT8i185fZZ7WykaNnXg8KWAc_E6YTlpoc88w5o9SJSttfM79bmANiIFybJvxrDlhQbKgs3DPAsaom7TqYq3jYc5RtCuY20nc6zVpatT0V6BfEwNVCiaEElOWBHWVpmcq3AZpIAf7DjF29FQ-b_YBwI0Ut66zpte-yMuuk1OB/s1920/02.jpg)
 
 另外别忘了， 我们的传统圣诞节活动仍在进行中！如果您想在游戏中感受节日氛围，请务必参与“冬日仙境：卡车世界”活动，穿越这片神奇的冰雪仙境，沿途赢取丰厚奖励。您可以在我们的博客上找到有关该活动的所有详细信息！
 

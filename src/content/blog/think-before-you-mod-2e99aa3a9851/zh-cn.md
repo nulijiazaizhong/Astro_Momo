@@ -8,7 +8,7 @@ slugId: "think-before-you-mod-2e99aa3a9851"
 category: "SCS Software"
 ---
 
-![](https://yean.img.goodnightan.com/news/fb2cc7bc54780f79ad0529ae107f753cd34b0e8f97b8c3e82cacc28de401ac8c.jpg)
+[![](https://yean.img.goodnightan.com/news/fb2cc7bc54780f79ad0529ae107f753cd34b0e8f97b8c3e82cacc28de401ac8c.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQN-10bkaa_PvbfV4BwOnE5EjEpg37s0f05EgTyr1RSdleWkvoFMjiBY8uH5-PKUj3KgtfEb_l_0f_RcwjQytxEphqlwqcSeFIYjzVV6rUPtA5g7VpZ6K9EntN29kSilO6olEgKQ0LQzrkThC6EDnZCtAMd9OX84JOHmeOHBAjqHHcsf3nW_P06woWC5k/s1920/Steam_header_1920x622_Think_Before_You_MOD.jpg)
 
 **\
 致 #史上最佳社区：**\

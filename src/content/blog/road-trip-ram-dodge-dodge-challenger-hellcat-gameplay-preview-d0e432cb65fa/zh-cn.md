@@ -10,7 +10,7 @@ category: "SCS Software"
 
 今天，我们很高兴能分享一段游戏实机预览，其中展示了道奇挑战者地狱猫。这款车型将作为我们即将推出的《公路旅行》[RAM & Dodge DLC](https://store.steampowered.com/app/3793190/American_Truck_Simulator_Road_Trip_RAM_Dodge/) 的一部分，登陆《美国卡车模拟》！
 
-![](https://yean.img.goodnightan.com/news/dac1c737e5de324761c13d7d777f259c5d0d39fbc39e86f92a91f9767c621992.jpg)
+[![](https://yean.img.goodnightan.com/news/dac1c737e5de324761c13d7d777f259c5d0d39fbc39e86f92a91f9767c621992.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxzEA2Q8n76AHBP0DFazNOCHioYi_zeajbeKfzJTXYkP78eSCmFBRLOcOz7leiGheEdNmBiHMpsTgwb9PHVNgO5Dy6j0MQbQ7TrgpNMxwFTbIDEu4LEhTmCFEPH1_ZQtlusFgslN29g-n5cZgzL21wm8MxryaRC0N4J75eLI77Df9mR1fJG58PHOG5ydw/s1920/Socmedia_1920x1080_ATS_Road_Trip-Dodge_Challenger_Hellcat_Gameplay_Preview.jpg)
 
 \
 在《公路旅行》和福特车型发布之后，我们将继续扩充您可在公路上驰骋的车辆选择。这一次，我们将驾驶一款真正的美式肌肉车！\
