@@ -10,7 +10,7 @@ category: "SCS Software"
 
 我们激动地宣布，SCS Software 将参加将于 10 月 23 日至 25 日在波兰波兹南举办的 [Poznań Game Arena 2026](https://gamearena.pl/en/)！
 
-[![](https://yean.img.goodnightan.com/news/0f6dcdb4a8179da6bcfc6d0378bf7bd32387824183d8c719617cc85764bd0191.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc31aXFIuU_pZzIznB4Q7UcaKdfCjY7PtEQgdrY-GwcP3OqZdqUayeNTFKXjYAt0M49OKiWUM0fDvIDFAwTtnXrLrANMU8pS0p85nRB2vlfpK8XDp2CrNYyMIWGdbotc54fhk4jhP9XOjKojM6P4BX5uQUz0G6uihIcA-Ty894hA8au4-zmE479DUtj3Q3/s1920/Socmedia_1920x1080_Poznan_Game_Arena_2025.jpg)
+[![](https://yean.img.goodnightan.com/news/f49d63f20fda04f9f6313684ed18faeeafdb2537a6b00353cc26588038862c88.jpg)](https://yean.img.goodnightan.com/news/240f816bd7a05b8eb035489a8a7f95b692abf8781a3f024e83c44aa0909bcf61.jpg)
 
 如果您将参加今年的活动，请务必前往 5 号展厅 56 号展位与我们会面。届时，我们将展示一系列最新项目，提供沉浸式体验，让您有机会亲自驾驶，并与我们的团队见面交流。
 

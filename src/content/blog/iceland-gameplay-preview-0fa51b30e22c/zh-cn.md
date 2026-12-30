@@ -10,7 +10,7 @@ category: "SCS Software"
 
 今天，我们很高兴能分享即将推出的 [冰岛 DLC](https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2__Iceland/) 的首支游戏视频，该 DLC 适用于 [欧洲卡车模拟 2](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)！快来加入我们，一同探索公路上等待着您的壮丽景色吧。
 
-[![](https://yean.img.goodnightan.com/news/c6ad1b7a21adf69d1387b518ef8f771929cbe78bf4f819b2935406a75e7efb46.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBp3185KwKya6lOi1OVjjhFClx0vw525aZk47yRK0z3jqwlAfY1RchCGvJpWHE_YYREwb-OSR_AuFn7Ndd4CKcoefNniG_yF59POoUVUS5mFkgEEJFW_O9JH4hTFjhf4b0JSIC2zC7Kfwf9XeBGIZ8kX_aC_ho6AUNhgkdkoUMilTKOQajJReS_3Irtas/s1920/Socmedia_1920x1080_ETS2_Island_Gameplay_Preview.jpg)
+[![](https://yean.img.goodnightan.com/news/cec55e49d34c5452fd340a120aa9ac765c6d743d45b42495d149dc63426b44d6.jpg)](https://yean.img.goodnightan.com/news/114f612c33ff8abb9b19fb22093ee3512997adf43f501457d14c83e6210b5a45.jpg)
 
 请坐下来，与我们一同驾车穿越冰岛的美丽风光。我们从小镇塞义斯菲约尔杜尔出发，穿过乡间和迷人的城镇，最终抵达令人叹为观止的戈达瀑布，它也被称为“瀑布之……” 冰岛，冰岛最具标志性的自然奇观之一。观看下方视频，亲身体验这段旅程吧！
 

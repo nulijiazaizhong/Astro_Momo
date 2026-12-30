@@ -10,11 +10,11 @@ category: "SCS Software"
 
 十月已经结束，我们非常激动地与大家分享今年的成果！在整个月份里，我们的 \#BestCommunityEver 再次齐聚一堂，共同支持一项重要事业，将我们对卡车运输的热爱转化为能够超越虚拟道路的深远影响。
 
-[![](https://yean.img.goodnightan.com/news/310ac703ed39d187a169055a568f8974cb82f9beae028d3cc90d00f332d34c51.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsrk513MY-aISsWKpXHe8cZtLS98Xr1NLgCt82ULcQoMiMbpvk_h5ntTGATJU17ugMPv6PYJVWgofzbsPVV1bf43ihgVIwIdt3mMT4kO5T00MHdSpn6vBnIGpcyin_QhN-Qg_5JwvREUNG8bojf6tLMsTqW3oO8rEIQDhs_q3QPwOvAyUMjgY0IzDisR0Q/s1920/Socmedia_1920x1080_Pinktober_2026_Conclusion.jpg)
+[![](https://yean.img.goodnightan.com/news/3eab5e8443dff016c9667a4634a07fe1d6723003719712483f540d0fdd9fb036.jpg)](https://yean.img.goodnightan.com/news/8589852b9d52bc39c5c2d77c8456f257dbb5b119a38e41a50f67789c033348f1.jpg)
 
 我们非常高兴地宣布，感谢大家对 [Euro Truck Simulator 2](https://store.steampowered.com/app/1068290/Euro_Truck_Simulator_2_Pink_Ribbon_Charity_Pack/) 和 [American Truck Simulator](https://store.steampowered.com/app/1162160/American_Truck_Simulator_Pink_Ribbon_Charity_Pack/?l=czech) 粉红丝带慈善包的支持，我们已经 筹集了 **32,000 美元！**
 
-[![](https://yean.img.goodnightan.com/news/dec4d0a7b0f7f0db22f6cfface55b5b16ea24a3ee78080f0fe8727058447644a.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ24gmHjkTXw0FNDZQasJ05FONSs0H4xBhjAymMyF14_qwpYdb0kodULh6I0dkvuWBSdjOUKsygObn1y5RdG_e9LWI3EKW0gF9Y-uEY5l7X5MNVYo7PL73YKyjkCqJdbq1I4SsUI_kqOnot712IyYXcSQSISF7Ni2LK47wsNp6UkKB0d1vsjZJYdzj2N40/s1920/1920x1080_Pinktober_2026_Conclusion_Infographic.jpg)
+[![](https://yean.img.goodnightan.com/news/17bcc54c3e7ad04e3ae26e21452a1d29ea35d6237c605e4470a23c5e7e3b61a8.jpg)](https://yean.img.goodnightan.com/news/6f3334652e382cbfd6af2595fd875f14423f45d6c3504b7a11bcbc6d1fee0f80.jpg)
 
 没有您，这一成就便无法实现。每售出一份慈善礼包、每分享一张截图、每在社区中传播的一份关注，都为这一成果贡献了力量。每当有机会支持有意义的事情时，看到玩家们齐心协力，总是令人倍感鼓舞。
 
